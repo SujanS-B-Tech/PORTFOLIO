@@ -72,6 +72,11 @@ http.createServer((req, res) => {
             if (extname === '.pdf') {
                 headers['Content-Disposition'] = 'inline';
             }
+            if (['.html', '.js', '.css'].includes(extname)) {
+                headers['Cache-Control'] = 'no-cache';
+            } else {
+                headers['Cache-Control'] = 'public, max-age=86400';
+            }
             res.writeHead(200, headers);
             res.end(content, 'utf-8');
         }

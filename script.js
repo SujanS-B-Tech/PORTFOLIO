@@ -1,86 +1,173 @@
 const canvas = document.getElementById("scroll-sequence");
-const context = canvas.getContext("2d");
+const context = canvas ? canvas.getContext("2d") : null;
 
 const frameCount = 300;
-// Format numbers as 001, 002, ..., 300
 const currentFrame = index => (
   `photos/ezgif-frame-${(index + 1).toString().padStart(3, '0')}.jpg`
 );
 
-const images = [];
-
-// Preload all frames for smooth playback
-const preloadImages = () => {
-  for (let i = 0; i < frameCount; i++) {
-    const img = new Image();
-    img.src = currentFrame(i);
-    images.push(img);
-  }
-};
-
-preloadImages();
-
+const images = new Array(frameCount);
 let targetFrameIndex = 0;
 let currentLoadedFrame = 0;
+let lastDrawnIndex = -1;
+let rafId = null;
+
+function resizeCanvas() {
+    if (!canvas) return;
+    const w = window.innerWidth;
+    const h = window.innerHeight;
+    if (canvas.width !== w || canvas.height !== h) {
+        canvas.width = w;
+        canvas.height = h;
+        lastDrawnIndex = -1;
+        scheduleRender();
+    }
+}
+
+function getDrawableFrame(targetIndex) {
+    const exact = images[targetIndex];
+    if (exact && exact.complete && exact.naturalWidth > 0) {
+        return { img: exact, drawnIndex: targetIndex };
+    }
+    for (let offset = 1; offset < frameCount; offset++) {
+        const down = targetIndex - offset;
+        if (down >= 0 && images[down] && images[down].complete && images[down].naturalWidth > 0) {
+            return { img: images[down], drawnIndex: down };
+        }
+        const up = targetIndex + offset;
+        if (up < frameCount && images[up] && images[up].complete && images[up].naturalWidth > 0) {
+            return { img: images[up], drawnIndex: up };
+        }
+    }
+    return null;
+}
 
 const render = () => {
-    // Linear Interpolation (lerp) for smooth easing between frames
-    currentLoadedFrame += (targetFrameIndex - currentLoadedFrame) * 0.08; 
-    const index = Math.round(currentLoadedFrame);
-    
-    if (images[index] && images[index].complete && images[index].naturalWidth > 0) {
-        const img = images[index];
-        canvas.width = window.innerWidth;
-        canvas.height = window.innerHeight;
+    rafId = null;
+    if (!canvas || !context) return;
 
+    const diff = targetFrameIndex - currentLoadedFrame;
+    if (Math.abs(diff) < 0.05) {
+        currentLoadedFrame = targetFrameIndex;
+    } else {
+        currentLoadedFrame += diff * 0.1;
+    }
+
+    const index = Math.max(0, Math.min(frameCount - 1, Math.round(currentLoadedFrame)));
+    const candidate = getDrawableFrame(index);
+
+    if (candidate && candidate.drawnIndex !== lastDrawnIndex) {
+        const img = candidate.img;
         const imgWidth = img.naturalWidth;
         // Crop bottom 50 pixels to remove EZGIF watermark completely before scaling
-        const imgHeight = Math.max(1, img.naturalHeight - 50); 
-        
-        // Calculate scaling for object-fit: cover equivalent
+        const imgHeight = Math.max(1, img.naturalHeight - 50);
+
         const hRatio = canvas.width / imgWidth;
         const vRatio = canvas.height / imgHeight;
         const ratio = Math.max(hRatio, vRatio);
-        
+
         const centerShift_x = (canvas.width - imgWidth * ratio) / 2;
         const centerShift_y = (canvas.height - imgHeight * ratio) / 2;
-        
+
         context.clearRect(0, 0, canvas.width, canvas.height);
-        
         try {
-            // Remove watermark by only reading the image data above it
             context.drawImage(
-                img, // source image
-                0, // source X
-                0, // source Y
-                imgWidth, // source width
-                imgHeight, // source height (cropped at bottom)
-                centerShift_x, // draw X
-                centerShift_y, // draw Y
-                imgWidth * ratio, // draw width
-                imgHeight * ratio // draw height
+                img,
+                0,
+                0,
+                imgWidth,
+                imgHeight,
+                centerShift_x,
+                centerShift_y,
+                imgWidth * ratio,
+                imgHeight * ratio
             );
+            lastDrawnIndex = candidate.drawnIndex;
         } catch (e) {
             console.error("Canvas draw error at frame: ", index, e);
         }
     }
-    
-    requestAnimationFrame(render);
+
+    if (currentLoadedFrame !== targetFrameIndex) {
+        scheduleRender();
+    }
 };
 
-// Start the continuous render loop
-requestAnimationFrame(render);
+function scheduleRender() {
+    if (rafId === null) {
+        rafId = requestAnimationFrame(render);
+    }
+}
+
+function loadFrame(i, onDone) {
+    if (images[i]) {
+        if (onDone) onDone();
+        return;
+    }
+    const img = new Image();
+    img.decoding = 'async';
+    img.onload = () => {
+        if (Math.abs(i - Math.round(currentLoadedFrame)) <= 15 || lastDrawnIndex === -1) {
+            lastDrawnIndex = -1;
+            scheduleRender();
+        }
+        if (onDone) onDone();
+    };
+    img.onerror = () => {
+        if (onDone) onDone();
+    };
+    img.src = currentFrame(i);
+    images[i] = img;
+}
+
+// Load keyframe scrub points first, then stream remaining frames in controlled batches after window load
+const KEYFRAME_STEP = 15;
+for (let i = 0; i < frameCount; i += KEYFRAME_STEP) {
+    loadFrame(i);
+}
+
+let remainingPreloadStarted = false;
+function preloadRemainingFrames() {
+    if (remainingPreloadStarted) return;
+    remainingPreloadStarted = true;
+
+    const queue = [];
+    for (let i = 0; i < frameCount; i++) {
+        if (!images[i]) queue.push(i);
+    }
+
+    const CONCURRENCY = 6;
+    let cursor = 0;
+    function next() {
+        if (cursor >= queue.length) return;
+        const idx = queue[cursor++];
+        loadFrame(idx, next);
+    }
+    for (let w = 0; w < CONCURRENCY; w++) {
+        next();
+    }
+}
+
+if (document.readyState === 'complete') {
+    setTimeout(preloadRemainingFrames, 150);
+} else {
+    window.addEventListener('load', () => setTimeout(preloadRemainingFrames, 150), { once: true });
+}
+
+resizeCanvas();
+window.addEventListener('resize', resizeCanvas, { passive: true });
 
 window.addEventListener('scroll', () => {
-  const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
-  const maxScrollTop = document.documentElement.scrollHeight - window.innerHeight;
-  const scrollFraction = scrollTop / maxScrollTop;
-  
-  targetFrameIndex = Math.min(
-    frameCount - 1,
-    Math.floor(scrollFraction * (frameCount - 1))
-  );
-});
+    const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+    const maxScrollTop = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+    const scrollFraction = Math.min(1, Math.max(0, scrollTop / maxScrollTop));
+
+    targetFrameIndex = Math.min(
+        frameCount - 1,
+        Math.floor(scrollFraction * (frameCount - 1))
+    );
+    scheduleRender();
+}, { passive: true });
 
 // ==========================================
 // DEEP LINKING & NAVIGATION ROUTING LOGIC
@@ -326,6 +413,14 @@ function openModal(modalId) {
     // Show modal
     modal.classList.add('active');
     
+    // Lazy-start videos inside the modal only when opened
+    modal.querySelectorAll('video').forEach(video => {
+        if (video.preload === 'none') {
+            video.preload = 'auto';
+        }
+        video.play().catch(() => {});
+    });
+    
     // Prevent background scrolling
     document.body.style.overflow = 'hidden';
 }
@@ -342,6 +437,9 @@ function closeModal(event, modalId) {
     const modal = document.getElementById(modalId);
     if (modal) {
         modal.classList.remove('active');
+        modal.querySelectorAll('video').forEach(video => {
+            video.pause();
+        });
     }
     
     // Restore background scrolling only when no other modal remains open
@@ -437,7 +535,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Withheld for privacy (Student ID)",
         status: "Active / Incoming Offer (In Progress)",
         verifyUrl: null,
-        assetUrl: "assets/certifications/CODE%20ALPHA%20INTERNSHIP.jpeg",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/CODE%20ALPHA%20INTERNSHIP.jpeg",
         desc: "Formal offer for a virtual Artificial Intelligence internship involving hands-on practical assignments and projects.",
         skills: ["Artificial Intelligence", "Practical Assignments", "Applied Projects", "Virtual Internship"]
     },
@@ -451,7 +549,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Not shown on certificate",
         status: "Active / Incoming Offer (In Progress)",
         verifyUrl: null,
-        assetUrl: "assets/certifications/YUVA%20INTERNSHIP.jpeg",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/YUVA%20INTERNSHIP.jpeg",
         desc: "Remote internship offer for a Virtual Data Analysis Associate Intern role with structured modules, final project, and mentor evaluation.",
         skills: ["Data Analysis", "Structured Tasks", "Industry Evaluation", "Remote Internship"]
     },
@@ -465,7 +563,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Not shown separately",
         status: "Online Verified via Coursera",
         verifyUrl: "https://coursera.org/verify/professional-cert/SUJASS1SQLD9WMS",
-        assetUrl: "assets/certifications/MICROSOFT%20SQL%20SERVER.jpeg",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/MICROSOFT%20SQL%20SERVER.jpeg",
         desc: "Covers SQL foundations, data manipulation, relational database design, transactions, indexing, performance optimization, and database security.",
         skills: ["SQL", "Microsoft SQL Server", "T-SQL", "Relational Database Design", "Transactions", "Query Optimization", "Database Security"]
     },
@@ -479,7 +577,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Not shown on certificate",
         status: "Verified via QR Code (Wingspan)",
         verifyUrl: "https://verify.onwingspan.com",
-        assetUrl: "assets/certifications/INFOSYS%20AI%20FOUNDATION%20ACHIEVEMENT%20CERTIFICATE.png",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/INFOSYS%20AI%20FOUNDATION%20ACHIEVEMENT%20CERTIFICATE.png",
         desc: "Achievement certificate for completing the comprehensive Artificial Intelligence Foundation Certification program.",
         skills: ["AI Foundations", "Machine Intelligence", "Conceptual Frameworks"]
     },
@@ -493,7 +591,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Not shown on certificate",
         status: "Completed Internship",
         verifyUrl: null,
-        assetUrl: "assets/certifications/nextsync.jpeg",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/nextsync.jpeg",
         desc: "Successfully completed hands-on internship focusing on data structures, algorithmic problem solving, and analytical implementations.",
         skills: ["Data Structures", "Algorithms Exposure", "Algorithmic Problem Solving", "Hands-on Internship"]
     },
@@ -507,7 +605,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Not shown on certificate",
         status: "Verified via QR Code (Wingspan)",
         verifyUrl: "https://verify.onwingspan.com",
-        assetUrl: "assets/certifications/BASIS%20OF%20PYTHON%20%28INFOSYS%29.jpeg",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/BASIS%20OF%20PYTHON%20%28INFOSYS%29.jpeg",
         desc: "Foundational training in Python programming, covering syntax, data types, control flow, functions, and scripting techniques.",
         skills: ["Python Fundamentals", "Scripting", "Data Structures", "Automation"]
     },
@@ -521,7 +619,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Not shown on certificate",
         status: "Verified via QR Code (Wingspan)",
         verifyUrl: "https://verify.onwingspan.com",
-        assetUrl: "assets/certifications/INTRODUCTION%20TO%20ARTIFICIAL%20INTELLIGENCE%20%28INFOSYS%29.jpeg",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/INTRODUCTION%20TO%20ARTIFICIAL%20INTELLIGENCE%20%28INFOSYS%29.jpeg",
         desc: "Introductory course establishing foundational concepts, terminology, history, and applications of artificial intelligence.",
         skills: ["AI Fundamentals", "Knowledge Representation", "Search Strategies", "Intelligent Systems"]
     },
@@ -535,7 +633,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Not shown on certificate",
         status: "Verified via QR Code (Wingspan)",
         verifyUrl: "https://verify.onwingspan.com",
-        assetUrl: "assets/certifications/INTRODUCTION%20TO%20DATA%20SCIENCE%20.jpeg",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/INTRODUCTION%20TO%20DATA%20SCIENCE%20.jpeg",
         desc: "Explores the end-to-end data science lifecycle, exploratory data analysis, data preparation, modeling, and business insights.",
         skills: ["Data Science Lifecycle", "Exploratory Data Analysis", "Statistical Modeling", "Data Preparation"]
     },
@@ -549,7 +647,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Not shown on certificate",
         status: "Verified via QR Code (Wingspan)",
         verifyUrl: "https://verify.onwingspan.com",
-        assetUrl: "assets/certifications/INTRODUCTION%20TO%20DEEP%20LEARNING%20%28INFOSYS%29.jpeg",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/INTRODUCTION%20TO%20DEEP%20LEARNING%20%28INFOSYS%29.jpeg",
         desc: "Foundational study of neural network architectures, forward & backpropagation, activation functions, and deep learning paradigms.",
         skills: ["Deep Learning Fundamentals", "Neural Networks", "Gradient Descent", "Model Architecture"]
     },
@@ -563,7 +661,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Not shown on certificate",
         status: "Verified via QR Code (Wingspan)",
         verifyUrl: "https://verify.onwingspan.com",
-        assetUrl: "assets/certifications/INTRODUCTION%20TO%20LANGUAGE%20PROCESSING%20.jpeg",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/INTRODUCTION%20TO%20LANGUAGE%20PROCESSING%20.jpeg",
         desc: "Text processing fundamentals, tokenization, language modeling, syntactic analysis, and semantic understanding foundations.",
         skills: ["NLP Fundamentals", "Text Preprocessing", "Tokenization", "Language Models", "Semantic Analysis"]
     },
@@ -577,7 +675,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Not shown on certificate",
         status: "Completed 14-day Internship",
         verifyUrl: null,
-        assetUrl: "assets/certifications/INTERNSHIP%2026.jpeg",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/INTERNSHIP%2026.jpeg",
         desc: "Completed intensive 14-day internship covering practical machine learning workflows and artificial intelligence implementations.",
         skills: ["AI & ML Exposure", "Applied Machine Learning", "Hands-on Internship", "Model Workflows"]
     },
@@ -591,7 +689,7 @@ const CERTIFICATES_DATA = [
         credentialId: "2f2vA23I8i7115g5c4",
         status: "Verified via GUVI",
         verifyUrl: "https://www.guvi.in/certificate?id=2f2vA23I8i7115g5c4",
-        assetUrl: "assets/certifications/guvi%20certification.png",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/guvi%20certification.png",
         desc: "Foundational understanding of Amazon Web Services (AWS) infrastructure, cloud architecture primitives, EC2, S3, and modern cloud deployment.",
         skills: ["AWS Infrastructure", "Cloud Computing", "EC2", "S3", "Cloud Architecture"]
     },
@@ -605,7 +703,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Not shown separately",
         status: "Online Verified via Coursera",
         verifyUrl: "https://coursera.org/verify/specialization/TVJ0OE3NCS9G",
-        assetUrl: "assets/certifications/AI%20fundamental%20oxfords.png",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/AI%20fundamental%20oxfords.png",
         desc: "Covers generative AI capabilities, responsible AI governance, real-world business use cases, and assessing strategic AI opportunities and risks.",
         skills: ["AI Fundamentals", "Generative AI", "AI Governance", "Business Use-Case Evaluation", "Responsible AI"]
     },
@@ -619,7 +717,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Not shown separately",
         status: "Online Verified via Coursera",
         verifyUrl: "https://coursera.org/verify/specialization/10M9KAQFHA9X",
-        assetUrl: "assets/certifications/generative%20ai%20university.png",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/generative%20ai%20university.png",
         desc: "Comprehensive specialization covering generative AI foundations, prompt engineering for ChatGPT, deep research, and strategic agentic AI.",
         skills: ["Generative AI", "Prompt Engineering", "AI Research Workflows", "Agentic AI Concepts", "Strategic AI"]
     },
@@ -633,7 +731,7 @@ const CERTIFICATES_DATA = [
         credentialId: "a4309f84",
         status: "Verified via Mind Luster",
         verifyUrl: "https://www.mindluster.com",
-        assetUrl: "assets/certifications/mind%20luster.jpg",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/mind%20luster.jpg",
         desc: "Advanced concepts in artificial intelligence implemented with Python, covering algorithmic design, data modeling, and intelligent problem solving.",
         skills: ["Python for AI", "Advanced AI Concepts", "Algorithmic Modeling", "Intelligent Systems"]
     },
@@ -647,7 +745,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Not shown separately",
         status: "Online Verified via Coursera",
         verifyUrl: "https://coursera.org/verify/professional-cert/ZLMDUEZ66CED",
-        assetUrl: "assets/certifications/MICROSOFT%20AIML.png",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/MICROSOFT%20AIML.png",
         desc: "5-course program covering AI/ML foundations, machine learning, AI infrastructure, engineering, troubleshooting agents, and Azure AI.",
         skills: ["AI & ML Foundations", "Azure AI", "Machine Learning", "AI Engineering", "Troubleshooting Agents", "Capstone Project"]
     },
@@ -661,7 +759,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Not shown separately",
         status: "Online Verified via Coursera",
         verifyUrl: "https://coursera.org/verify/specialization/QSAGTQFLLV48",
-        assetUrl: "assets/certifications/GOOGLE%20DATA%20ANALYTICS.png",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/GOOGLE%20DATA%20ANALYTICS.png",
         desc: "Python fundamentals, functions, conditionals, loops, data structures, data cleaning, and analysis using NumPy, pandas, and Jupyter Notebook.",
         skills: ["Python", "NumPy", "pandas", "Jupyter Notebook", "Data Cleaning", "Exploratory Data Analysis", "Data Validation"]
     },
@@ -675,7 +773,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Not shown separately",
         status: "Online Verified via Coursera",
         verifyUrl: "https://coursera.org/verify/N21EJBE3WSKI",
-        assetUrl: "assets/certifications/JOB%20SEARCH%20WITH%20AI.png",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/JOB%20SEARCH%20WITH%20AI.png",
         desc: "Applying AI tools and prompting strategies to structure career planning, optimize application materials, and streamline research workflows.",
         skills: ["AI-Assisted Workflows", "Career Planning", "Prompting", "Productivity"]
     },
@@ -689,7 +787,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Not shown separately",
         status: "Online Verified via Coursera",
         verifyUrl: "https://coursera.org/verify/professional-cert/VPA9IF6M7O55",
-        assetUrl: "assets/certifications/Google%20ai.png",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/Google%20ai.png",
         desc: "Comprehensive 7-course program covering AI for brainstorming, research, writing, data analysis, content creation, app prototyping, and responsible evaluation.",
         skills: ["AI Productivity", "Prompting", "Research", "Content Creation", "Data Analysis", "Prototyping", "Responsible AI"]
     },
@@ -703,7 +801,7 @@ const CERTIFICATES_DATA = [
         credentialId: "e34s07ylnx0",
         status: "Verified Selection (Internshala)",
         verifyUrl: "https://internshala.com/verify_certificate",
-        assetUrl: "assets/certifications/internshala%20selection.jpeg",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/internshala%20selection.jpeg",
         desc: "Official Certificate of Selection confirming selection for the AI Web Development internship position at InAmigos Foundation through Internshala.",
         skills: ["AI Web Development", "Internship Selection", "Full Stack AI Prototyping"]
     },
@@ -717,7 +815,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Not shown on certificate",
         status: "Verified via QR Code (Wingspan)",
         verifyUrl: "https://verify.onwingspan.com",
-        assetUrl: "assets/certifications/ARTIFICIAL%20INTILIGENCE%20%28INFOSYSSPRINGBOARD%29.jpeg",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/ARTIFICIAL%20INTILIGENCE%20%28INFOSYSSPRINGBOARD%29.jpeg",
         desc: "Course completion in foundational Artificial Intelligence principles, algorithms, and practical applications across software systems.",
         skills: ["Artificial Intelligence", "Intelligent Systems", "Infosys Springboard"]
     },
@@ -731,7 +829,7 @@ const CERTIFICATES_DATA = [
         credentialId: "26HCK1011251",
         status: "Event Participation",
         verifyUrl: null,
-        assetUrl: "assets/certifications/KJ%202K26.jpeg",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/KJ%202K26.jpeg",
         desc: "Active participation in XACTITUDE 2026, a National Intercollegiate IT Fest organized by the Department of Computer Science.",
         skills: ["Technical Fest Participation", "IT Competitions", "Collegiate Networking"]
     },
@@ -745,7 +843,7 @@ const CERTIFICATES_DATA = [
         credentialId: "UC-f0412055-28a0-4881-a2ba-f731971ab299",
         status: "Online Verified via Udemy",
         verifyUrl: "https://ude.my/UC-f0412055-28a0-4881-a2ba-f731971ab299",
-        assetUrl: "assets/certifications/Udemy%20ai%20learning%20.jpeg",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/Udemy%20ai%20learning%20.jpeg",
         desc: "41-hour masterclass exploring ChatGPT, generative AI workflows, prompt engineering, and multimodal AI productivity tools.",
         skills: ["ChatGPT", "Generative AI", "Prompt Engineering", "41 Hours Training"]
     },
@@ -759,7 +857,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Not shown on certificate",
         status: "Verified via QR Code on Cert",
         verifyUrl: null,
-        assetUrl: "assets/certifications/UNSTOP%202.jpeg",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/UNSTOP%202.jpeg",
         desc: "Participation by Sujan S from VSB College of Engineering as Team 'sujannotagain' in the Global Innovation Hackathon 2026.",
         skills: ["Hackathon Participation", "Unstop", "Team sujannotagain", "Technical Innovation"]
     },
@@ -773,7 +871,7 @@ const CERTIFICATES_DATA = [
         credentialId: "UC-2d5b0531-8d0d-421c-8b2d-364e98ea24a3",
         status: "Online Verified via Udemy",
         verifyUrl: "https://ude.my/UC-2d5b0531-8d0d-421c-8b2d-364e98ea24a3",
-        assetUrl: "assets/certifications/udemy%20HR.jpeg",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/udemy%20HR.jpeg",
         desc: "Focused 3.5-hour training on integrating AI tools into strategic human resources operations, talent workflows, and compliance frameworks.",
         skills: ["AI in HR", "Compliance Awareness", "HR Operations", "3.5 Hours Training"]
     }

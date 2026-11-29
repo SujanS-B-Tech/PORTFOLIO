@@ -28,6 +28,8 @@
     <meta property="twitter:description" content="AI & Data Science Developer building intelligent solutions for real-world problems.">
     <meta property="twitter:image" content="https://portfolio-five-chi-sfn6zmbqal.vercel.app/assets/contact.png">
     <meta name="theme-color" content="#0a0a0a">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -85,9 +87,9 @@
 
                 <!-- Right Side cards -->
                 <div class="hero-right-col">
-                    <div class="card card-dark">
+                    <div class="card card-dark" onclick="window.navigateToSection('contact')" style="cursor: pointer;">
                         <div class="card-dark-left">
-                            <img src="assets/avatar.jpg" alt="avatar" class="avatar">
+                            <img src="assets/avatar.jpg" alt="avatar" class="avatar" fetchpriority="high" decoding="async">
                             <div class="talk-details">
                                 <span class="talk-title">Let's Talk <span
                                         style="margin-left:8px; font-size:10px;">✺</span></span>
@@ -200,7 +202,7 @@
                     <!-- 1. AGRONEON AI -->
                     <div class="glass-card group" onclick="openModal('modal-agroneon')">
                         <div class="card-graphic">
-                            <img src="assets/agroneon.png" alt="AGRONEON AI">
+                            <img src="assets/agroneon.png" alt="AGRONEON AI" loading="lazy" decoding="async">
                             <div class="hover-overlay"><span class="explore-btn">View Details ↗</span></div>
                         </div>
                         <div class="card-info">
@@ -220,7 +222,7 @@
                     <!-- 2. DayFlow -->
                     <div class="glass-card group" onclick="openModal('modal-dayflow')">
                         <div class="card-graphic">
-                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80" alt="DayFlow">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80" alt="DayFlow" loading="lazy" decoding="async">
                             <div class="hover-overlay"><span class="explore-btn">View Details ↗</span></div>
                         </div>
                         <div class="card-info">
@@ -240,7 +242,7 @@
                     <!-- 3. SafeRoute AI -->
                     <div class="glass-card group" onclick="openModal('modal-saferoute')">
                         <div class="card-graphic">
-                            <img src="assets/saferoute-ai.png" alt="SafeRoute AI">
+                            <img src="assets/saferoute-ai.png" alt="SafeRoute AI" loading="lazy" decoding="async">
                             <div class="hover-overlay"><span class="explore-btn">View Details ↗</span></div>
                         </div>
                         <div class="card-info">
@@ -260,7 +262,7 @@
                     <!-- 4. AI Telehealth -->
                     <div class="glass-card group" onclick="openModal('modal-telehealth')">
                         <div class="card-graphic">
-                            <img src="assets/healthcare.jpg" alt="AI Telehealth">
+                            <img src="assets/healthcare.jpg" alt="AI Telehealth" loading="lazy" decoding="async">
                             <div class="hover-overlay"><span class="explore-btn">View Details ↗</span></div>
                         </div>
                         <div class="card-info">
@@ -280,7 +282,7 @@
                     <!-- 5. SEVASAKSHI -->
                     <div class="glass-card group" onclick="openModal('modal-sevasakshi')">
                         <div class="card-graphic">
-                            <img src="assets/smartinspect.png" alt="SEVASAKSHI">
+                            <img src="assets/smartinspect.png" alt="SEVASAKSHI" loading="lazy" decoding="async">
                             <div class="hover-overlay"><span class="explore-btn">View Details ↗</span></div>
                         </div>
                         <div class="card-info">
@@ -300,7 +302,7 @@
                     <!-- 6. SATYARANG -->
                     <div class="glass-card group" onclick="openModal('modal-satyarang')">
                         <div class="card-graphic">
-                            <img src="assets/satyarang.png" alt="SATYARANG">
+                            <img src="assets/satyarang.png" alt="SATYARANG" loading="lazy" decoding="async">
                             <div class="hover-overlay"><span class="explore-btn">View Details ↗</span></div>
                         </div>
                         <div class="card-info">
@@ -337,8 +339,8 @@
                         <div class="timeline-dot glow-blue"></div>
                         <div class="timeline-content glass-card group" onclick="openModal('modal-xactitude-gallery')" style="cursor: pointer;">
                             <div class="card-graphic timeline-img" style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px; position: relative; background: rgba(0,0,0,0.5);">
-                                <img src="assets/xactitude-1.jpeg" style="width: 100%; height: 100%; object-fit: cover;" alt="XACTITUDE Highlight 1">
-                                <img src="assets/xactitude-3.png" style="width: 100%; height: 100%; object-fit: cover;" alt="XACTITUDE Highlight 2">
+                                <img src="assets/xactitude-1.jpeg" style="width: 100%; height: 100%; object-fit: cover;" alt="XACTITUDE Highlight 1" loading="lazy" decoding="async">
+                                <img src="assets/xactitude-3.png" style="width: 100%; height: 100%; object-fit: cover;" alt="XACTITUDE Highlight 2" loading="lazy" decoding="async">
                                 <div class="hover-overlay"><span class="explore-btn">View Gallery ↗</span></div>
                             </div>
                             <div class="card-info">
@@ -359,8 +361,8 @@
                         <div class="timeline-dot glow-purple"></div>
                         <div class="timeline-content glass-card group" onclick="openModal('modal-odoo-gallery')" style="cursor: pointer;">
                             <div class="card-graphic timeline-img" style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px; position: relative; background: rgba(0,0,0,0.5);">
-                                <img src="assets/odoo-nmit.jpg" style="width: 100%; height: 100%; object-fit: cover;" alt="Odoo Highlight">
-                                <video src="assets/odoo-3.mp4" autoplay loop muted playsinline style="width: 100%; height: 100%; object-fit: cover; pointer-events: none;"></video>
+                                <img src="assets/odoo-nmit.jpg" style="width: 100%; height: 100%; object-fit: cover;" alt="Odoo Highlight" loading="lazy" decoding="async">
+                                <video src="assets/odoo-3.mp4" autoplay loop muted playsinline preload="metadata" style="width: 100%; height: 100%; object-fit: cover; pointer-events: none;"></video>
                                 <div class="hover-overlay"><span class="explore-btn">View Gallery ↗</span></div>
                             </div>
                             <div class="card-info">
@@ -384,7 +386,7 @@
                         <div class="timeline-dot glow-blue"></div>
                         <div class="timeline-content glass-card group" onclick="openModal('modal-sih-gallery')" style="cursor: pointer;">
                             <div class="card-graphic timeline-img" style="position: relative;">
-                                <img src="assets/sih-1.jpg" style="width: 100%; height: 100%; object-fit: cover;" alt="SIH Internal Hackathon">
+                                <img src="assets/sih-1.jpg" style="width: 100%; height: 100%; object-fit: cover;" alt="SIH Internal Hackathon" loading="lazy" decoding="async">
                                 <div class="hover-overlay"><span class="explore-btn">View Gallery ↗</span></div>
                             </div>
                             <div class="card-info">
@@ -1850,7 +1852,7 @@
                         <div style="position: absolute; width: 100%; height: 100%; border-radius: 50%; background: radial-gradient(circle, rgba(99,102,241,0.25) 0%, transparent 65%); z-index: -1;"></div>
                         
                         <div class="glass-card" style="padding: 24px; border-radius: 36px; transform: scale(1); transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275); width: 85%; max-width: 420px; border: 1px solid rgba(255,255,255,0.15);" onmouseover="this.style.transform='scale(1.03)'" onmouseout="this.style.transform='scale(1)'">
-                            <img src="assets/contact.png" alt="Sujan Avatar" style="width: 100%; height: auto; border-radius: 24px; box-shadow: 0 20px 40px rgba(0,0,0,0.6); object-fit: cover; aspect-ratio: 4/5;">
+                            <img src="assets/contact.png" alt="Sujan Avatar" loading="lazy" decoding="async" style="width: 100%; height: auto; border-radius: 24px; box-shadow: 0 20px 40px rgba(0,0,0,0.6); object-fit: cover; aspect-ratio: 4/5;">
                             <div style="margin-top: 25px; text-align: center;">
                                 <h3 style="font-size: 1.8rem; margin-bottom: 5px; font-weight: 800; font-family: 'Outfit', sans-serif;">Sujan</h3>
                                 <p style="color: #a1c4fd; margin: 0; font-size: 1.05rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;">AI Engineer</p>
@@ -2048,10 +2050,10 @@
                 <h3 class="modal-subtitle">Event Photos & Presentation</h3>
             </div>
             <div class="modal-body" style="display: flex; flex-direction: column; gap: 30px; padding-top: 15px;">
-                <img src="assets/xactitude-1.jpeg" style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
-                <video src="assets/xactitude-video.mp4" autoplay loop muted controls style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);"></video>
-                <img src="assets/xactitude-2.jpeg" style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
-                <img src="assets/xactitude-3.png" style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                <img src="assets/xactitude-1.jpeg" loading="lazy" decoding="async" style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                <video src="assets/xactitude-video.mp4" preload="none" loop muted playsinline controls style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);"></video>
+                <img src="assets/xactitude-2.jpeg" loading="lazy" decoding="async" style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                <img src="assets/xactitude-3.png" loading="lazy" decoding="async" style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
             </div>
         </div>
     </div>
@@ -2066,9 +2068,9 @@
                 <h3 class="modal-subtitle">Event Photos & Presentation</h3>
             </div>
             <div class="modal-body" style="display: flex; flex-direction: column; gap: 30px; padding-top: 15px;">
-                <img src="assets/odoo-nmit.jpg" style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
-                <video src="assets/odoo-3.mp4" autoplay loop muted playsinline style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); pointer-events: none;"></video>
-                <video src="assets/odoo-video.mp4" autoplay loop muted playsinline style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); pointer-events: none;"></video>
+                <img src="assets/odoo-nmit.jpg" loading="lazy" decoding="async" style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                <video src="assets/odoo-3.mp4" preload="none" loop muted playsinline style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); pointer-events: none;"></video>
+                <video src="assets/odoo-video.mp4" preload="none" loop muted playsinline style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); pointer-events: none;"></video>
             </div>
         </div>
     </div>
@@ -2083,7 +2085,7 @@
                 <h3 class="modal-subtitle">Event Photos</h3>
             </div>
             <div class="modal-body" style="display: flex; flex-direction: column; gap: 30px; padding-top: 15px;">
-                <img src="assets/sih-1.jpg" style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                <img src="assets/sih-1.jpg" loading="lazy" decoding="async" style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
             </div>
         </div>
     </div>
