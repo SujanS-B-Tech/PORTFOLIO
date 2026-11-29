@@ -30,7 +30,13 @@ http.createServer((req, res) => {
         return;
     }
 
-    let filePath = '.' + decodeURI(baseURL);
+    let decodedPath = baseURL;
+    try {
+        decodedPath = decodeURIComponent(baseURL);
+    } catch (e) {
+        decodedPath = decodeURI(baseURL);
+    }
+    let filePath = '.' + decodedPath;
     if (filePath == './') {
         filePath = './index.html';
     }
