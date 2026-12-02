@@ -203,6 +203,10 @@ const sectionMap = {
     'achievement': 'tab-achievements',
     'achievements': 'tab-achievements',
     'tab-achievements': 'tab-achievements',
+    'expo': 'tab-expo',
+    'student-expo': 'tab-expo',
+    'gesturedrive': 'tab-expo',
+    'tab-expo': 'tab-expo',
     'contact': 'tab-contact',
     'tab-contact': 'tab-contact'
 };
@@ -214,6 +218,7 @@ const cleanHashMap = {
     'tab-events': 'events',
     'tab-certifications': 'certificate',
     'tab-achievements': 'achievements',
+    'tab-expo': 'expo',
     'tab-contact': 'contact'
 };
 
@@ -448,7 +453,7 @@ function closeModal(event, modalId) {
     }
 }
 
-// Global ESC key listener to close topmost active modal
+// Global keyboard navigation for modals & Expo lightbox
 document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
         const activeModals = document.querySelectorAll('.modal-overlay.active');
@@ -456,7 +461,92 @@ document.addEventListener('keydown', (e) => {
             const topModal = activeModals[activeModals.length - 1];
             closeModal(null, topModal.id);
         }
+    } else if (e.key === 'ArrowRight') {
+        const expoLightbox = document.getElementById('modal-expo-lightbox');
+        if (expoLightbox && expoLightbox.classList.contains('active')) {
+            navigateExpoLightbox(1);
+        }
+    } else if (e.key === 'ArrowLeft') {
+        const expoLightbox = document.getElementById('modal-expo-lightbox');
+        if (expoLightbox && expoLightbox.classList.contains('active')) {
+            navigateExpoLightbox(-1);
+        }
     }
+});
+
+// ==========================================
+// STUDENT EXPO — GESTUREDRIVE X GALLERY VIEWER
+// ==========================================
+const EXPO_GALLERY_DATA = [
+    {
+        src: 'assets/expo/gesturedrive-expo-primary.jpg',
+        title: 'GestureDrive X Exhibition Showcase',
+        caption: 'Presenting GestureDrive X in front of the live Need for Speed Heat display and webcam tracking window.'
+    },
+    {
+        src: 'assets/expo/gesturedrive-expo-visitor-interaction.jpg',
+        title: 'Interactive Hands-On Visitor Experience',
+        caption: 'Expo visitors steering Need for Speed Heat in real time using natural hand gestures while peers watch the display.'
+    },
+    {
+        src: 'assets/expo/gesturedrive-expo-poster.jpg',
+        title: 'Official Student Expo Technical Poster',
+        caption: 'Exhibition architecture poster detailing MediaPipe hand tracking, gesture mapping, system flow, and tech stack.'
+    },
+    {
+        src: 'assets/expo/gesturedrive-expo-live-demo.jpg',
+        title: 'Live Technical Demonstration & Explanation',
+        caption: 'Demonstrating real-time hand gesture controls and explaining the computer vision pipeline to visiting students.'
+    }
+];
+
+let currentExpoIndex = 0;
+
+function renderExpoLightbox() {
+    const item = EXPO_GALLERY_DATA[currentExpoIndex];
+    if (!item) return;
+
+    const img = document.getElementById('expo-lightbox-img');
+    const title = document.getElementById('expo-lightbox-title');
+    const caption = document.getElementById('expo-lightbox-caption');
+    const counter = document.getElementById('expo-lightbox-counter');
+    const rawLink = document.getElementById('expo-lightbox-raw-link');
+
+    if (img) {
+        img.src = item.src;
+        img.alt = item.title;
+    }
+    if (title) title.textContent = item.title;
+    if (caption) caption.textContent = item.caption;
+    if (counter) counter.textContent = `${currentExpoIndex + 1} / ${EXPO_GALLERY_DATA.length}`;
+    if (rawLink) rawLink.href = item.src;
+
+    document.querySelectorAll('.expo-lightbox-thumb').forEach((thumb, idx) => {
+        thumb.classList.toggle('active', idx === currentExpoIndex);
+    });
+}
+
+function openExpoLightbox(index = 0) {
+    currentExpoIndex = Math.max(0, Math.min(EXPO_GALLERY_DATA.length - 1, index));
+    renderExpoLightbox();
+    openModal('modal-expo-lightbox');
+}
+
+function navigateExpoLightbox(direction) {
+    currentExpoIndex = (currentExpoIndex + direction + EXPO_GALLERY_DATA.length) % EXPO_GALLERY_DATA.length;
+    renderExpoLightbox();
+}
+
+window.openExpoLightbox = openExpoLightbox;
+window.navigateExpoLightbox = navigateExpoLightbox;
+
+document.querySelectorAll('#tab-expo [role="button"]').forEach(el => {
+    el.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            el.click();
+        }
+    });
 });
 
 // Open full-size evidence screenshot lightbox

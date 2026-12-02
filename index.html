@@ -61,6 +61,7 @@
                 <a href="#events">Events</a>
                 <a href="#certificate">Certifications</a>
                 <a href="#achievements">Achievements</a>
+                <a href="#expo">Expo</a>
                 <a href="#contact">Contact</a>
             </nav>
             <div class="hamburger">
@@ -2112,6 +2113,148 @@
             </div>
         </div>
 
+        <!-- STUDENT EXPO SECTION: BEYOND THE CODE -->
+        <section id="tab-expo" class="tab-content" style="padding-top: 10vh; pointer-events: auto; position: relative; min-height: 100vh;" aria-label="Beyond the Code — Bringing Innovation to Life, College Student Expo">
+            <span id="expo" style="position: absolute; top: 0; left: 0; height: 1px; width: 1px; opacity: 0; pointer-events: none;"></span>
+            <span id="student-expo" style="position: absolute; top: 0; left: 0; height: 1px; width: 1px; opacity: 0; pointer-events: none;"></span>
+
+            <div class="expo-layout">
+                <div class="premium-header" style="margin-bottom: 40px;">
+                    <div class="expo-category-eyebrow">
+                        <span>🎯</span> Technical Exhibition &nbsp;|&nbsp; Project Demonstration &nbsp;|&nbsp; Student Innovation
+                    </div>
+                    <h2 class="gradient-title" style="font-size: 3rem;">Beyond the Code — Bringing Innovation to Life</h2>
+                    <p class="premium-subtitle">College Student Expo • Live Interactive Demonstration of <strong style="color: #fff;">GestureDrive X</strong></p>
+                </div>
+
+                <!-- Primary Split Showcase: 1st Photo Primary + Story + Project Highlight -->
+                <div class="expo-showcase-grid">
+                    <div class="expo-featured-frame" onclick="openExpoLightbox(0)" role="button" tabindex="0" aria-label="Expand GestureDrive X primary exhibition photograph">
+                        <div class="expo-featured-media">
+                            <img src="assets/expo/gesturedrive-expo-primary.jpg" alt="Sujan presenting GestureDrive X at the College Student Expo with Need for Speed Heat and live webcam tracking" loading="lazy" decoding="async">
+                            <div class="story-media-badges">
+                                <span class="status-badge status-cyan">College Student Expo</span>
+                                <span class="status-badge status-blue">Featured Exhibition</span>
+                            </div>
+                        </div>
+                        <div class="expo-featured-meta-bar">
+                            <div class="expo-featured-caption">
+                                Live Smartboard &amp; Webcam Tracking Setup
+                                <span>Demonstrating Need for Speed Heat controlled via real-time hand gestures</span>
+                            </div>
+                            <span class="expo-expand-pill">Expand Photo 🔍</span>
+                        </div>
+                    </div>
+
+                    <div class="expo-narrative-panel">
+                        <div class="expo-story-box">
+                            <div class="expo-story-eyebrow">The Exhibition Story</div>
+                            <p>I had the opportunity to showcase <strong>GestureDrive X</strong> at our college Student Expo, presenting a webcam-based hand gesture control system that allows users to play <strong>Need for Speed Heat</strong> using simple hand movements instead of a traditional controller.</p>
+                            <p>The experience gave me an opportunity to demonstrate the project, explain its working principles, interact with visitors, and share the idea behind the development.</p>
+                            <p>Watching people experience something I had built was especially rewarding. Beyond the technical demonstration, the event helped me develop my presentation skills, confidence, communication, and ability to explain technical concepts to different audiences.</p>
+                            <p>A memorable experience combining technology, practical learning, and real-world interaction.</p>
+                        </div>
+
+                        <div class="expo-project-card">
+                            <div class="expo-project-header">
+                                <div>
+                                    <span class="status-badge status-indigo" style="margin-bottom: 6px;">Featured Project</span>
+                                    <h3 class="expo-project-title">🎮 GestureDrive X</h3>
+                                </div>
+                                <span class="glass-badge">Python • OpenCV • MediaPipe</span>
+                            </div>
+                            <p class="expo-project-desc">A webcam-based hand gesture control system designed to bring a more interactive gaming experience to Need for Speed Heat.</p>
+                            <div class="expo-features-list">
+                                <div class="expo-feature-item">📷 Webcam-based hand tracking</div>
+                                <div class="expo-feature-item">✋ Real-time gesture recognition</div>
+                                <div class="expo-feature-item">🏎️ Gesture-driven vehicle controls</div>
+                                <div class="expo-feature-item">🕹️ Interactive gaming demonstration</div>
+                            </div>
+                            <div class="story-actions-row" style="padding-top: 10px;">
+                                <button type="button" class="btn-action btn-primary-action" onclick="openExpoLightbox(0)">View Exhibition Gallery (4) 🖼️</button>
+                                <a href="https://github.com/SujanS-B-Tech/GESTURECONTROL_NFS-EXPO" target="_blank" rel="noopener noreferrer" class="btn-action">GitHub Repository ↗</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Asymmetric Editorial Gallery -->
+                <div class="expo-gallery-header">
+                    <div>
+                        <h3 class="expo-gallery-heading">Exhibition Moments &amp; Live Interaction</h3>
+                        <p class="expo-gallery-sub">Click any photograph to open the full-resolution gallery viewer with next/previous navigation.</p>
+                    </div>
+                    <button type="button" class="btn-action" style="flex: 0 0 auto; padding: 8px 16px;" onclick="openExpoLightbox(0)">Open Gallery Viewer ↗</button>
+                </div>
+
+                <div class="expo-asymmetric-gallery">
+                    <div class="expo-gallery-row-asymmetric">
+                        <div class="expo-photo-card" onclick="openExpoLightbox(1)" role="button" tabindex="0" aria-label="Expand interactive visitor demonstration photo">
+                            <div class="expo-photo-wrap">
+                                <img src="assets/expo/gesturedrive-expo-visitor-interaction.jpg" alt="Student visitor steering Need for Speed Heat with two-handed air gestures while crowd and faculty watch at the College Student Expo" loading="lazy" decoding="async">
+                            </div>
+                            <div class="expo-photo-caption">
+                                <div class="expo-photo-caption-text">
+                                    <strong>Hands-On Visitor Interaction</strong>
+                                    <span>Visitors testing GestureDrive X live in front of peers and faculty observers</span>
+                                </div>
+                                <span class="expo-expand-pill">View 🔍</span>
+                            </div>
+                        </div>
+
+                        <div class="expo-photo-card" onclick="openExpoLightbox(2)" role="button" tabindex="0" aria-label="Expand GestureDrive official exhibition poster">
+                            <div class="expo-photo-wrap">
+                                <img src="assets/expo/gesturedrive-expo-poster.jpg" alt="Official GestureDrive Student Expo technical poster detailing MediaPipe hand tracking, system flow, and technologies" loading="lazy" decoding="async">
+                            </div>
+                            <div class="expo-photo-caption">
+                                <div class="expo-photo-caption-text">
+                                    <strong>Technical Exhibition Poster</strong>
+                                    <span>System flow, gesture mapping, and technology stack overview</span>
+                                </div>
+                                <span class="expo-expand-pill">View 🔍</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="expo-photo-banner" onclick="openExpoLightbox(3)" role="button" tabindex="0" aria-label="Expand live demonstration and explanation photo">
+                        <div class="expo-photo-wrap">
+                            <img src="assets/expo/gesturedrive-expo-live-demo.jpg" alt="Sujan explaining GestureDrive X live at the smartboard and laptop while students watch the Need for Speed Heat gameplay" loading="lazy" decoding="async">
+                        </div>
+                        <div class="expo-photo-banner-info">
+                            <span class="status-badge status-blue" style="align-self: flex-start; margin-bottom: 0;">Live Walkthrough</span>
+                            <h4>Demonstrating Computer Vision in Real Time</h4>
+                            <p>Walking expo visitors through how live webcam frames are processed via hand-landmark detection to translate natural hand movements into responsive in-game steering and speed controls.</p>
+                            <span class="expo-expand-pill" style="align-self: flex-start;">Inspect Full Moment 🔍</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Four Experience Highlights -->
+                <div class="expo-highlights-grid">
+                    <div class="expo-highlight-card">
+                        <div class="expo-highlight-icon">🎯</div>
+                        <h4>Project Demonstration</h4>
+                        <p>Presented GestureDrive X to expo visitors through live gameplay and hardware setup.</p>
+                    </div>
+                    <div class="expo-highlight-card">
+                        <div class="expo-highlight-icon">💬</div>
+                        <h4>Technical Communication</h4>
+                        <p>Explained the concept, tracking pipeline, and working process to diverse audiences.</p>
+                    </div>
+                    <div class="expo-highlight-card">
+                        <div class="expo-highlight-icon">🤝</div>
+                        <h4>Interactive Experience</h4>
+                        <p>Engaged directly with visitors as they tried gesture-driven racing hands-on.</p>
+                    </div>
+                    <div class="expo-highlight-card">
+                        <div class="expo-highlight-icon">🚀</div>
+                        <h4>Personal Growth</h4>
+                        <p>Improved confidence, public presentation skills, and practical real-world learning.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <div id="tab-contact" class="tab-content" style="overflow-y: auto; pointer-events: auto; height: 100vh; position: relative;">
             <span id="contact" style="position: absolute; top: 0; left: 0; height: 1px; width: 1px; opacity: 0; pointer-events: none;"></span>
             <div class="premium-project-layout" style="margin-top: 10vh; max-width: 1200px; margin-left: auto; margin-right: auto; padding-right: 40px; padding-left: 20px; position: relative;">
@@ -2548,6 +2691,43 @@
                 <div class="project-actions" style="margin-top: 8px;">
                     <button type="button" class="btn-action" onclick="openEvidenceLightbox('assets/achievements/codevita/codevita-season14-summary.jpg', 'TCS CodeVita Season 14 – Submission Summary Overview')">View Summary Overview 🔍</button>
                     <button type="button" class="btn-action btn-primary-action" onclick="closeModal(null, 'modal-codevita-achievement')">Close Details</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- EXPO GALLERY LIGHTBOX VIEWER -->
+    <div id="modal-expo-lightbox" class="modal-overlay lightbox-overlay" onclick="closeModal(event, 'modal-expo-lightbox')" role="dialog" aria-modal="true" aria-labelledby="expo-lightbox-title">
+        <div class="modal-content" onclick="event.stopPropagation()" style="background: rgba(10,12,18,0.98); width: 96%; max-width: 1120px; padding: 26px; text-align: center;">
+            <div class="modal-close" onclick="closeModal(null, 'modal-expo-lightbox')" title="Close Gallery">×</div>
+            <div class="modal-header" style="margin-bottom: 14px; padding-bottom: 12px;">
+                <span class="status-badge status-cyan" id="expo-lightbox-counter" style="margin-bottom: 6px;">1 / 4</span>
+                <h3 class="modal-title" id="expo-lightbox-title" style="font-size: 1.35rem; margin: 0;">GestureDrive X Exhibition Showcase</h3>
+                <p id="expo-lightbox-caption" style="font-size: 0.85rem; color: #94a3b8; margin: 6px 0 0 0;"></p>
+            </div>
+            <div class="modal-body" style="display: flex; flex-direction: column; align-items: center; gap: 16px;">
+                <div class="expo-lightbox-stage">
+                    <button type="button" class="expo-lightbox-nav" onclick="navigateExpoLightbox(-1)" aria-label="Previous photo" title="Previous (Left Arrow)">‹</button>
+                    <img id="expo-lightbox-img" src="" alt="GestureDrive X Student Expo photograph" style="max-width: calc(100% - 110px); max-height: 62vh; width: auto; height: auto; object-fit: contain; border-radius: 10px; border: 1px solid rgba(255,255,255,0.15); box-shadow: 0 20px 50px rgba(0,0,0,0.85);">
+                    <button type="button" class="expo-lightbox-nav" onclick="navigateExpoLightbox(1)" aria-label="Next photo" title="Next (Right Arrow)">›</button>
+                </div>
+                <div class="expo-lightbox-thumbs" aria-label="Gallery thumbnails">
+                    <div class="expo-lightbox-thumb active" onclick="openExpoLightbox(0)" title="Featured Exhibition Photo">
+                        <img src="assets/expo/gesturedrive-expo-primary.jpg" alt="Thumbnail 1">
+                    </div>
+                    <div class="expo-lightbox-thumb" onclick="openExpoLightbox(1)" title="Visitor Interaction">
+                        <img src="assets/expo/gesturedrive-expo-visitor-interaction.jpg" alt="Thumbnail 2">
+                    </div>
+                    <div class="expo-lightbox-thumb" onclick="openExpoLightbox(2)" title="Exhibition Poster">
+                        <img src="assets/expo/gesturedrive-expo-poster.jpg" alt="Thumbnail 3">
+                    </div>
+                    <div class="expo-lightbox-thumb" onclick="openExpoLightbox(3)" title="Live Technical Walkthrough">
+                        <img src="assets/expo/gesturedrive-expo-live-demo.jpg" alt="Thumbnail 4">
+                    </div>
+                </div>
+                <div class="project-actions" style="width: 100%; max-width: 520px; margin-top: 0;">
+                    <a id="expo-lightbox-raw-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-action">Open Full Image ↗</a>
+                    <button type="button" class="btn-action btn-primary-action" onclick="closeModal(null, 'modal-expo-lightbox')">Close Viewer</button>
                 </div>
             </div>
         </div>
