@@ -18,8 +18,6 @@ http.createServer((req, res) => {
         '/project': '/#project',
         '/projects': '/#project',
         '/events': '/#events',
-        '/expo': '/#expo',
-        '/student-expo': '/#expo',
         '/achievement': '/#achievements',
         '/achievements': '/#achievements',
         '/contact': '/#contact'

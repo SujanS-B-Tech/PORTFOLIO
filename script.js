@@ -203,10 +203,6 @@ const sectionMap = {
     'achievement': 'tab-achievements',
     'achievements': 'tab-achievements',
     'tab-achievements': 'tab-achievements',
-    'expo': 'tab-expo',
-    'student-expo': 'tab-expo',
-    'gesturedrive': 'tab-expo',
-    'tab-expo': 'tab-expo',
     'contact': 'tab-contact',
     'tab-contact': 'tab-contact'
 };
@@ -218,7 +214,6 @@ const cleanHashMap = {
     'tab-events': 'events',
     'tab-certifications': 'certificate',
     'tab-achievements': 'achievements',
-    'tab-expo': 'expo',
     'tab-contact': 'contact'
 };
 
@@ -540,7 +535,7 @@ function navigateExpoLightbox(direction) {
 window.openExpoLightbox = openExpoLightbox;
 window.navigateExpoLightbox = navigateExpoLightbox;
 
-document.querySelectorAll('#tab-expo [role="button"]').forEach(el => {
+document.querySelectorAll('[onclick*="openExpoLightbox"][role="button"]').forEach(el => {
     el.addEventListener('keydown', (e) => {
         if (e.key === 'Enter' || e.key === ' ') {
             e.preventDefault();
