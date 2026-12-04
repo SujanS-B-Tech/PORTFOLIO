@@ -1,0 +1,248 @@
+[
+  {
+    "id": "agroneon",
+    "modalId": "modal-agroneon",
+    "name": "AGRINEON AI",
+    "subtitle": "Explainable AI for Smart Farming",
+    "category": "AgriTech / AI Platform",
+    "status": "SIH 2026 — Nominated",
+    "statusType": "Prototype / SIH 2026 Institutional Nominee",
+    "badgeClass": "status-gold",
+    "summary": "Explainable AI crop advisory, disease diagnostics, and farm economics built to give farmers transparent decision context.",
+    "overview": "AGRINEON AI is a smart agriculture platform focused on making Artificial Intelligence accessible and practical for farmers by unifying crop advisory, disease diagnostics, market intelligence, farm economics, and conversational assistance.",
+    "problem": "Agricultural recommendations often lack transparent reasoning, leaving farmers without clear context for why specific crops, treatments, or input budgets are suggested alongside scattered market and cost calculations.",
+    "solution": "Built an explainable AI-powered platform that accompanies crop recommendations with clear reasoning, disease diagnosis assistance, market intelligence, profit/seed/fertilizer/labour calculators, and an AI voice/chat assistant backed by FastAPI and PostgreSQL.",
+    "contribution": {
+      "scope": "Team Leadership & AI/ML Architecture (Team TECH NEON)",
+      "cardIndicator": "Team Lead & AI/ML Architect (Team TECH NEON)",
+      "details": "Led Team TECH NEON during the Smart India Hackathon (SIH) 2026 internal round in architecting AGRINEON AI alongside SATYARANG and presenting the solution to senior evaluation panels. Collaborated with the team on project architecture and implementation."
+    },
+    "cardTech": ["Python", "FastAPI", "React.js", "PostgreSQL"],
+    "techGroups": [
+      { "group": "Languages", "items": ["Python", "JavaScript"] },
+      { "group": "Frontend", "items": ["React.js"] },
+      { "group": "Backend & Auth", "items": ["FastAPI", "SQLAlchemy ORM", "JWT"] },
+      { "group": "Database", "items": ["PostgreSQL"] },
+      { "group": "AI / Capabilities", "items": ["Explainable Crop Advisory", "Disease Diagnostics", "AI Voice/Chat Assistant"] }
+    ],
+    "features": [
+      "Explainable AI-based crop recommendations and agricultural advisory",
+      "Disease diagnosis assistance and market intelligence",
+      "Farm economics, profit estimation, and seed/fertilizer/labour calculations",
+      "AI voice/chat assistant with personalized insights",
+      "JWT authentication and persistent PostgreSQL database backend"
+    ],
+    "repositoryUrl": "https://github.com/SujanS-B-Tech/AGRINEON-AI-SIH-Abstract",
+    "demoUrl": null,
+    "conceptOnly": false,
+    "image": "assets/agroneon.webp",
+    "imageAlt": "AGRINEON AI smart farming interface preview",
+    "imageCaption": null,
+    "imageWidth": 1918,
+    "imageHeight": 1078,
+    "filterTags": ["ai-ml", "full-stack"]
+  },
+  {
+    "id": "dayflow",
+    "modalId": "modal-dayflow",
+    "name": "DayFlow HRMS",
+    "subtitle": "Centralized Human Resource Management System",
+    "category": "Enterprise SaaS / Full Stack",
+    "status": "Hackathon Participation",
+    "statusType": "Hackathon Project (Odoo × NMIT Bangalore 2026)",
+    "badgeClass": "status-purple",
+    "summary": "Dual-role HRMS unifying check-in/out attendance, multi-stage leave approvals, and payroll workflows in a 24-hour sprint.",
+    "overview": "DayFlow is a centralized Human Resource Management System developed during the 24-hour Odoo × NMIT Bangalore Hackathon 2026 by Team Tech Neon, bringing employee records, attendance tracking, leave requests, notifications, and payroll administration into one platform.",
+    "problem": "Managing employee check-ins, multi-tier leave approvals, notifications, and payroll dependencies across fragmented tools creates administrative overhead and data inconsistencies for growing teams.",
+    "solution": "Built a dual-role full-stack HRMS prototype during the 24-hour sprint: employees can check in/out and submit leave requests while administrators monitor attendance, approve leaves, and manage payroll through FastAPI REST endpoints and PostgreSQL.",
+    "contribution": {
+      "scope": "Team Leadership & Database Engineering (Team Tech Neon)",
+      "cardIndicator": "Team Lead & PostgreSQL Developer (Team Tech Neon)",
+      "details": "Served as Team Lead and PostgreSQL Database Developer for Team Tech Neon during the 24-hour Odoo × NMIT Bangalore Hackathon 2026. Designed the relational PostgreSQL schema, managed relational integrity across attendance/leave/payroll entities, and integrated database workflows with the FastAPI backend while collaborating with teammates on the React frontend."
+    },
+    "cardTech": ["FastAPI", "React", "Vite", "PostgreSQL"],
+    "techGroups": [
+      { "group": "Languages", "items": ["Python", "JavaScript", "SQL"] },
+      { "group": "Frontend", "items": ["React.js", "Vite", "Tailwind CSS", "Axios"] },
+      { "group": "Backend & Auth", "items": ["FastAPI", "JWT"] },
+      { "group": "Database", "items": ["PostgreSQL"] }
+    ],
+    "features": [
+      "Role-based dual access for Employees and Administrators",
+      "Real-time check-in and check-out attendance tracking",
+      "Leave application and multi-stage approval workflow",
+      "Administrative dashboards, reporting, and payroll integration"
+    ],
+    "repositoryUrl": "https://github.com/SujanS-B-Tech/odoo-hackathon-2026-Tech-Neon",
+    "demoUrl": null,
+    "conceptOnly": false,
+    "image": "assets/dayflow.png",
+    "imageAlt": "DayFlow HRMS temporary placeholder graphic",
+    "imageCaption": "Temporary placeholder graphic (assets/dayflow.png) — replace with verified product screenshot when available.",
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "filterTags": ["full-stack"]
+  },
+  {
+    "id": "saferoute",
+    "modalId": "modal-saferoute",
+    "name": "SafeRoute AI",
+    "subtitle": "AI-Assisted Safety Navigation",
+    "category": "Navigation / AI & Privacy",
+    "status": "Phase 1 Prototype",
+    "statusType": "Prototype",
+    "badgeClass": "status-blue",
+    "summary": "Evidence-aware route evaluation platform pairing safety-related indicators and data confidence metrics with privacy-centric design.",
+    "overview": "SafeRoute AI is an AI-assisted, evidence-aware navigation platform developed in collaboration with Sathiya Shalini to help travelers evaluate routes using safety-related indicators alongside standard navigation metrics.",
+    "problem": "Standard navigation tools prioritize travel time and distance while offering little visibility into route safety indicators or how confident the underlying indicator data is.",
+    "solution": "Implemented a Phase 1 prototype featuring dynamic route scoring, data confidence indicators, interactive map reporting, and a privacy-focused architecture that minimizes unnecessary user data exposure.",
+    "contribution": {
+      "scope": "Collaborative Development (with Sathiya Shalini)",
+      "cardIndicator": "Developer — Architecture & Security (with Sathiya Shalini)",
+      "details": "Collaborated with Sathiya Shalini as Developer on the project architecture, route evaluation framework, privacy-centric design, and security implementation."
+    },
+    "cardTech": ["Full-Stack", "Route Scoring", "Privacy Design", "Auth"],
+    "techGroups": [
+      { "group": "Architecture", "items": ["Full-Stack Application Architecture"] },
+      { "group": "Core Logic", "items": ["Route Evaluation Framework", "Custom Scoring Algorithms"] },
+      { "group": "Security & Privacy", "items": ["Secure Authentication", "Privacy-Centric Data Models"] }
+    ],
+    "features": [
+      "Dynamic route scoring and evidence-aware safety assessment",
+      "Interactive map interface and structured route reporting",
+      "Data confidence indicators for evaluated pathways",
+      "Privacy-focused architecture avoiding unneeded data exposure"
+    ],
+    "repositoryUrl": "https://github.com/SujanS-B-Tech/saferoute-ai",
+    "demoUrl": null,
+    "conceptOnly": false,
+    "image": "assets/saferoute-ai.png",
+    "imageAlt": "SafeRoute AI route evaluation preview",
+    "imageCaption": null,
+    "imageWidth": 1918,
+    "imageHeight": 1078,
+    "filterTags": ["ai-ml", "full-stack"]
+  },
+  {
+    "id": "telehealth",
+    "modalId": "modal-telehealth",
+    "name": "AI Telehealth",
+    "subtitle": "Intelligent Healthcare Assistant",
+    "category": "Healthcare Tech / CV & NLP",
+    "status": "Hackathon Project (XACTITUDE 2026 — 2nd Round)",
+    "statusType": "Hackathon Project (24-Hr Prototype — 2nd Round Selection)",
+    "badgeClass": "status-purple",
+    "summary": "Browser-based telehealth assistant combining client-side facial emotion tracking, speech analysis, and symptom check flows.",
+    "overview": "AI Telehealth (Tele AI Health Assistant) is a browser-based platform built by Team TECH NEON during the 24-hour XACTITUDE 2026 Hackathon (selected for the 2nd Round), combining computer vision, Web Speech API analysis, symptom checking, and patient/doctor portal views.",
+    "problem": "Remote digital health interactions often miss real-time emotional cues and structured symptom triage unless heavy server-side pipelines are configured.",
+    "solution": "Created a client-side browser environment using TensorFlow.js and MediaPipe for facial expression recognition (happiness, sadness, anger, fear, neutral) paired with Web Speech API pattern analysis, a conversational symptom checker, mood journal logging, and dedicated Patient/Doctor views.",
+    "contribution": {
+      "scope": "Team Collaboration & AI Development (Team TECH NEON)",
+      "cardIndicator": "AI Developer & Presentation Lead (Team TECH NEON)",
+      "details": "Built as part of Team TECH NEON during the 24-hour XACTITUDE 2026 Hackathon at Kristu Jayanti University, serving as AI Developer and Presentation Lead—collaborating on the project architecture, symptom-check flows, conversational prompts, and live 2nd-round jury demonstration."
+    },
+    "cardTech": ["TensorFlow.js", "MediaPipe", "Web Speech API", "JavaScript"],
+    "techGroups": [
+      { "group": "Languages", "items": ["HTML5", "CSS3", "JavaScript (ES6)"] },
+      { "group": "AI / Computer Vision / NLP", "items": ["TensorFlow.js", "MediaPipe", "Web Speech API"] },
+      { "group": "Storage", "items": ["LocalStorage", "SessionStorage"] }
+    ],
+    "features": [
+      "Real-time browser facial emotion recognition (5 expression states)",
+      "Web Speech API pattern analysis for emotional distress indicators",
+      "Conversational symptom checker and mood journal timeline",
+      "Dedicated Patient and Doctor portal dashboards"
+    ],
+    "repositoryUrl": "https://github.com/SujanS-B-Tech/AI-Telehealth-Platform",
+    "demoUrl": null,
+    "conceptOnly": false,
+    "image": "assets/healthcare.jpg",
+    "imageAlt": "AI Telehealth platform interface preview",
+    "imageCaption": null,
+    "imageWidth": 800,
+    "imageHeight": 450,
+    "filterTags": ["ai-ml", "computer-vision", "healthcare"]
+  },
+  {
+    "id": "sevasakshi",
+    "modalId": "modal-sevasakshi",
+    "name": "SEVASAKSHI",
+    "subtitle": "Smart NGO Inspection & Monitoring Platform",
+    "category": "GovTech / SIH26095",
+    "status": "GovTech Concept",
+    "statusType": "Concept (SIH 2026 — Problem Statement SIH26095)",
+    "badgeClass": "status-purple",
+    "summary": "Offline-first AI NGO monitoring architecture with geo-tagged evidence, YOLOv8 liveness checks, and PMU analytics.",
+    "overview": "SEVASAKSHI is an AI-powered mobile and web platform conceptualized by Team TECH NEON (Team ID: 187119) for Smart India Hackathon problem statement SIH26095 (Department of Social Justice & Empowerment) to modernize NGO inspection workflows.",
+    "problem": "Traditional paper-based NGO auditing for the Department of Social Justice & Empowerment (DoSJE) lacks reliable geo-tagged photo evidence, automated anomaly/duplication checks, and offline synchronization in low-connectivity field areas.",
+    "solution": "Architected an offline-first Flutter field inspection app and React PMU web dashboard backed by FastAPI, PostgreSQL/PostGIS, and Redis, incorporating a YOLOv8/OpenCV/TensorFlow Lite verification layer for face liveness, duplicate detection, and anomaly flagging.",
+    "contribution": {
+      "scope": "Team Project — Team TECH NEON (Team ID: 187119)",
+      "cardIndicator": "Team TECH NEON (SIH26095 • Team ID: 187119)",
+      "details": "Conceptualized and documented as part of Team TECH NEON (Team ID: 187119) for SIH26095; collaborated with the team on project architecture and implementation design."
+    },
+    "cardTech": ["Flutter", "FastAPI", "PostGIS", "YOLOv8"],
+    "techGroups": [
+      { "group": "Mobile", "items": ["Flutter"] },
+      { "group": "Web Frontend", "items": ["React.js", "Tailwind CSS"] },
+      { "group": "Backend & Spatial DB", "items": ["FastAPI", "PostgreSQL", "PostGIS", "Redis"] },
+      { "group": "AI / Computer Vision", "items": ["YOLOv8", "OpenCV", "TensorFlow Lite"] },
+      { "group": "Security", "items": ["AES-256", "TLS 1.3", "JWT"] }
+    ],
+    "features": [
+      "Offline-first mobile inspection capture with automated sync workflows",
+      "Geo-tagged, timestamped photo evidence and dynamic checklists",
+      "AI verification layer: face liveness, duplicate detection, anomaly flagging",
+      "Centralized PMU web dashboard for audit tracking and analytics"
+    ],
+    "repositoryUrl": "https://github.com/SujanS-B-Tech/SMART-INSPECTION-SEVASAKSHI",
+    "demoUrl": null,
+    "conceptOnly": true,
+    "image": "assets/smartinspect.webp",
+    "imageAlt": "SEVASAKSHI NGO monitoring architecture preview",
+    "imageCaption": null,
+    "imageWidth": 1918,
+    "imageHeight": 1078,
+    "filterTags": ["ai-ml", "computer-vision", "full-stack", "govtech"]
+  },
+  {
+    "id": "satyarang",
+    "modalId": "modal-satyarang",
+    "name": "SATYARANG",
+    "subtitle": "Digital Companion for Field Drug Testing",
+    "category": "Public Safety / SIH26231",
+    "status": "SIH26231 Concept",
+    "statusType": "Concept (SIH 2026 — Institutional Nomination / SIH26231)",
+    "badgeClass": "status-purple",
+    "summary": "Smartphone HSV color-reagent analysis and SHA-256 tamper-evident evidence certificates for field officers.",
+    "overview": "SATYARANG is an AI-assisted digital platform designed for the Narcotics Control Bureau (SIH26231) to support field officers with consistent presumptive color-reagent analysis and tamper-evident digital evidence records.",
+    "problem": "Presumptive color-reagent drug tests in the field are vulnerable to variable ambient lighting interpretation and lack immediate cryptographic chain-of-custody verification.",
+    "solution": "Designed an offline-first smartphone web workflow that applies HSV color-space normalization mapped to a predefined reaction matrix for classification confidence scoring, generating a SHA-256 hashed digital evidence certificate with GPS, timestamp, and officer metadata.",
+    "contribution": {
+      "scope": "Team Leadership & AI/ML Architecture (Team TECH NEON)",
+      "cardIndicator": "Team Lead & AI/ML Architect (Team TECH NEON)",
+      "details": "Led Team TECH NEON during the SIH 2026 Internal Hackathon in architecting SATYARANG and defending its HSV color-space normalization pipeline, threat model, and SHA-256 evidence generation before evaluation panels. Collaborated with the team on system design and concept implementation."
+    },
+    "cardTech": ["HSV Vision", "Node.js", "Express.js", "SHA-256"],
+    "techGroups": [
+      { "group": "Frontend", "items": ["HTML5", "Tailwind CSS", "JavaScript (ES6+)"] },
+      { "group": "Backend", "items": ["Node.js", "Express.js"] },
+      { "group": "AI / Security", "items": ["HSV Color-Space Normalization", "Crypto-JS SHA-256"] }
+    ],
+    "features": [
+      "Offline-first smartphone presumptive color-reaction analysis",
+      "HSV-based image normalization and classification confidence scoring",
+      "SHA-256 tamper-evident digital evidence certificate generation",
+      "GPS, timestamp, and officer identification logging"
+    ],
+    "repositoryUrl": "https://github.com/SujanS-B-Tech/DRUG-TESTING",
+    "demoUrl": null,
+    "conceptOnly": true,
+    "image": "assets/satyarang.png",
+    "imageAlt": "SATYARANG field drug testing system architecture",
+    "imageCaption": null,
+    "imageWidth": 561,
+    "imageHeight": 316,
+    "filterTags": ["ai-ml", "computer-vision", "govtech"]
+  }
+]

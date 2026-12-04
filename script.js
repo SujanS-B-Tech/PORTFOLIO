@@ -190,9 +190,16 @@ const sectionMap = {
     'tab-home': 'tab-home',
     'about': 'tab-about',
     'tab-about': 'tab-about',
+    'domain': 'tab-domains',
+    'domains': 'tab-domains',
+    'tab-domains': 'tab-domains',
     'project': 'tab-project',
     'projects': 'tab-project',
     'tab-project': 'tab-project',
+    'playground': 'tab-playground',
+    'gesture-lab': 'tab-playground',
+    'gesture': 'tab-playground',
+    'tab-playground': 'tab-playground',
     'events': 'tab-events',
     'tab-events': 'tab-events',
     'certificate': 'tab-certifications',
@@ -210,7 +217,9 @@ const sectionMap = {
 const cleanHashMap = {
     'tab-home': 'home',
     'tab-about': 'about',
+    'tab-domains': 'domains',
     'tab-project': 'project',
+    'tab-playground': 'playground',
     'tab-events': 'events',
     'tab-certifications': 'certificate',
     'tab-achievements': 'achievements',
@@ -484,7 +493,7 @@ const EXPO_GALLERY_DATA = [
         caption: 'Expo visitors steering Need for Speed Heat in real time using natural hand gestures while peers watch the display.'
     },
     {
-        src: 'assets/expo/gesturedrive-expo-poster.jpg',
+        src: 'assets/expo/gesturedrive-expo-poster.webp',
         title: 'Official Student Expo Technical Poster',
         caption: 'Exhibition architecture poster detailing MediaPipe hand tracking, gesture mapping, system flow, and tech stack.'
     },
@@ -605,7 +614,7 @@ const CERTIFICATES_DATA = [
         credentialId: "363fb234-9c92-4a40-bc48-722397631c35",
         status: "Online Verified via Unstop",
         verifyUrl: "https://unstop.com/certificate-preview/363fb234-9c92-4a40-bc48-722397631c35",
-        assetUrl: "./certification/unstop%20AMAZON%20CYBERSECURITY%20HACKATHON.jpg",
+        assetUrl: "./certification/unstop%20AMAZON%20CYBERSECURITY%20HACKATHON.webp",
         desc: "Certificate of participation by Sujan S (VSB College of Engineering & Technical Campus) as Team 'Brute Force' in RAKSHAM - AI Cybersecurity Hackathon organized by Indian Institute of Technology (IIT), Delhi and Amazon.in.",
         skills: ["AI Cybersecurity", "Hackathon Participation", "Team Brute Force", "IIT Delhi & Amazon.in", "Unstop"]
     },
@@ -619,7 +628,7 @@ const CERTIFICATES_DATA = [
         credentialId: "d2d8f1fc-7c29-42f7-a1f6-737e33ed99b8",
         status: "Online Verified via Unstop",
         verifyUrl: "https://unstop.com/certificate-preview/d2d8f1fc-7c29-42f7-a1f6-737e33ed99b8",
-        assetUrl: "./certification/codex48%20national%20level%20hackathon.jpg",
+        assetUrl: "./certification/codex48%20national%20level%20hackathon.webp",
         desc: "Certificate of participation by Sujan S (VSB College of Engineering & Technical Campus) as Team 'sujannotagain' in Codex 48 - National-Level Hackathon organized by WeCodeCoders.",
         skills: ["National Hackathon", "Problem Solving", "Team sujannotagain", "WeCodeCoders", "Unstop"]
     },
@@ -633,7 +642,7 @@ const CERTIFICATES_DATA = [
         credentialId: "11ca7777-9498-4248-8949-f95834ff9db3",
         status: "Online Verified via Unstop",
         verifyUrl: "https://unstop.com/certificate-preview/11ca7777-9498-4248-8949-f95834ff9db3",
-        assetUrl: "./certification/CODENEXES%20INDIA%2026%20NATIONAL%20HACKATHON.jpg",
+        assetUrl: "./certification/CODENEXES%20INDIA%2026%20NATIONAL%20HACKATHON.webp",
         desc: "Certificate of participation by Sujan S (VSB College of Engineering & Technical Campus) as Team 'Tech Neon' in CodeNexus India 2026 - National Hackathon organized by WeCodeCoders.",
         skills: ["National Hackathon", "Team Tech Neon", "Collaboration", "WeCodeCoders", "Unstop"]
     },
@@ -647,7 +656,7 @@ const CERTIFICATES_DATA = [
         credentialId: "40e375af-2ed6-42f4-a086-91a4e0a32e97",
         status: "Online Verified via Unstop",
         verifyUrl: "https://unstop.com/certificate-preview/40e375af-2ed6-42f4-a086-91a4e0a32e97",
-        assetUrl: "./certification/codequest%20quix%20india.jpg",
+        assetUrl: "./certification/codequest%20quix%20india.webp",
         desc: "Certificate of participation by Sujan S (VSB College of Engineering & Technical Campus) in CodeQuest Quiz India 2026 organized by WeCodeCoders.",
         skills: ["Technical Quiz", "Problem Solving", "Coding Fundamentals", "WeCodeCoders", "Unstop"]
     },
@@ -661,7 +670,7 @@ const CERTIFICATES_DATA = [
         credentialId: "98754a27-da30-4e73-bdb7-4a6580e61830",
         status: "Online Verified via Unstop",
         verifyUrl: "https://unstop.com/certificate-preview/98754a27-da30-4e73-bdb7-4a6580e61830",
-        assetUrl: "./certification/Compensation%2C%20Benefits%2C%20and%20Total%20Rewards%20unstop.jpg",
+        assetUrl: "./certification/Compensation%2C%20Benefits%2C%20and%20Total%20Rewards%20unstop.webp",
         desc: "Certificate of participation by Sujan S (VSB College of Engineering & Technical Campus) in Compensation, Benefits, and Total Rewards organized by Indian Institute of Management (IIM), Rohtak.",
         skills: ["HR Management", "Total Rewards", "Compensation Strategy", "IIM Rohtak", "Unstop"]
     },
@@ -747,7 +756,8 @@ const CERTIFICATES_DATA = [
         credentialId: "Withheld for privacy (Student ID)",
         status: "Active / Incoming Offer (In Progress)",
         verifyUrl: null,
-        assetUrl: "./certification/OneDrive_1_06-10-2026/CODE%20ALPHA%20INTERNSHIP.jpeg",
+        assetUrl: "./assets/cert-privacy-redacted.svg",
+        privacyRedacted: true,
         desc: "Formal offer for a virtual Artificial Intelligence internship involving hands-on practical assignments and projects.",
         skills: ["Artificial Intelligence", "Practical Assignments", "Applied Projects", "Virtual Internship"]
     },
@@ -887,7 +897,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Not shown on certificate",
         status: "Completed 14-day Internship",
         verifyUrl: null,
-        assetUrl: "./certification/OneDrive_1_06-10-2026/INTERNSHIP%2026.jpeg",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/INTERNSHIP%2026.webp",
         desc: "Completed intensive 14-day internship covering practical machine learning workflows and artificial intelligence implementations.",
         skills: ["AI & ML Exposure", "Applied Machine Learning", "Hands-on Internship", "Model Workflows"]
     },
@@ -901,7 +911,7 @@ const CERTIFICATES_DATA = [
         credentialId: "2f2vA23I8i7115g5c4",
         status: "Verified via GUVI",
         verifyUrl: "https://www.guvi.in/certificate?id=2f2vA23I8i7115g5c4",
-        assetUrl: "./certification/OneDrive_1_06-10-2026/guvi%20certification.png",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/guvi%20certification.webp",
         desc: "Foundational understanding of Amazon Web Services (AWS) infrastructure, cloud architecture primitives, EC2, S3, and modern cloud deployment.",
         skills: ["AWS Infrastructure", "Cloud Computing", "EC2", "S3", "Cloud Architecture"]
     },
@@ -915,7 +925,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Not shown separately",
         status: "Online Verified via Coursera",
         verifyUrl: "https://coursera.org/verify/specialization/TVJ0OE3NCS9G",
-        assetUrl: "./certification/OneDrive_1_06-10-2026/AI%20fundamental%20oxfords.png",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/AI%20fundamental%20oxfords.webp",
         desc: "Covers generative AI capabilities, responsible AI governance, real-world business use cases, and assessing strategic AI opportunities and risks.",
         skills: ["AI Fundamentals", "Generative AI", "AI Governance", "Business Use-Case Evaluation", "Responsible AI"]
     },
@@ -929,7 +939,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Not shown separately",
         status: "Online Verified via Coursera",
         verifyUrl: "https://coursera.org/verify/specialization/10M9KAQFHA9X",
-        assetUrl: "./certification/OneDrive_1_06-10-2026/generative%20ai%20university.png",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/generative%20ai%20university.webp",
         desc: "Comprehensive specialization covering generative AI foundations, prompt engineering for ChatGPT, deep research, and strategic agentic AI.",
         skills: ["Generative AI", "Prompt Engineering", "AI Research Workflows", "Agentic AI Concepts", "Strategic AI"]
     },
@@ -943,7 +953,7 @@ const CERTIFICATES_DATA = [
         credentialId: "a4309f84",
         status: "Verified via Mind Luster",
         verifyUrl: "https://www.mindluster.com",
-        assetUrl: "./certification/OneDrive_1_06-10-2026/mind%20luster.jpg",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/mind%20luster.webp",
         desc: "Advanced concepts in artificial intelligence implemented with Python, covering algorithmic design, data modeling, and intelligent problem solving.",
         skills: ["Python for AI", "Advanced AI Concepts", "Algorithmic Modeling", "Intelligent Systems"]
     },
@@ -957,7 +967,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Not shown separately",
         status: "Online Verified via Coursera",
         verifyUrl: "https://coursera.org/verify/professional-cert/ZLMDUEZ66CED",
-        assetUrl: "./certification/OneDrive_1_06-10-2026/MICROSOFT%20AIML.png",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/MICROSOFT%20AIML.webp",
         desc: "5-course program covering AI/ML foundations, machine learning, AI infrastructure, engineering, troubleshooting agents, and Azure AI.",
         skills: ["AI & ML Foundations", "Azure AI", "Machine Learning", "AI Engineering", "Troubleshooting Agents", "Capstone Project"]
     },
@@ -971,7 +981,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Not shown separately",
         status: "Online Verified via Coursera",
         verifyUrl: "https://coursera.org/verify/specialization/QSAGTQFLLV48",
-        assetUrl: "./certification/OneDrive_1_06-10-2026/GOOGLE%20DATA%20ANALYTICS.png",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/GOOGLE%20DATA%20ANALYTICS.webp",
         desc: "Python fundamentals, functions, conditionals, loops, data structures, data cleaning, and analysis using NumPy, pandas, and Jupyter Notebook.",
         skills: ["Python", "NumPy", "pandas", "Jupyter Notebook", "Data Cleaning", "Exploratory Data Analysis", "Data Validation"]
     },
@@ -985,7 +995,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Not shown separately",
         status: "Online Verified via Coursera",
         verifyUrl: "https://coursera.org/verify/N21EJBE3WSKI",
-        assetUrl: "./certification/OneDrive_1_06-10-2026/JOB%20SEARCH%20WITH%20AI.png",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/JOB%20SEARCH%20WITH%20AI.webp",
         desc: "Applying AI tools and prompting strategies to structure career planning, optimize application materials, and streamline research workflows.",
         skills: ["AI-Assisted Workflows", "Career Planning", "Prompting", "Productivity"]
     },
@@ -999,7 +1009,7 @@ const CERTIFICATES_DATA = [
         credentialId: "Not shown separately",
         status: "Online Verified via Coursera",
         verifyUrl: "https://coursera.org/verify/professional-cert/VPA9IF6M7O55",
-        assetUrl: "./certification/OneDrive_1_06-10-2026/Google%20ai.png",
+        assetUrl: "./certification/OneDrive_1_06-10-2026/Google%20ai.webp",
         desc: "Comprehensive 7-course program covering AI for brainstorming, research, writing, data analysis, content creation, app prototyping, and responsible evaluation.",
         skills: ["AI Productivity", "Prompting", "Research", "Content Creation", "Data Analysis", "Prototyping", "Responsible AI"]
     },
@@ -1137,13 +1147,19 @@ function openCertModalByIndex(index) {
             verifyLink.textContent = `Verify Credential (${shortProvider || 'Online'}) ↗`;
         } else {
             verifyLink.style.display = 'none';
-            verifyLink.href = '#';
+            verifyLink.removeAttribute('href');
         }
     }
 
     if (assetLink) {
-        assetLink.href = cert.pdfUrl || cert.assetUrl;
-        assetLink.textContent = cert.pdfUrl ? 'Open Original PDF ↗' : 'Open Original Asset ↗';
+        if (cert.privacyRedacted) {
+            assetLink.style.display = 'none';
+            assetLink.removeAttribute('href');
+        } else {
+            assetLink.style.display = 'inline-flex';
+            assetLink.href = cert.pdfUrl || cert.assetUrl;
+            assetLink.textContent = cert.pdfUrl ? 'Open Original PDF ↗' : 'Open Original Asset ↗';
+        }
     }
 
     openModal('modal-cert-viewer');
@@ -1160,7 +1176,10 @@ function openCertModal(src, title) {
     if (modalImg) modalImg.src = src;
     if (modalTitle) modalTitle.textContent = title || 'Certificate Preview';
     if (modalMeta) modalMeta.textContent = '';
-    if (assetLink) assetLink.href = src;
+    if (assetLink) {
+        assetLink.style.display = 'inline-flex';
+        assetLink.href = src;
+    }
     if (verifyLink) verifyLink.style.display = 'none';
 
     openModal('modal-cert-viewer');
@@ -1284,6 +1303,34 @@ if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', initCertificatesSection);
 } else {
     initCertificatesSection();
+}
+
+// Lazy-start visible inline preview videos only when scrolled into view
+function initLazyVideos() {
+    const lazyVideos = document.querySelectorAll('video[data-lazy-autoplay="true"]');
+    if (!lazyVideos.length || !('IntersectionObserver' in window)) return;
+
+    const videoObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            const video = entry.target;
+            if (entry.isIntersecting) {
+                if (video.preload === 'none') {
+                    video.preload = 'metadata';
+                }
+                video.play().catch(() => {});
+            } else {
+                video.pause();
+            }
+        });
+    }, { threshold: 0.25 });
+
+    lazyVideos.forEach(v => videoObserver.observe(v));
+}
+
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initLazyVideos);
+} else {
+    initLazyVideos();
 }
 
 
