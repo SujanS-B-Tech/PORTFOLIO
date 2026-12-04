@@ -4,11 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Sujan - AI & Data Science Developer building intelligent solutions for real-world problems. Specializing in AI/ML integration, software development, and clean data architecture. Projects: Agroneon AI, DayFlow, SafeRoute AI, AI Telehealth, SEVASAKSHI, SATYARANG.">
-    <meta name="keywords" content="AI, Data Science, Machine Learning, Python, Python 3, TCS CodeVita, Competitive Programming, React, FastAPI, India, Bengaluru, Developer, Engineer">
-    <meta name="author" content="Sujan">
+    <meta name="description" content="I'm Sujan S, an AI &amp; Data Science student and developer building practical AI-powered applications, computer vision experiences, and full-stack solutions.">
+    <meta name="keywords" content="Sujan S, AI Developer, Data Science Developer, Machine Learning, Computer Vision, Python, FastAPI, React, PostgreSQL, TCS CodeVita, India">
+    <meta name="author" content="Sujan S">
     <meta name="robots" content="index, follow">
-    <title>Sujan | AI & Data Science Developer</title>
+    <title>Sujan S | AI &amp; Data Science Developer</title>
+    <link rel="canonical" href="https://portfolio-five-chi-sfn6zmbqal.vercel.app/">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="assets/contact.png">
     <script>
         if ('scrollRestoration' in history) {
             history.scrollRestoration = 'manual';
@@ -17,23 +20,48 @@
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://portfolio-five-chi-sfn6zmbqal.vercel.app/">
-    <meta property="og:title" content="Sujan | AI & Data Science Developer">
-    <meta property="og:description" content="AI & Data Science Developer building intelligent solutions for real-world problems. Specializing in AI/ML integration, software development, and clean data architecture.">
+    <meta property="og:title" content="Sujan S | AI &amp; Data Science Developer">
+    <meta property="og:description" content="I'm Sujan S, an AI &amp; Data Science student and developer building practical AI-powered applications, computer vision experiences, and full-stack solutions.">
     <meta property="og:image" content="https://portfolio-five-chi-sfn6zmbqal.vercel.app/assets/contact.png">
-    <meta property="og:site_name" content="Sujan Portfolio">
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://portfolio-five-chi-sfn6zmbqal.vercel.app/">
-    <meta property="twitter:title" content="Sujan | AI & Data Science Developer">
-    <meta property="twitter:description" content="AI & Data Science Developer building intelligent solutions for real-world problems.">
-    <meta property="twitter:image" content="https://portfolio-five-chi-sfn6zmbqal.vercel.app/assets/contact.png">
+    <meta property="og:image:alt" content="Sujan S — AI &amp; Data Science Developer portfolio preview">
+    <meta property="og:site_name" content="Sujan S Portfolio">
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://portfolio-five-chi-sfn6zmbqal.vercel.app/">
+    <meta name="twitter:title" content="Sujan S | AI &amp; Data Science Developer">
+    <meta name="twitter:description" content="I'm Sujan S, an AI &amp; Data Science student and developer building practical AI-powered applications, computer vision experiences, and full-stack solutions.">
+    <meta name="twitter:image" content="https://portfolio-five-chi-sfn6zmbqal.vercel.app/assets/contact.png">
+    <meta name="twitter:image:alt" content="Sujan S — AI &amp; Data Science Developer portfolio preview">
     <meta name="theme-color" content="#0a0a0a">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Sujan S",
+      "url": "https://portfolio-five-chi-sfn6zmbqal.vercel.app/",
+      "image": "https://portfolio-five-chi-sfn6zmbqal.vercel.app/assets/contact.png",
+      "description": "AI & Data Science student and developer building practical AI-powered applications, computer vision experiences, and full-stack solutions.",
+      "affiliation": {
+        "@type": "EducationalOrganization",
+        "name": "VSB College of Engineering and Technical Campus"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/sujans-b-tech/",
+        "https://github.com/SujanS-B-Tech",
+        "https://leetcode.com/u/SujanS_B-Tech/"
+      ]
+    }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/signature.css">
+    <link rel="stylesheet" href="css/playground.css">
 </head>
 
 <body>
+    <!-- Top Scroll Progress Indicator -->
+    <div id="sig-scroll-progress" class="sig-scroll-progress" aria-hidden="true"></div>
     <!-- The canvas background for scroll animation -->
     <div class="canvas-container">
         <canvas id="scroll-sequence"></canvas>
@@ -53,29 +81,85 @@
         <div class="hero-bg-text">SUJAN</div>
 
         <header>
-            <div class="logo"></div>
+            <div class="logo">
+                <span id="sig-nav-availability" class="sig-availability-pill" aria-label="Availability status: Open to Internships">
+                    <span class="sig-pulse-dot" aria-hidden="true"></span>
+                    <span>Open to Internships</span>
+                </span>
+            </div>
             <nav id="main-nav">
                 <a href="#home" class="active">Home</a>
                 <a href="#about">About</a>
+                <a href="#domains">Domains</a>
                 <a href="#project">Project</a>
+                <a href="#playground">Gesture Lab</a>
                 <a href="#events">Events</a>
                 <a href="#certificate">Certifications</a>
                 <a href="#achievements">Achievements</a>
                 <a href="#contact">Contact</a>
             </nav>
-            <div class="hamburger">
-                <span></span><span></span>
+            <div class="rqv-header-right">
+                <button type="button" id="rqv-header-btn" class="rqv-header-btn" aria-haspopup="dialog" aria-controls="modal-recruiter-quick-view">
+                    <svg width="14" height="14" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.5 1A1.5 1.5 0 0 0 5 2.5V3H1.5A1.5 1.5 0 0 0 0 4.5v1.384l7.614 2.03a1.5 1.5 0 0 0 .772 0L16 5.884V4.5A1.5 1.5 0 0 0 14.5 3H11v-.5A1.5 1.5 0 0 0 9.5 1h-3zm0 1h3a.5.5 0 0 1 .5.5V3H6v-.5a.5.5 0 0 1 .5-.5z"/><path d="M0 12.5A1.5 1.5 0 0 0 1.5 14h13a1.5 1.5 0 0 0 1.5-1.5V6.85L8.129 8.947a.5.5 0 0 1-.258 0L0 6.85v5.65z"/></svg>
+                    <span>Recruiter Quick View</span>
+                </button>
+                <div class="hamburger" aria-hidden="true">
+                    <span></span><span></span>
+                </div>
             </div>
         </header>
     </div>
 
     <!-- Scrolling Sections Layer -->
-    <div class="scroll-content">
+    <main id="main-content" class="scroll-content">
         <div id="tab-home" class="tab-content" style="position: relative;">
             <span id="home" style="position: absolute; top: 0; left: 0; height: 1px; width: 1px; opacity: 0; pointer-events: none;"></span>
             <div class="hero-content">
                 <!-- Left Side texts -->
                 <div class="hero-left-col">
+                    <div id="sig-hero-availability" class="sig-availability-pill sig-availability-pill--hero">
+                        <span class="sig-pulse-dot" aria-hidden="true"></span>
+                        <span>Open to Internships</span>
+                        <span class="sig-availability-sep" aria-hidden="true">•</span>
+                        <span class="sig-availability-sub">Available for Remote Opportunities</span>
+                    </div>
+
+                    <h2 class="sig-hero-headline">
+                        Sujan S
+                        <span class="sig-hero-role-static">AI &amp; Data Science Developer</span>
+                    </h2>
+
+                    <div id="sig-typing-row" class="sig-typing-row">
+                        <span class="sig-typing-prefix">Role Focus:</span>
+                        <span id="sig-typing-text" class="sig-typing-text" aria-live="polite">AI Engineer</span>
+                    </div>
+
+                    <p class="sig-hero-value">I build practical AI-powered applications and full-stack solutions, turning ideas into working products.</p>
+
+                    <div class="sig-hero-actions" aria-label="Primary actions">
+                        <a href="https://drive.google.com/file/d/1yzV1KXLF7iByRRGxSNZ_l84FEN7-QnHS/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="sig-btn sig-btn--primary">
+                            <svg width="14" height="14" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/><path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/></svg>
+                            Download Resume
+                        </a>
+                        <a href="#project" onclick="window.navigateToSection('project'); return false;" class="sig-btn">
+                            View Projects
+                        </a>
+                        <a href="#contact" onclick="window.navigateToSection('contact'); return false;" class="sig-btn">
+                            Let's Talk
+                        </a>
+                        <button type="button" class="sig-btn sig-btn--ghost" onclick="window.handlePlaygroundNav()">
+                            Play With My Hand
+                        </button>
+                    </div>
+
+                    <div class="rqv-hero-trigger-row">
+                        <button type="button" id="rqv-hero-btn" class="rqv-hero-pill" aria-haspopup="dialog" aria-controls="modal-recruiter-quick-view">
+                            <svg width="13" height="13" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.5 1A1.5 1.5 0 0 0 5 2.5V3H1.5A1.5 1.5 0 0 0 0 4.5v1.384l7.614 2.03a1.5 1.5 0 0 0 .772 0L16 5.884V4.5A1.5 1.5 0 0 0 14.5 3H11v-.5A1.5 1.5 0 0 0 9.5 1h-3zm0 1h3a.5.5 0 0 1 .5.5V3H6v-.5a.5.5 0 0 1 .5-.5z"/><path d="M0 12.5A1.5 1.5 0 0 0 1.5 14h13a1.5 1.5 0 0 0 1.5-1.5V6.85L8.129 8.947a.5.5 0 0 1-.258 0L0 6.85v5.65z"/></svg>
+                            <span>Recruiter Quick View</span>
+                            <span class="rqv-hero-pill-sub">60-sec overview</span>
+                        </button>
+                    </div>
+
                     <p class="left-desc">AI & Data Science Developer building intelligent solutions for real-world
                         problems<br>Passionate about AI, software development, and creating meaningful digital
                         experiences<br>From ideas to working products — I build, learn, and innovate</p>
@@ -87,9 +171,16 @@
 
                 <!-- Right Side cards -->
                 <div class="hero-right-col">
+                    <div class="sig-avatar-showcase sig-avatar-float" data-sig-avatar-float="true">
+                        <img src="assets/avatar.jpg" alt="Sujan S — AI & Data Science Developer" fetchpriority="high" decoding="async" width="768" height="991">
+                        <div class="sig-avatar-caption">
+                            <span>Sujan S</span>
+                            <span>Coimbatore, IN</span>
+                        </div>
+                    </div>
                     <div class="card card-dark" onclick="window.navigateToSection('contact')" style="cursor: pointer;">
                         <div class="card-dark-left">
-                            <img src="assets/avatar.jpg" alt="avatar" class="avatar" fetchpriority="high" decoding="async">
+                            <img src="assets/avatar.jpg" alt="avatar" class="avatar" fetchpriority="high" decoding="async" width="768" height="991">
                             <div class="talk-details">
                                 <span class="talk-title">Let's Talk <span
                                         style="margin-left:8px; font-size:10px;">✺</span></span>
@@ -105,6 +196,60 @@
             </div>
         </div>
 
+        <!-- Technology Marquee Ticker -->
+        <section id="sig-hero-marquee" class="sig-marquee-section" aria-label="Core skills and focus areas">
+            <div class="sig-marquee-viewport">
+                <div class="sig-marquee-track">
+                    <div class="sig-marquee-group">
+                        <span class="sig-marquee-item">Python <span class="sig-marquee-star" aria-hidden="true">*</span></span>
+                        <span class="sig-marquee-item">AI/ML <span class="sig-marquee-star" aria-hidden="true">*</span></span>
+                        <span class="sig-marquee-item">Computer Vision <span class="sig-marquee-star" aria-hidden="true">*</span></span>
+                        <span class="sig-marquee-item">FastAPI <span class="sig-marquee-star" aria-hidden="true">*</span></span>
+                        <span class="sig-marquee-item">React <span class="sig-marquee-star" aria-hidden="true">*</span></span>
+                        <span class="sig-marquee-item">PostgreSQL <span class="sig-marquee-star" aria-hidden="true">*</span></span>
+                        <span class="sig-marquee-item">Hackathon Builder <span class="sig-marquee-star" aria-hidden="true">*</span></span>
+                        <span class="sig-marquee-item">Open to Opportunities <span class="sig-marquee-star" aria-hidden="true">*</span></span>
+                    </div>
+                    <div class="sig-marquee-group" aria-hidden="true">
+                        <span class="sig-marquee-item">Python <span class="sig-marquee-star">*</span></span>
+                        <span class="sig-marquee-item">AI/ML <span class="sig-marquee-star">*</span></span>
+                        <span class="sig-marquee-item">Computer Vision <span class="sig-marquee-star">*</span></span>
+                        <span class="sig-marquee-item">FastAPI <span class="sig-marquee-star">*</span></span>
+                        <span class="sig-marquee-item">React <span class="sig-marquee-star">*</span></span>
+                        <span class="sig-marquee-item">PostgreSQL <span class="sig-marquee-star">*</span></span>
+                        <span class="sig-marquee-item">Hackathon Builder <span class="sig-marquee-star">*</span></span>
+                        <span class="sig-marquee-item">Open to Opportunities <span class="sig-marquee-star">*</span></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Impact Counters -->
+        <section id="sig-impact-band" class="sig-impact-band" aria-label="Verified impact metrics">
+            <div class="sig-impact-grid">
+                <div class="sig-counter-card">
+                    <div class="sig-counter-value" data-target="35">35</div>
+                    <div class="sig-counter-label">Verified Credentials</div>
+                </div>
+                <div class="sig-counter-card">
+                    <div class="sig-counter-value" data-target="6">6</div>
+                    <div class="sig-counter-label">Projects</div>
+                </div>
+                <div class="sig-counter-card">
+                    <div class="sig-counter-value" data-target="4">4</div>
+                    <div class="sig-counter-label">Events</div>
+                </div>
+                <div class="sig-counter-card">
+                    <div class="sig-counter-value" data-target="5" data-suffix="/6">5/6</div>
+                    <div class="sig-counter-label">CodeVita Problems</div>
+                </div>
+                <div class="sig-counter-card">
+                    <div class="sig-counter-value" data-target="2">2</div>
+                    <div class="sig-counter-label">Completed Internships</div>
+                </div>
+            </div>
+        </section>
+
         <div id="tab-about" class="tab-content" style="position: relative; overflow: hidden; height: 100vh; width: 100vw; background: transparent;">
             <span id="about" style="position: absolute; top: 0; left: 0; height: 1px; width: 1px; opacity: 0; pointer-events: none;"></span>
             <div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; position: relative;">
@@ -115,15 +260,16 @@
             </div>
 
             <!-- Main Content Container (z-index 2) -->
-            <div style="position: relative; z-index: 2; width: 90%; max-width: 1300px; height: 100%; display: flex; justify-content: space-between; align-items: center; pointer-events: none;">
+            <div class="sig-about-inner" style="position: relative; z-index: 2; width: 90%; max-width: 1300px; height: 100%; display: flex; justify-content: space-between; align-items: center; pointer-events: none;">
 
                 <!-- Left Column (Bio & Intro) -->
-                <div style="flex: 1; max-width: 500px; pointer-events: auto; animation: fadeIn 1s ease-in-out;">
+                <div class="sig-about-left" style="flex: 1; max-width: 500px; pointer-events: auto; animation: fadeIn 1s ease-in-out;">
+                    <div class="sig-section-label sig-section-label--about">01 — ABOUT</div>
                     <div style="font-size: 2.2rem; font-weight: 700; color: #fff; margin-bottom: -5px; font-family: 'Inter', sans-serif;">Hi I'm</div>
                     <div style="font-size: 5.5rem; font-weight: 900; color: #0059ff; line-height: 1.1; letter-spacing: -2px; margin-bottom: 5px; font-family: 'Inter', sans-serif;">Sujan</div>
                     
-                    <p style="font-size: 1.1rem; color: rgba(255,255,255,0.7); line-height: 1.7; margin-top: 25px; margin-bottom: 40px; font-weight: 300; font-family: 'Outfit', sans-serif;">
-                        I blend structured engineering with visual storytelling to build immersive, responsive digital experiences. Specializing in AI/ML integration, strong software foundations, and clean data architecture.
+                    <p class="sig-about-text" style="font-size: 1.1rem; color: rgba(255,255,255,0.7); line-height: 1.7; margin-top: 25px; margin-bottom: 40px; font-weight: 300; font-family: 'Outfit', sans-serif;">
+                        I am an AI &amp; Data Science undergraduate building practical AI-powered applications and full-stack systems. With Team TECH NEON, I have led hackathon builds like DayFlow HRMS, earned an SIH 2026 institutional nomination for AGRINEON AI, and solved 5/6 problems in TCS CodeVita Season 14 (Python 3). I focus on turning real-world ideas into working software through continuous learning and disciplined engineering.
                     </p>
 
                     <div style="display: flex; gap: 15px; flex-wrap: wrap;">
@@ -136,10 +282,44 @@
                             View Projects
                         </a>
                     </div>
+
+                    <!-- Field Notes Card -->
+                    <aside id="sig-field-notes" class="sig-field-notes" aria-label="Developer Field Notes">
+                        <div class="sig-field-notes-header">
+                            <span class="sig-field-notes-title">Field Notes // Profile Snapshot</span>
+                            <span class="sig-field-notes-tag">Verified Info</span>
+                        </div>
+                        <div class="sig-field-notes-grid">
+                            <div class="sig-field-item">
+                                <span class="sig-field-key">Base</span>
+                                <span class="sig-field-val">Coimbatore, Tamil Nadu, India</span>
+                            </div>
+                            <div class="sig-field-item">
+                                <span class="sig-field-key">Team</span>
+                                <span class="sig-field-val">TECH NEON</span>
+                            </div>
+                            <div class="sig-field-item sig-field-item--full">
+                                <span class="sig-field-key">Studying</span>
+                                <span class="sig-field-val">2nd Year, AI &amp; Data Science Department — VSB College of Engineering and Technical Campus</span>
+                            </div>
+                            <div class="sig-field-item">
+                                <span class="sig-field-key">Focus</span>
+                                <span class="sig-field-val">AI/ML, Data Science, Full Stack Development</span>
+                            </div>
+                            <div class="sig-field-item">
+                                <span class="sig-field-key">Status</span>
+                                <span class="sig-field-val">Open to Internships — Remote</span>
+                            </div>
+                            <div class="sig-field-item sig-field-item--full">
+                                <span class="sig-field-key">Fuel</span>
+                                <span class="sig-field-val">Learning, building practical products, and continuous innovation.</span>
+                            </div>
+                        </div>
+                    </aside>
                 </div>
 
                 <!-- Right Column (Tech Stacks layout mapped to the reference) -->
-                <div style="flex: 1; display: flex; flex-direction: column; align-items: flex-end; justify-content: flex-end; height: 100%; padding-bottom: 20vh; pointer-events: auto; animation: fadeIn 1.2s ease-in-out;">
+                <div class="sig-about-right" style="flex: 1; display: flex; flex-direction: column; align-items: flex-end; justify-content: flex-end; height: 100%; padding-bottom: 20vh; pointer-events: auto; animation: fadeIn 1.2s ease-in-out;">
                     <div style="text-align: right; user-select: none;">
                         <div style="color: #0059ff; font-weight: 800; font-size: 1.15rem; letter-spacing: 3px; margin-bottom: 12px; text-transform: uppercase; font-family: 'Inter', sans-serif;">Technologies I Master</div>
                         
@@ -188,26 +368,57 @@
             </div>
         </div>
 
+        <!-- 02 - INTERACTIVE TECHNICAL DOMAINS MAP -->
+        <section id="tab-domains" class="tab-content dom-section" aria-labelledby="dom-heading">
+            <span id="domains" style="position: absolute; top: 0; left: 0; height: 1px; width: 1px; opacity: 0; pointer-events: none;"></span>
+            <div class="premium-project-layout dom-layout">
+                <div class="premium-header">
+                    <div class="sig-section-label">02 — DOMAINS</div>
+                    <div class="dom-eyebrow">Technical Domains</div>
+                    <h2 id="dom-heading" class="gradient-title">Where I Build, Learn and Explore</h2>
+                    <p class="premium-subtitle">An overview of the technical domains I explore, the technologies I work with, and the projects where I apply them.</p>
+                </div>
+
+                <div id="dom-filter-bar" class="dom-filter-bar" role="group" aria-label="Filter domains and technologies by learning status"></div>
+
+                <div class="dom-workspace">
+                    <div id="dom-map-stage" class="dom-map-stage" aria-label="Interactive domain map"></div>
+                    <div id="dom-detail-panel" class="dom-detail-panel" role="tabpanel" aria-live="polite"></div>
+                </div>
+            </div>
+        </section>
+
         <div id="tab-project" class="tab-content" style="position: relative;">
             <span id="project" style="position: absolute; top: 0; left: 0; height: 1px; width: 1px; opacity: 0; pointer-events: none;"></span>
             <span id="projects" style="position: absolute; top: 0; left: 0; height: 1px; width: 1px; opacity: 0; pointer-events: none;"></span>
             <div class="premium-project-layout">
                 <div class="premium-header">
+                    <div class="sig-section-label">03 — PROJECTS</div>
                     <h2 class="gradient-title">Featured Intelligence</h2>
                     <p class="premium-subtitle">Engineering next-generation applications through data science, machine learning, and robust architecture.</p>
+                </div>
+
+                <!-- Domain / Tech Filter Pills -->
+                <div id="p3-project-filters" class="p3-filters-row" role="group" aria-label="Filter projects by domain or technology">
+                    <button type="button" class="p3-filter-btn active" data-project-filter="all" aria-pressed="true">All (6)</button>
+                    <button type="button" class="p3-filter-btn" data-project-filter="ai-ml" aria-pressed="false">AI / ML</button>
+                    <button type="button" class="p3-filter-btn" data-project-filter="full-stack" aria-pressed="false">Full Stack</button>
+                    <button type="button" class="p3-filter-btn" data-project-filter="computer-vision" aria-pressed="false">Computer Vision</button>
+                    <button type="button" class="p3-filter-btn" data-project-filter="healthcare" aria-pressed="false">Healthcare</button>
+                    <button type="button" class="p3-filter-btn" data-project-filter="govtech" aria-pressed="false">GovTech</button>
                 </div>
                 
                 <div class="project-grid">
                     
-                    <!-- 1. AGRONEON AI -->
-                    <div class="glass-card group" onclick="openModal('modal-agroneon')">
+                    <!-- 1. AGRINEON AI -->
+                    <div class="glass-card group" data-project-id="agroneon" onclick="openModal('modal-agroneon')">
                         <div class="card-graphic">
-                            <img src="assets/agroneon.png" alt="AGRONEON AI" loading="lazy" decoding="async">
+                            <img src="assets/agroneon.webp" alt="AGRINEON AI" loading="lazy" decoding="async" width="1918" height="1078">
                             <div class="hover-overlay"><span class="explore-btn">View Details ↗</span></div>
                         </div>
                         <div class="card-info">
                             <span class="status-badge status-gold">SIH 2026 — Nominated</span>
-                            <h3 class="card-title">AGRONEON AI</h3>
+                            <h3 class="card-title">AGRINEON AI</h3>
                             <p class="card-desc">An AI-powered smart farming platform providing explainable crop recommendations, disease diagnostics, and farm economics.</p>
                             <div class="badge-container" style="flex-wrap: wrap;">
                                 <span class="glass-badge">AI</span><span class="glass-badge">Python</span><span class="glass-badge">React</span><span class="glass-badge">PostgreSQL</span>
@@ -220,14 +431,14 @@
                     </div>
 
                     <!-- 2. DayFlow -->
-                    <div class="glass-card group" onclick="openModal('modal-dayflow')">
+                    <div class="glass-card group" data-project-id="dayflow" onclick="openModal('modal-dayflow')">
                         <div class="card-graphic">
-                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80" alt="DayFlow" loading="lazy" decoding="async">
+                            <img src="assets/dayflow.png" alt="DayFlow" loading="lazy" decoding="async" width="1200" height="675">
                             <div class="hover-overlay"><span class="explore-btn">View Details ↗</span></div>
                         </div>
                         <div class="card-info">
-                            <span class="status-badge status-gold">Hackathon '26 Winner</span>
-                            <h3 class="card-title">DayFlow</h3>
+                            <span class="status-badge status-purple">Hackathon Participation</span>
+                            <h3 class="card-title">DayFlow HRMS</h3>
                             <p class="card-desc">A centralized Human Resource Management platform developed for seamless attendance, payroll logistics, and admin control.</p>
                             <div class="badge-container" style="flex-wrap: wrap;">
                                 <span class="glass-badge">FastAPI</span><span class="glass-badge">React</span><span class="glass-badge">Vite</span><span class="glass-badge">PostgreSQL</span>
@@ -240,9 +451,9 @@
                     </div>
 
                     <!-- 3. SafeRoute AI -->
-                    <div class="glass-card group" onclick="openModal('modal-saferoute')">
+                    <div class="glass-card group" data-project-id="saferoute" onclick="openModal('modal-saferoute')">
                         <div class="card-graphic">
-                            <img src="assets/saferoute-ai.png" alt="SafeRoute AI" loading="lazy" decoding="async">
+                            <img src="assets/saferoute-ai.png" alt="SafeRoute AI" loading="lazy" decoding="async" width="1918" height="1078">
                             <div class="hover-overlay"><span class="explore-btn">View Details ↗</span></div>
                         </div>
                         <div class="card-info">
@@ -260,9 +471,9 @@
                     </div>
 
                     <!-- 4. AI Telehealth -->
-                    <div class="glass-card group" onclick="openModal('modal-telehealth')">
+                    <div class="glass-card group" data-project-id="telehealth" onclick="openModal('modal-telehealth')">
                         <div class="card-graphic">
-                            <img src="assets/healthcare.jpg" alt="AI Telehealth" loading="lazy" decoding="async">
+                            <img src="assets/healthcare.jpg" alt="AI Telehealth" loading="lazy" decoding="async" width="800" height="450">
                             <div class="hover-overlay"><span class="explore-btn">View Details ↗</span></div>
                         </div>
                         <div class="card-info">
@@ -280,9 +491,9 @@
                     </div>
 
                     <!-- 5. SEVASAKSHI -->
-                    <div class="glass-card group" onclick="openModal('modal-sevasakshi')">
+                    <div class="glass-card group" data-project-id="sevasakshi" onclick="openModal('modal-sevasakshi')">
                         <div class="card-graphic">
-                            <img src="assets/smartinspect.png" alt="SEVASAKSHI" loading="lazy" decoding="async">
+                            <img src="assets/smartinspect.webp" alt="SEVASAKSHI" loading="lazy" decoding="async" width="1918" height="1078">
                             <div class="hover-overlay"><span class="explore-btn">View Details ↗</span></div>
                         </div>
                         <div class="card-info">
@@ -300,9 +511,9 @@
                     </div>
 
                     <!-- 6. SATYARANG -->
-                    <div class="glass-card group" onclick="openModal('modal-satyarang')">
+                    <div class="glass-card group" data-project-id="satyarang" onclick="openModal('modal-satyarang')">
                         <div class="card-graphic">
-                            <img src="assets/satyarang.png" alt="SATYARANG" loading="lazy" decoding="async">
+                            <img src="assets/satyarang.png" alt="SATYARANG" loading="lazy" decoding="async" width="561" height="316">
                             <div class="hover-overlay"><span class="explore-btn">View Details ↗</span></div>
                         </div>
                         <div class="card-info">
@@ -323,10 +534,163 @@
             </div>
         </div>
 
+        <!-- PHASE 7 — INTERACTIVE GESTURE PLAYGROUND -->
+        <section id="tab-playground" class="tab-content pg-section" aria-labelledby="pg-heading">
+            <span id="playground" style="position: absolute; top: 0; left: 0; height: 1px; width: 1px; opacity: 0; pointer-events: none;"></span>
+            <div class="pg-layout" id="pg-root">
+                <div class="premium-header pg-intro-header">
+                    <div class="pg-eyebrow-row">
+                        <div class="sig-section-label">GESTURE PLAYGROUND</div>
+                        <span class="pg-demo-badge">Browser-Based Hand Tracking Demo</span>
+                    </div>
+                    <h2 id="pg-heading" class="gradient-title">Your Hands. Your Interaction. Real-Time Computer Vision.</h2>
+                    <p class="pg-headline-lead">Move beyond the mouse. Explore computer vision through your hands.</p>
+                    <p class="premium-subtitle">Explore how computer vision can translate hand movements into interactive digital experiences.</p>
+                </div>
+
+                <div class="pg-workspace">
+                    <!-- Left: Camera Preview & Landmark Overlay -->
+                    <div class="pg-card pg-camera-card">
+                        <div class="pg-card-bar">
+                            <span class="pg-card-title">Live Camera &amp; Hand Landmarks</span>
+                            <span id="pg-cam-status-chip" class="pg-status-chip" data-state="idle" role="status" aria-live="polite">
+                                <span class="pg-status-dot" aria-hidden="true"></span>
+                                <span id="pg-cam-status-text">Camera Off</span>
+                            </span>
+                        </div>
+
+                        <div id="pg-stage-wrap" class="pg-stage-wrap">
+                            <video id="pg-video" class="pg-video" autoplay playsinline muted></video>
+                            <canvas id="pg-landmark-canvas" class="pg-landmark-canvas" width="640" height="480" aria-hidden="true"></canvas>
+
+                            <div id="pg-consent-overlay" class="pg-stage-overlay" role="region" aria-label="Camera Privacy Explanation and Consent">
+                                <span class="pg-privacy-badge">Local Browser Processing • Zero Uploads</span>
+                                <h3 id="pg-overlay-title" class="pg-overlay-title">Optional Webcam Hand Tracking</h3>
+                                <p id="pg-privacy-copy" class="pg-privacy-copy">Camera access is used only for real-time hand tracking in your browser. Video frames are processed locally and are not recorded or uploaded.</p>
+                                <div class="pg-consent-actions">
+                                    <button type="button" id="pg-start-btn" class="pg-btn pg-btn--primary">Start Camera</button>
+                                    <button type="button" id="pg-decline-btn" class="pg-btn">Not Now</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pg-camera-footer">
+                            <div class="pg-camera-meta">
+                                <span>Model: <strong id="pg-model-status">Idle (Loads on Start)</strong></span>
+                                <span id="pg-multi-hand-note" class="pg-multi-hand-note" hidden>Multiple hands detected — tracking primary hand.</span>
+                            </div>
+                            <button type="button" id="pg-stop-btn" class="pg-btn pg-btn--danger" disabled>Stop Camera</button>
+                        </div>
+                    </div>
+
+                    <!-- Right: Telemetry, Neon Control Field & Manual Fallback -->
+                    <div class="pg-card pg-right-col">
+                        <div class="pg-card-bar">
+                            <span class="pg-card-title">Neon Control Field</span>
+                            <span id="pg-field-state-chip" class="pg-status-chip" data-state="idle">
+                                <span class="pg-status-dot" aria-hidden="true"></span>
+                                <span id="pg-field-state-text">Standby</span>
+                            </span>
+                        </div>
+
+                        <div class="pg-telemetry-grid">
+                            <div class="pg-stat-box">
+                                <span class="pg-stat-label">Hand Detection</span>
+                                <span id="pg-hand-state" class="pg-stat-val">Camera Off</span>
+                                <span class="pg-stat-sub">Real-time presence check</span>
+                            </div>
+                            <div class="pg-stat-box">
+                                <span class="pg-stat-label">Detected Gesture</span>
+                                <span id="pg-gesture-val" class="pg-stat-val pg-stat-val--accent">None</span>
+                                <span id="pg-confidence-val" class="pg-stat-sub">Hand Confidence: —</span>
+                            </div>
+                        </div>
+
+                        <div id="pg-visual-demo-wrap" class="pg-field-wrap">
+                            <canvas id="pg-field-canvas" class="pg-field-canvas" width="540" height="245" aria-label="Neon Control Field interactive canvas"></canvas>
+                            <div class="pg-field-hud">
+                                <span id="pg-source-pill" class="pg-source-pill" data-source="none">Waiting for Input</span>
+                                <span id="pg-mode-pill" class="pg-source-pill" data-source="manual">Mode: Cyan Orbit</span>
+                            </div>
+                        </div>
+
+                        <div id="pg-fallback-wrap" class="pg-fallback-box">
+                            <div class="pg-fallback-head">
+                                <span class="pg-fallback-label">Manual Simulation Controls (No Camera Required)</span>
+                                <span class="pg-fallback-hint">Move mouse/touch on canvas for Pointer</span>
+                            </div>
+                            <div class="pg-fallback-btns" role="group" aria-label="Manual simulation fallback actions">
+                                <button type="button" class="pg-sim-btn" data-pg-sim="OPEN_PALM">Open Palm (Activate)</button>
+                                <button type="button" class="pg-sim-btn" data-pg-sim="CLOSED_FIST">Closed Fist (Pause)</button>
+                                <button type="button" class="pg-sim-btn" data-pg-sim="THUMBS_UP">Thumbs Up (Confirm)</button>
+                                <button type="button" class="pg-sim-btn" data-pg-sim="V_SIGN">V Sign (Switch Mode)</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Supported Gesture Cards -->
+                <div class="pg-gestures-grid" aria-label="Supported Hand Gestures">
+                    <article class="pg-gesture-card" data-pg-card="OPEN_PALM">
+                        <span class="pg-gesture-code">GESTURE 01</span>
+                        <div class="pg-gesture-name">Open Palm</div>
+                        <div class="pg-gesture-effect">All 5 fingers extended. Activates and energizes the Neon Control Field.</div>
+                    </article>
+                    <article class="pg-gesture-card" data-pg-card="CLOSED_FIST">
+                        <span class="pg-gesture-code">GESTURE 02</span>
+                        <div class="pg-gesture-name">Closed Fist</div>
+                        <div class="pg-gesture-effect">All 4 main fingers curled. Pauses kinetic ring rotation cleanly.</div>
+                    </article>
+                    <article class="pg-gesture-card" data-pg-card="THUMBS_UP">
+                        <span class="pg-gesture-code">GESTURE 03</span>
+                        <div class="pg-gesture-name">Thumbs Up</div>
+                        <div class="pg-gesture-effect">Thumb extended upward with fingers curled. Emits confirmation pulse.</div>
+                    </article>
+                    <article class="pg-gesture-card" data-pg-card="V_SIGN">
+                        <span class="pg-gesture-code">GESTURE 04</span>
+                        <div class="pg-gesture-name">V Sign</div>
+                        <div class="pg-gesture-effect">Index &amp; middle spread, others curled. Cycles visual color theme.</div>
+                    </article>
+                    <article class="pg-gesture-card" data-pg-card="INDEX_POINT">
+                        <span class="pg-gesture-code">GESTURE 05</span>
+                        <div class="pg-gesture-name">Index Point</div>
+                        <div class="pg-gesture-effect">Only index extended. Smoothly moves the canvas pointer reticle.</div>
+                    </article>
+                </div>
+
+                <!-- Educational & GestureDrive X Connection -->
+                <div class="pg-bottom-info-grid">
+                    <article id="pg-tech-info-card" class="pg-info-card">
+                        <span class="pg-info-kicker">Architecture &amp; Privacy</span>
+                        <h3 class="pg-info-title">How Browser Hand Tracking Works</h3>
+                        <p class="pg-info-text">Hand tracking detects a set of 21 hand landmarks using MediaPipe's pretrained Hand Landmarker model. The application measures their relative geometric positions locally in your browser to classify gestures and trigger visual interactions without uploading video frames.</p>
+                        <div class="pg-tech-pills">
+                            <span class="pg-tech-pill">JavaScript (ES6+)</span>
+                            <span class="pg-tech-pill">MediaPipe Hand Landmarker</span>
+                            <span class="pg-tech-pill">HTML5 Canvas 2D</span>
+                            <span class="pg-tech-pill">Browser Camera API</span>
+                        </div>
+                    </article>
+
+                    <article id="pg-drive-card" class="pg-info-card">
+                        <span class="pg-info-kicker">Featured Inspiration</span>
+                        <h3 class="pg-info-title">GestureDrive X</h3>
+                        <p class="pg-info-text">An experimental webcam-based hand gesture control project for interactive driving gameplay demonstrated at the College Student Expo using Python, OpenCV, and MediaPipe.</p>
+                        <div class="pg-scope-note">Note: This browser playground is an independent client-side demonstration and does not emulate keyboard/controller inputs or control Need for Speed Heat directly.</div>
+                        <div class="pg-drive-actions">
+                            <button type="button" class="pg-btn pg-btn--primary" onclick="if (window.openExpoLightbox) window.openExpoLightbox(0)">View Expo Gallery (4)</button>
+                            <a href="https://github.com/SujanS-B-Tech/GESTURECONTROL_NFS-EXPO" target="_blank" rel="noopener noreferrer" class="pg-btn">GitHub Repo ↗</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
         <div id="tab-events" class="tab-content" style="position: relative;">
             <span id="events" style="position: absolute; top: 0; left: 0; height: 1px; width: 1px; opacity: 0; pointer-events: none;"></span>
             <div class="premium-project-layout">
                 <div class="premium-header">
+                    <div class="sig-section-label">04 — EVENTS</div>
                     <h2 class="gradient-title">Events & Milestones</h2>
                     <p class="premium-subtitle">Showcasing hackathon experiences, project presentations, and continuous building journeys.</p>
                 </div>
@@ -339,8 +703,8 @@
                         <div class="timeline-dot glow-blue"></div>
                         <div class="timeline-content glass-card group" onclick="openModal('modal-xactitude-gallery')" style="cursor: pointer;">
                             <div class="card-graphic timeline-img" style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px; position: relative; background: rgba(0,0,0,0.5);">
-                                <img src="assets/xactitude-1.jpeg" style="width: 100%; height: 100%; object-fit: cover;" alt="XACTITUDE Highlight 1" loading="lazy" decoding="async">
-                                <img src="assets/xactitude-3.png" style="width: 100%; height: 100%; object-fit: cover;" alt="XACTITUDE Highlight 2" loading="lazy" decoding="async">
+                                <img src="assets/xactitude-1.jpeg" style="width: 100%; height: 100%; object-fit: cover;" alt="XACTITUDE Highlight 1" loading="lazy" decoding="async" width="720" height="1280">
+                                <img src="assets/xactitude-3.webp" style="width: 100%; height: 100%; object-fit: cover;" alt="XACTITUDE Highlight 2" loading="lazy" decoding="async" width="1448" height="1086">
                                 <div class="hover-overlay"><span class="explore-btn">View Gallery ↗</span></div>
                             </div>
                             <div class="card-info">
@@ -361,8 +725,8 @@
                         <div class="timeline-dot glow-purple"></div>
                         <div class="timeline-content glass-card group" onclick="openModal('modal-odoo-gallery')" style="cursor: pointer;">
                             <div class="card-graphic timeline-img" style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px; position: relative; background: rgba(0,0,0,0.5);">
-                                <img src="assets/odoo-nmit.jpg" style="width: 100%; height: 100%; object-fit: cover;" alt="Odoo Highlight" loading="lazy" decoding="async">
-                                <video src="assets/odoo-3.mp4" autoplay loop muted playsinline preload="metadata" style="width: 100%; height: 100%; object-fit: cover; pointer-events: none;"></video>
+                                <img src="assets/odoo-nmit.jpg" style="width: 100%; height: 100%; object-fit: cover;" alt="Odoo Highlight" loading="lazy" decoding="async" width="1280" height="576">
+                                <video src="assets/odoo-3.mp4" loop muted playsinline preload="none" data-lazy-autoplay="true" style="width: 100%; height: 100%; object-fit: cover; pointer-events: none;"></video>
                                 <div class="hover-overlay"><span class="explore-btn">View Gallery ↗</span></div>
                             </div>
                             <div class="card-info">
@@ -386,7 +750,7 @@
                         <div class="timeline-dot glow-blue"></div>
                         <div class="timeline-content glass-card group" onclick="openModal('modal-sih-gallery')" style="cursor: pointer;">
                             <div class="card-graphic timeline-img" style="position: relative;">
-                                <img src="assets/sih-1.jpg" style="width: 100%; height: 100%; object-fit: cover;" alt="SIH Internal Hackathon" loading="lazy" decoding="async">
+                                <img src="assets/sih-1.jpg" style="width: 100%; height: 100%; object-fit: cover;" alt="SIH Internal Hackathon" loading="lazy" decoding="async" width="480" height="481">
                                 <div class="hover-overlay"><span class="explore-btn">View Gallery ↗</span></div>
                             </div>
                             <div class="card-info">
@@ -410,8 +774,8 @@
                         <div class="timeline-dot glow-purple"></div>
                         <div class="timeline-content glass-card group" onclick="openExpoLightbox(0)" style="cursor: pointer;">
                             <div class="card-graphic timeline-img" style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px; position: relative; background: #07090f;">
-                                <img src="assets/expo/gesturedrive-expo-primary.jpg" style="width: 100%; height: 100%; object-fit: contain;" alt="Sujan presenting GestureDrive X at College Student Expo" loading="lazy" decoding="async">
-                                <img src="assets/expo/gesturedrive-expo-visitor-interaction.jpg" style="width: 100%; height: 100%; object-fit: contain;" alt="Visitors trying GestureDrive X at College Student Expo" loading="lazy" decoding="async">
+                                <img src="assets/expo/gesturedrive-expo-primary.jpg" style="width: 100%; height: 100%; object-fit: contain;" alt="Sujan presenting GestureDrive X at College Student Expo" loading="lazy" decoding="async" width="800" height="561">
+                                <img src="assets/expo/gesturedrive-expo-visitor-interaction.jpg" style="width: 100%; height: 100%; object-fit: contain;" alt="Visitors trying GestureDrive X at College Student Expo" loading="lazy" decoding="async" width="1024" height="460">
                                 <div class="hover-overlay"><span class="explore-btn">View Gallery (4) ↗</span></div>
                             </div>
                             <div class="card-info">
@@ -442,6 +806,7 @@
             <span id="certifications" style="position: absolute; top: 0; left: 0; height: 1px; width: 1px; opacity: 0; pointer-events: none;"></span>
             <div class="premium-project-layout" style="margin-top: 0;">
                 <div class="premium-header" style="margin-bottom: 25px;">
+                    <div class="sig-section-label">05 — CERTIFICATIONS</div>
                     <h2 class="gradient-title" style="font-size: 3rem;">Credentials & Certifications</h2>
                     <p class="premium-subtitle">Verified specializations, professional certificates, completed internships, and technical hackathon achievements from Oxford, Google, Microsoft, Infosys, and global platforms.</p>
                 </div>
@@ -469,10 +834,6 @@
                         <button type="button" class="cert-filter-btn" data-filter="internships-offers">Internship Offers & Selections (3)</button>
                         <button type="button" class="cert-filter-btn" data-filter="events-hackathons">Events & Hackathons (7)</button>
                     </div>
-
-                    <div class="cert-audit-banner">
-                        <span>🛡️ <strong>Inventory Status:</strong> 35 verified records including IBM SkillsBuild credentials, Unstop hackathons &amp; competitions, and original certificate repository. Duplicate <code>infosys.jpeg</code> omitted from display. <code>UNSTOP.jpeg</code> registration variant flagged for review. Private student IDs withheld for privacy.</span>
-                    </div>
                 </div>
                 
                 <!-- Scrollable Grid Container -->
@@ -482,7 +843,7 @@
                         <!-- 1. Unstop RAKSHAM AI Cybersecurity Hackathon -->
                         <div class="glass-card cert-card group" data-category="events-hackathons ai-ml" data-index="0" data-title="RAKSHAM - AI Cybersecurity Hackathon" data-provider="Amazon.in &amp; IIT Delhi via Unstop" data-skills="AI Cybersecurity, Hackathon Participation, Team Brute Force, Unstop">
                             <div class="card-graphic" onclick="openCertModalByIndex(0)">
-                                <img src="./certification/unstop%20AMAZON%20CYBERSECURITY%20HACKATHON.jpg" alt="RAKSHAM - AI Cybersecurity Hackathon Certificate" loading="lazy" decoding="async">
+                                <img src="./certification/unstop%20AMAZON%20CYBERSECURITY%20HACKATHON.webp" alt="RAKSHAM - AI Cybersecurity Hackathon Certificate" loading="lazy" decoding="async" width="2048" height="1400">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -518,7 +879,7 @@
                         <!-- 2. Unstop Codex 48 National-Level Hackathon -->
                         <div class="glass-card cert-card group" data-category="events-hackathons" data-index="1" data-title="Codex 48 - National-Level Hackathon" data-provider="WeCodeCoders via Unstop" data-skills="National Hackathon, Problem Solving, Team sujannotagain, Unstop">
                             <div class="card-graphic" onclick="openCertModalByIndex(1)">
-                                <img src="./certification/codex48%20national%20level%20hackathon.jpg" alt="Codex 48 - National-Level Hackathon Certificate" loading="lazy" decoding="async">
+                                <img src="./certification/codex48%20national%20level%20hackathon.webp" alt="Codex 48 - National-Level Hackathon Certificate" loading="lazy" decoding="async" width="2048" height="1400">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -554,7 +915,7 @@
                         <!-- 3. Unstop CodeNexus India 2026 National Hackathon -->
                         <div class="glass-card cert-card group" data-category="events-hackathons" data-index="2" data-title="CodeNexus India 2026 - National Hackathon" data-provider="WeCodeCoders via Unstop" data-skills="National Hackathon, Team Tech Neon, Collaboration, Unstop">
                             <div class="card-graphic" onclick="openCertModalByIndex(2)">
-                                <img src="./certification/CODENEXES%20INDIA%2026%20NATIONAL%20HACKATHON.jpg" alt="CodeNexus India 2026 - National Hackathon Certificate" loading="lazy" decoding="async">
+                                <img src="./certification/CODENEXES%20INDIA%2026%20NATIONAL%20HACKATHON.webp" alt="CodeNexus India 2026 - National Hackathon Certificate" loading="lazy" decoding="async" width="2048" height="1400">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -590,7 +951,7 @@
                         <!-- 4. Unstop CodeQuest Quiz India 2026 -->
                         <div class="glass-card cert-card group" data-category="events-hackathons" data-index="3" data-title="CodeQuest Quiz India 2026" data-provider="WeCodeCoders via Unstop" data-skills="Technical Quiz, Problem Solving, Coding Fundamentals, Unstop">
                             <div class="card-graphic" onclick="openCertModalByIndex(3)">
-                                <img src="./certification/codequest%20quix%20india.jpg" alt="CodeQuest Quiz India 2026 Certificate" loading="lazy" decoding="async">
+                                <img src="./certification/codequest%20quix%20india.webp" alt="CodeQuest Quiz India 2026 Certificate" loading="lazy" decoding="async" width="2048" height="1400">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -626,7 +987,7 @@
                         <!-- 5. Unstop IIM Rohtak Compensation, Benefits, and Total Rewards -->
                         <div class="glass-card cert-card group" data-category="events-hackathons" data-index="4" data-title="Compensation, Benefits, and Total Rewards" data-provider="Indian Institute of Management (IIM), Rohtak via Unstop" data-skills="HR Management, Total Rewards, Compensation Strategy, IIM Rohtak">
                             <div class="card-graphic" onclick="openCertModalByIndex(4)">
-                                <img src="./certification/Compensation%2C%20Benefits%2C%20and%20Total%20Rewards%20unstop.jpg" alt="Compensation, Benefits, and Total Rewards - IIM Rohtak Certificate" loading="lazy" decoding="async">
+                                <img src="./certification/Compensation%2C%20Benefits%2C%20and%20Total%20Rewards%20unstop.webp" alt="Compensation, Benefits, and Total Rewards - IIM Rohtak Certificate" loading="lazy" decoding="async" width="2048" height="1400">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -662,7 +1023,7 @@
                         <!-- 6. IBM SkillsBuild — Generative AI Essentials: Using LLMs to Work with Data -->
                         <div class="glass-card cert-card group" data-category="ai-ml gen-ai data-python" data-index="5" data-title="Generative AI Essentials: Using LLMs to Work with Data" data-provider="IBM SkillsBuild" data-skills="Generative AI, LLMs, Data Classification, Data Summarization, IBM Granite, IBM SkillsBuild">
                             <div class="card-graphic" onclick="openCertModalByIndex(5)">
-                                <img src="./certification/ibm/generative-ai-essentials-using-llms-to-work-with-data-cert.png" alt="Generative AI Essentials: Using LLMs to Work with Data - IBM SkillsBuild" loading="lazy" decoding="async">
+                                <img src="./certification/ibm/generative-ai-essentials-using-llms-to-work-with-data-cert.png" alt="Generative AI Essentials: Using LLMs to Work with Data - IBM SkillsBuild" loading="lazy" decoding="async" width="3300" height="2550">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -700,7 +1061,7 @@
                         <!-- 7. IBM SkillsBuild — Classifying Data Using IBM Granite -->
                         <div class="glass-card cert-card group" data-category="ai-ml gen-ai data-python" data-index="6" data-title="Classifying Data Using IBM Granite" data-provider="IBM SkillsBuild" data-skills="IBM Granite, Data Classification, Generative AI, LLMs, Prompting">
                             <div class="card-graphic" onclick="openCertModalByIndex(6)">
-                                <img src="./certification/ibm/Digital%20Sticker_Classifying%20Data%20Using%20IBM%20Granite%20module.png" alt="Classifying Data Using IBM Granite - IBM SkillsBuild" loading="lazy" decoding="async" style="object-fit: contain; padding: 10px;">
+                                <img src="./certification/ibm/Digital%20Sticker_Classifying%20Data%20Using%20IBM%20Granite%20module.png" alt="Classifying Data Using IBM Granite - IBM SkillsBuild" loading="lazy" decoding="async" style="object-fit: contain; padding: 10px;" width="2000" height="2000">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -736,7 +1097,7 @@
                         <!-- 8. IBM SkillsBuild — Summarizing Data Using IBM Granite -->
                         <div class="glass-card cert-card group" data-category="ai-ml gen-ai data-python" data-index="7" data-title="Summarizing Data Using IBM Granite" data-provider="IBM SkillsBuild" data-skills="IBM Granite, Text Summarization, Generative AI, Data Workflows, LLMs">
                             <div class="card-graphic" onclick="openCertModalByIndex(7)">
-                                <img src="./certification/ibm/Digital%20Sticker_Summarizing%20Data%20Using%20IBM%20Granite%20module.png" alt="Summarizing Data Using IBM Granite - IBM SkillsBuild" loading="lazy" decoding="async" style="object-fit: contain; padding: 10px;">
+                                <img src="./certification/ibm/Digital%20Sticker_Summarizing%20Data%20Using%20IBM%20Granite%20module.png" alt="Summarizing Data Using IBM Granite - IBM SkillsBuild" loading="lazy" decoding="async" style="object-fit: contain; padding: 10px;" width="2000" height="2000">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -772,7 +1133,7 @@
                         <!-- 9. IBM SkillsBuild — Introduction to Large Language Models -->
                         <div class="glass-card cert-card group" data-category="ai-ml gen-ai" data-index="8" data-title="Introduction to Large Language Models" data-provider="IBM SkillsBuild" data-skills="Large Language Models, LLM Fundamentals, Generative AI, NLP, IBM SkillsBuild">
                             <div class="card-graphic" onclick="openCertModalByIndex(8)">
-                                <img src="./certification/ibm/Digital%20Sticker_Introduction%20to%20Large%20Language%20Models.png" alt="Introduction to Large Language Models - IBM SkillsBuild" loading="lazy" decoding="async" style="object-fit: contain; padding: 10px;">
+                                <img src="./certification/ibm/Digital%20Sticker_Introduction%20to%20Large%20Language%20Models.png" alt="Introduction to Large Language Models - IBM SkillsBuild" loading="lazy" decoding="async" style="object-fit: contain; padding: 10px;" width="2000" height="2000">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -809,7 +1170,7 @@
                         <!-- 10. IBM SkillsBuild — Craft Precise Prompts for AI Models -->
                         <div class="glass-card cert-card group" data-category="ai-ml gen-ai" data-index="9" data-title="Craft Precise Prompts for AI Models" data-provider="IBM SkillsBuild" data-skills="Prompt Engineering, AI Models, Generative AI, Context Design, LLM Optimization, AI Accuracy">
                             <div class="card-graphic" onclick="openCertModalByIndex(9)">
-                                <img src="./certification/ibm/craft-precise-prompts-for-ai-models-cert.png" alt="Craft Precise Prompts for AI Models Certificate - IBM SkillsBuild" loading="lazy">
+                                <img src="./certification/ibm/craft-precise-prompts-for-ai-models-cert.png" alt="Craft Precise Prompts for AI Models Certificate - IBM SkillsBuild" loading="lazy" decoding="async" width="3300" height="2550">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -848,8 +1209,8 @@
                         <!-- 11. CodeAlpha Offer Letter -->
                         <div class="glass-card cert-card group" data-category="internships-offers" data-index="10" data-title="Artificial Intelligence Intern — Offer Letter" data-provider="CodeAlpha" data-skills="AI Internship, Practical Assignments, Applied Projects">
                             <div class="card-graphic" onclick="openCertModalByIndex(10)">
-                                <img src="./certification/OneDrive_1_06-10-2026/CODE%20ALPHA%20INTERNSHIP.jpeg" alt="Artificial Intelligence Intern — Offer Letter" loading="lazy">
-                                <div class="hover-overlay"><span class="explore-btn">View Offer Letter 🔍</span></div>
+                                <img src="assets/cert-privacy-redacted.svg" alt="Artificial Intelligence Intern — Offer Letter (Preview Hidden for Privacy)" loading="lazy" decoding="async" width="800" height="500">
+                                <div class="hover-overlay"><span class="explore-btn">View Offer Details 🔍</span></div>
                             </div>
                             <div class="card-info">
                                 <div class="cert-card-header-meta">
@@ -875,8 +1236,7 @@
                                     </div>
                                 </div>
                                 <div class="cert-actions-row">
-                                    <button type="button" class="btn-action btn-primary-action" onclick="openCertModalByIndex(10)">View Offer Letter</button>
-                                    <a href="./certification/OneDrive_1_06-10-2026/CODE%20ALPHA%20INTERNSHIP.jpeg" target="_blank" rel="noopener noreferrer" class="btn-action" onclick="event.stopPropagation()">Original File ↗</a>
+                                    <button type="button" class="btn-action btn-primary-action" onclick="openCertModalByIndex(10)">View Offer Details</button>
                                 </div>
                             </div>
                         </div>
@@ -884,7 +1244,7 @@
                         <!-- 12. YuvaIntern Offer Letter -->
                         <div class="glass-card cert-card group" data-category="internships-offers" data-index="11" data-title="Virtual Data Analysis Associate Intern — Offer Letter" data-provider="YuvaIntern.com (Henry Harvin Education)" data-skills="Data Analysis, Structured Tasks, Industry Evaluation">
                             <div class="card-graphic" onclick="openCertModalByIndex(11)">
-                                <img src="./certification/OneDrive_1_06-10-2026/YUVA%20INTERNSHIP.jpeg" alt="Virtual Data Analysis Associate Intern — Offer Letter" loading="lazy">
+                                <img src="./certification/OneDrive_1_06-10-2026/YUVA%20INTERNSHIP.jpeg" alt="Virtual Data Analysis Associate Intern — Offer Letter" loading="lazy" decoding="async" width="1080" height="1531">
                                 <div class="hover-overlay"><span class="explore-btn">View Offer Letter 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -920,7 +1280,7 @@
                         <!-- 13. Microsoft SQL Server -->
                         <div class="glass-card cert-card group" data-category="cloud-db" data-index="12" data-title="Microsoft SQL Server" data-provider="Microsoft via Coursera" data-skills="SQL, Microsoft SQL Server, T-SQL, Relational Database Design, Transactions, Indexing, Query Optimization, Database Security">
                             <div class="card-graphic" onclick="openCertModalByIndex(12)">
-                                <img src="./certification/OneDrive_1_06-10-2026/MICROSOFT%20SQL%20SERVER.jpeg" alt="Microsoft SQL Server Professional Certificate" loading="lazy">
+                                <img src="./certification/OneDrive_1_06-10-2026/MICROSOFT%20SQL%20SERVER.jpeg" alt="Microsoft SQL Server Professional Certificate" loading="lazy" decoding="async" width="1024" height="747">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -957,7 +1317,7 @@
                         <!-- 14. Infosys AI Foundation Achievement -->
                         <div class="glass-card cert-card group" data-category="ai-ml" data-index="13" data-title="Artificial Intelligence Foundation Certification" data-provider="Infosys Springboard / Infosys Limited" data-skills="AI Foundations, Conceptual Frameworks, Machine Intelligence">
                             <div class="card-graphic" onclick="openCertModalByIndex(13)">
-                                <img src="./certification/OneDrive_1_06-10-2026/INFOSYS%20AI%20FOUNDATION%20ACHIEVEMENT%20CERTIFICATE.png" alt="Artificial Intelligence Foundation Achievement" loading="lazy">
+                                <img src="./certification/OneDrive_1_06-10-2026/INFOSYS%20AI%20FOUNDATION%20ACHIEVEMENT%20CERTIFICATE.png" alt="Artificial Intelligence Foundation Achievement" loading="lazy" decoding="async" width="1237" height="863">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -992,7 +1352,7 @@
                         <!-- 15. Nxtsync DSA Internship -->
                         <div class="glass-card cert-card group" data-category="internships-completed" data-index="14" data-title="Internship in DSA" data-provider="Nxtsync" data-skills="Data Structures, Algorithms Exposure, Algorithmic Problem Solving">
                             <div class="card-graphic" onclick="openCertModalByIndex(14)">
-                                <img src="./certification/OneDrive_1_06-10-2026/nextsync.jpeg" alt="Internship in DSA - Nxtsync" loading="lazy">
+                                <img src="./certification/OneDrive_1_06-10-2026/nextsync.jpeg" alt="Internship in DSA - Nxtsync" loading="lazy" decoding="async" width="1249" height="848">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -1028,7 +1388,7 @@
                         <!-- 16. Infosys Basics of Python -->
                         <div class="glass-card cert-card group" data-category="data-python" data-index="15" data-title="Basics of Python" data-provider="Infosys Springboard / Infosys Limited" data-skills="Python Fundamentals, Scripting, Problem Solving, Automation">
                             <div class="card-graphic" onclick="openCertModalByIndex(15)">
-                                <img src="./certification/OneDrive_1_06-10-2026/BASIS%20OF%20PYTHON%20%28INFOSYS%29.jpeg" alt="Basics of Python - Infosys" loading="lazy">
+                                <img src="./certification/OneDrive_1_06-10-2026/BASIS%20OF%20PYTHON%20%28INFOSYS%29.jpeg" alt="Basics of Python - Infosys" loading="lazy" decoding="async" width="1292" height="864">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -1064,7 +1424,7 @@
                         <!-- 17. Infosys Introduction to Artificial Intelligence -->
                         <div class="glass-card cert-card group" data-category="ai-ml" data-index="16" data-title="Introduction to Artificial Intelligence" data-provider="Infosys Springboard / Infosys Limited" data-skills="AI Fundamentals, Terminology, Core Concepts">
                             <div class="card-graphic" onclick="openCertModalByIndex(16)">
-                                <img src="./certification/OneDrive_1_06-10-2026/INTRODUCTION%20TO%20ARTIFICIAL%20INTELLIGENCE%20%28INFOSYS%29.jpeg" alt="Introduction to Artificial Intelligence - Infosys" loading="lazy">
+                                <img src="./certification/OneDrive_1_06-10-2026/INTRODUCTION%20TO%20ARTIFICIAL%20INTELLIGENCE%20%28INFOSYS%29.jpeg" alt="Introduction to Artificial Intelligence - Infosys" loading="lazy" decoding="async" width="1297" height="864">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -1099,7 +1459,7 @@
                         <!-- 18. Infosys Introduction to Data Science -->
                         <div class="glass-card cert-card group" data-category="data-python" data-index="17" data-title="Introduction to Data Science" data-provider="Infosys Springboard / Infosys Limited" data-skills="Data Science Fundamentals, Analytics Pipeline, Data Exploration">
                             <div class="card-graphic" onclick="openCertModalByIndex(17)">
-                                <img src="./certification/OneDrive_1_06-10-2026/INTRODUCTION%20TO%20DATA%20SCIENCE%20.jpeg" alt="Introduction to Data Science - Infosys" loading="lazy">
+                                <img src="./certification/OneDrive_1_06-10-2026/INTRODUCTION%20TO%20DATA%20SCIENCE%20.jpeg" alt="Introduction to Data Science - Infosys" loading="lazy" decoding="async" width="1268" height="864">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -1134,7 +1494,7 @@
                         <!-- 19. Infosys Introduction to Deep Learning -->
                         <div class="glass-card cert-card group" data-category="ai-ml" data-index="18" data-title="Introduction to Deep Learning" data-provider="Infosys Springboard / Infosys Limited" data-skills="Deep Learning Fundamentals, Neural Networks, Deep Architectures">
                             <div class="card-graphic" onclick="openCertModalByIndex(18)">
-                                <img src="./certification/OneDrive_1_06-10-2026/INTRODUCTION%20TO%20DEEP%20LEARNING%20%28INFOSYS%29.jpeg" alt="Introduction to Deep Learning - Infosys" loading="lazy">
+                                <img src="./certification/OneDrive_1_06-10-2026/INTRODUCTION%20TO%20DEEP%20LEARNING%20%28INFOSYS%29.jpeg" alt="Introduction to Deep Learning - Infosys" loading="lazy" decoding="async" width="1337" height="864">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -1169,7 +1529,7 @@
                         <!-- 20. Infosys Introduction to Natural Language Processing -->
                         <div class="glass-card cert-card group" data-category="ai-ml" data-index="19" data-title="Introduction to Natural Language Processing" data-provider="Infosys Springboard / Infosys Limited" data-skills="Natural Language Processing, Text Processing, Language Models">
                             <div class="card-graphic" onclick="openCertModalByIndex(19)">
-                                <img src="./certification/OneDrive_1_06-10-2026/INTRODUCTION%20TO%20LANGUAGE%20PROCESSING%20.jpeg" alt="Introduction to Natural Language Processing - Infosys" loading="lazy">
+                                <img src="./certification/OneDrive_1_06-10-2026/INTRODUCTION%20TO%20LANGUAGE%20PROCESSING%20.jpeg" alt="Introduction to Natural Language Processing - Infosys" loading="lazy" decoding="async" width="1277" height="864">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -1205,7 +1565,7 @@
                         <!-- 21. Triarch AI & ML Internship -->
                         <div class="glass-card cert-card group" data-category="internships-completed" data-index="20" data-title="Internship in Artificial Intelligence and Machine Learning" data-provider="Triarch Private Limited" data-skills="AI and ML Exposure, Hands-on Internship Experience, Applied Machine Learning">
                             <div class="card-graphic" onclick="openCertModalByIndex(20)">
-                                <img src="./certification/OneDrive_1_06-10-2026/INTERNSHIP%2026.jpeg" alt="Internship in AI and Machine Learning - Triarch" loading="lazy">
+                                <img src="./certification/OneDrive_1_06-10-2026/INTERNSHIP%2026.webp" alt="Internship in AI and Machine Learning - Triarch" loading="lazy" decoding="async" width="2560" height="1810">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -1241,7 +1601,7 @@
                         <!-- 22. GUVI AWS Infrastructure for Beginners -->
                         <div class="glass-card cert-card group" data-category="cloud-db" data-index="21" data-title="AWS Infrastructure for Beginners" data-provider="GUVI / HCL" data-skills="AWS Infrastructure Fundamentals, Cloud Concepts, Architecture Basics">
                             <div class="card-graphic" onclick="openCertModalByIndex(21)">
-                                <img src="./certification/OneDrive_1_06-10-2026/guvi%20certification.png" alt="AWS Infrastructure for Beginners - GUVI HCL" loading="lazy">
+                                <img src="./certification/OneDrive_1_06-10-2026/guvi%20certification.webp" alt="AWS Infrastructure for Beginners - GUVI HCL" loading="lazy" decoding="async" width="1102" height="748">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -1277,7 +1637,7 @@
                         <!-- 23. Oxford AI Foundations for Business Professionals -->
                         <div class="glass-card cert-card group" data-category="ai-ml gen-ai" data-index="22" data-title="AI Foundations for Business Professionals" data-provider="University of Oxford (Saïd Business School via Coursera)" data-skills="AI Fundamentals, Generative AI Awareness, AI Governance, Business Use-Case Evaluation, Responsible AI">
                             <div class="card-graphic" onclick="openCertModalByIndex(22)">
-                                <img src="./certification/OneDrive_1_06-10-2026/AI%20fundamental%20oxfords.png" alt="AI Foundations for Business Professionals - Oxford" loading="lazy">
+                                <img src="./certification/OneDrive_1_06-10-2026/AI%20fundamental%20oxfords.webp" alt="AI Foundations for Business Professionals - Oxford" loading="lazy" decoding="async" width="1061" height="820">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -1313,7 +1673,7 @@
                         <!-- 24. Vanderbilt Generative AI Strategic Leader -->
                         <div class="glass-card cert-card group" data-category="gen-ai ai-ml" data-index="23" data-title="Generative AI Strategic Leader" data-provider="Vanderbilt University via Coursera" data-skills="Generative AI, Prompt Engineering, AI Research Workflows, Agentic AI Concepts, Strategic AI Use">
                             <div class="card-graphic" onclick="openCertModalByIndex(23)">
-                                <img src="./certification/OneDrive_1_06-10-2026/generative%20ai%20university.png" alt="Generative AI Strategic Leader - Vanderbilt" loading="lazy">
+                                <img src="./certification/OneDrive_1_06-10-2026/generative%20ai%20university.webp" alt="Generative AI Strategic Leader - Vanderbilt" loading="lazy" decoding="async" width="1077" height="827">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -1349,7 +1709,7 @@
                         <!-- 25. Mind Luster Advanced AI with Python -->
                         <div class="glass-card cert-card group" data-category="ai-ml data-python" data-index="24" data-title="Advanced Artificial Intelligence with Python" data-provider="Mind Luster" data-skills="Python for AI, Advanced AI Concepts, Algorithm Implementation">
                             <div class="card-graphic" onclick="openCertModalByIndex(24)">
-                                <img src="./certification/OneDrive_1_06-10-2026/mind%20luster.jpg" alt="Advanced Artificial Intelligence with Python - Mind Luster" loading="lazy">
+                                <img src="./certification/OneDrive_1_06-10-2026/mind%20luster.webp" alt="Advanced Artificial Intelligence with Python - Mind Luster" loading="lazy" decoding="async" width="1600" height="1131">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -1385,7 +1745,7 @@
                         <!-- 26. Microsoft AI & ML Engineering -->
                         <div class="glass-card cert-card group" data-category="ai-ml cloud-db" data-index="25" data-title="Foundations of AI and Microsoft AI & ML" data-provider="Microsoft via Coursera" data-skills="AI & ML Foundations, Microsoft Azure AI, Machine Learning, AI Engineering, Troubleshooting Agents, Capstone Project">
                             <div class="card-graphic" onclick="openCertModalByIndex(25)">
-                                <img src="./certification/OneDrive_1_06-10-2026/MICROSOFT%20AIML.png" alt="Microsoft AI & ML Engineering Certificate" loading="lazy">
+                                <img src="./certification/OneDrive_1_06-10-2026/MICROSOFT%20AIML.webp" alt="Microsoft AI & ML Engineering Certificate" loading="lazy" decoding="async" width="1345" height="1027">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -1421,7 +1781,7 @@
                         <!-- 27. Google Data Analysis with Python -->
                         <div class="glass-card cert-card group" data-category="data-python" data-index="26" data-title="Google Data Analysis with Python" data-provider="Google via Coursera" data-skills="Python, NumPy, pandas, Jupyter Notebook, Data Cleaning, Exploratory Data Analysis, Data Validation">
                             <div class="card-graphic" onclick="openCertModalByIndex(26)">
-                                <img src="./certification/OneDrive_1_06-10-2026/GOOGLE%20DATA%20ANALYTICS.png" alt="Google Data Analysis with Python - Google" loading="lazy">
+                                <img src="./certification/OneDrive_1_06-10-2026/GOOGLE%20DATA%20ANALYTICS.webp" alt="Google Data Analysis with Python - Google" loading="lazy" decoding="async" width="1347" height="1022">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -1458,7 +1818,7 @@
                         <!-- 28. Google Accelerate Your Job Search with AI -->
                         <div class="glass-card cert-card group" data-category="ai-ml" data-index="27" data-title="Accelerate Your Job Search with AI" data-provider="Google via Coursera" data-skills="AI-Assisted Job Search, Career Planning Workflows, Productivity Tools">
                             <div class="card-graphic" onclick="openCertModalByIndex(27)">
-                                <img src="./certification/OneDrive_1_06-10-2026/JOB%20SEARCH%20WITH%20AI.png" alt="Accelerate Your Job Search with AI - Google" loading="lazy">
+                                <img src="./certification/OneDrive_1_06-10-2026/JOB%20SEARCH%20WITH%20AI.webp" alt="Accelerate Your Job Search with AI - Google" loading="lazy" decoding="async" width="1334" height="1026">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -1493,7 +1853,7 @@
                         <!-- 29. Google AI Professional Certificate -->
                         <div class="glass-card cert-card group" data-category="ai-ml gen-ai" data-index="28" data-title="Google AI" data-provider="Google Career Certificates via Coursera" data-skills="AI Productivity, Prompting, Research, Communication, Content Creation, Data Analysis, App-Building, Responsible AI">
                             <div class="card-graphic" onclick="openCertModalByIndex(28)">
-                                <img src="./certification/OneDrive_1_06-10-2026/Google%20ai.png" alt="Google AI Professional Certificate" loading="lazy">
+                                <img src="./certification/OneDrive_1_06-10-2026/Google%20ai.webp" alt="Google AI Professional Certificate" loading="lazy" decoding="async" width="1377" height="1019">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -1530,7 +1890,7 @@
                         <!-- 30. InAmigos AI Web Dev Selection -->
                         <div class="glass-card cert-card group" data-category="internships-offers" data-index="29" data-title="AI Web Development Internship — Selection" data-provider="InAmigos Foundation via Internshala" data-skills="AI Web Development Opportunity, Selection Confirmation, Technical Aptitude">
                             <div class="card-graphic" onclick="openCertModalByIndex(29)">
-                                <img src="./certification/OneDrive_1_06-10-2026/internshala%20selection.jpeg" alt="AI Web Development Internship Selection - Internshala" loading="lazy">
+                                <img src="./certification/OneDrive_1_06-10-2026/internshala%20selection.jpeg" alt="AI Web Development Internship Selection - Internshala" loading="lazy" decoding="async" width="1574" height="1079">
                                 <div class="hover-overlay"><span class="explore-btn">View Selection 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -1565,7 +1925,7 @@
                         <!-- 31. Infosys Artificial Intelligence -->
                         <div class="glass-card cert-card group" data-category="ai-ml" data-index="30" data-title="Artificial Intelligence" data-provider="Infosys Springboard / Infosys Limited" data-skills="Artificial Intelligence Fundamentals, Core AI Principles">
                             <div class="card-graphic" onclick="openCertModalByIndex(30)">
-                                <img src="./certification/OneDrive_1_06-10-2026/ARTIFICIAL%20INTILIGENCE%20%28INFOSYSSPRINGBOARD%29.jpeg" alt="Artificial Intelligence - Infosys Springboard" loading="lazy">
+                                <img src="./certification/OneDrive_1_06-10-2026/ARTIFICIAL%20INTILIGENCE%20%28INFOSYSSPRINGBOARD%29.jpeg" alt="Artificial Intelligence - Infosys Springboard" loading="lazy" decoding="async" width="1600" height="1061">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -1575,7 +1935,7 @@
                                 </div>
                                 <h3 class="card-title">Artificial Intelligence</h3>
                                 <div class="cert-provider-text">🏛️ Infosys Springboard / Infosys Limited</div>
-                                <p class="card-desc">Course completion certificate for foundational Artificial Intelligence. (Note: duplicate file "infosys.jpeg" resolved and omitted from display).</p>
+                                <p class="card-desc">Course completion certificate for foundational Artificial Intelligence.</p>
                                 <div class="badge-container" style="flex-wrap: wrap;">
                                     <span class="glass-badge">Artificial Intelligence</span>
                                     <span class="glass-badge">Core Principles</span>
@@ -1600,7 +1960,7 @@
                         <!-- 32. Kristu Jayanti XACTITUDE IT Fest -->
                         <div class="glass-card cert-card group" data-category="events-hackathons" data-index="31" data-title="XACTITUDE — National Intercollegiate IT Fest" data-provider="Kristu Jayanti (Deemed to be University), Bengaluru" data-skills="Technical Event Participation, Intercollegiate IT Fest, Collaboration">
                             <div class="card-graphic" onclick="openCertModalByIndex(31)">
-                                <img src="./certification/OneDrive_1_06-10-2026/KJ%202K26.jpeg" alt="XACTITUDE IT Fest - Kristu Jayanti University" loading="lazy">
+                                <img src="./certification/OneDrive_1_06-10-2026/KJ%202K26.jpeg" alt="XACTITUDE IT Fest - Kristu Jayanti University" loading="lazy" decoding="async" width="1281" height="920">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -1636,7 +1996,7 @@
                         <!-- 33. Udemy The Complete AI Guide -->
                         <div class="glass-card cert-card group" data-category="gen-ai ai-ml" data-index="32" data-title="The Complete AI Guide: Learn ChatGPT, Generative AI & More" data-provider="Udemy (Julian Melanson, Benza Maman)" data-skills="Generative AI Awareness, ChatGPT, Prompt Engineering, AI Productivity Tools">
                             <div class="card-graphic" onclick="openCertModalByIndex(32)">
-                                <img src="./certification/OneDrive_1_06-10-2026/Udemy%20ai%20learning%20.jpeg" alt="The Complete AI Guide - Udemy" loading="lazy">
+                                <img src="./certification/OneDrive_1_06-10-2026/Udemy%20ai%20learning%20.jpeg" alt="The Complete AI Guide - Udemy" loading="lazy" decoding="async" width="1472" height="1078">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -1672,7 +2032,7 @@
                         <!-- 34. Global Innovation Hackathon 2026 -->
                         <div class="glass-card cert-card group" data-category="events-hackathons" data-index="33" data-title="Global Innovation Hackathon 2026 — Build for a Better Future" data-provider="Bharat Academix via Unstop" data-skills="Hackathon Participation, Team sujannotagain, Technical Innovation">
                             <div class="card-graphic" onclick="openCertModalByIndex(33)">
-                                <img src="./certification/OneDrive_1_06-10-2026/UNSTOP%202.jpeg" alt="Global Innovation Hackathon 2026 - Unstop" loading="lazy">
+                                <img src="./certification/OneDrive_1_06-10-2026/UNSTOP%202.jpeg" alt="Global Innovation Hackathon 2026 - Unstop" loading="lazy" decoding="async" width="849" height="594">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -1693,10 +2053,6 @@
                                         <span class="cert-meta-label">Verification:</span>
                                         <span class="cert-meta-badge-ver">✓ QR Code on Cert</span>
                                     </div>
-                                    <div class="cert-meta-row">
-                                        <span class="cert-meta-label">Variant Note:</span>
-                                        <span class="cert-flag-badge">UNSTOP 2 displayed • UNSTOP flagged</span>
-                                    </div>
                                 </div>
                                 <div class="cert-actions-row">
                                     <button type="button" class="btn-action btn-primary-action" onclick="openCertModalByIndex(33)">View Certificate</button>
@@ -1708,7 +2064,7 @@
                         <!-- 35. Udemy AI for Strategic HR Operations -->
                         <div class="glass-card cert-card group" data-category="ai-ml" data-index="34" data-title="AI for Strategic HR Operations and Compliance [EN]" data-provider="Udemy (Pritula Talent Academy)" data-skills="AI Applications in HR, HR Operations, Compliance Awareness">
                             <div class="card-graphic" onclick="openCertModalByIndex(34)">
-                                <img src="./certification/OneDrive_1_06-10-2026/udemy%20HR.jpeg" alt="AI for Strategic HR Operations - Udemy" loading="lazy">
+                                <img src="./certification/OneDrive_1_06-10-2026/udemy%20HR.jpeg" alt="AI for Strategic HR Operations - Udemy" loading="lazy" decoding="async" width="1482" height="1079">
                                 <div class="hover-overlay"><span class="explore-btn">View Certificate 🔍</span></div>
                             </div>
                             <div class="card-info">
@@ -1768,6 +2124,7 @@
             
             <div class="premium-project-layout" style="margin-top: 0; max-width: 1200px; margin-left: auto; margin-right: auto; padding: 0 20px;">
                 <div class="premium-header" style="margin-bottom: 35px;">
+                    <div class="sig-section-label">06 — ACHIEVEMENTS</div>
                     <div style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 20px; background: rgba(99, 102, 241, 0.15); border: 1px solid rgba(99, 102, 241, 0.35); font-size: 0.82rem; font-weight: 600; color: #a1c4fd; margin-bottom: 14px; text-transform: uppercase; letter-spacing: 1px;">
                         <span>🏆</span> Milestones & Impact
                     </div>
@@ -1782,7 +2139,7 @@
                         <div class="story-card-inner">
                             <div class="story-media-column">
                                 <div class="story-media-frame" onclick="openModal('modal-codevita-achievement')">
-                                    <img src="assets/achievements/codevita/codevita-season14-summary.jpg" alt="TCS CodeVita Season 14 achievement summary showing 5 out of 6 problems accepted in Python 3" loading="lazy">
+                                    <img src="assets/achievements/codevita/codevita-season14-summary.jpg" alt="TCS CodeVita Season 14 achievement summary showing 5 out of 6 problems accepted in Python 3" loading="lazy" decoding="async" width="1024" height="1024">
                                     <div class="story-media-badges">
                                         <span class="status-badge status-emerald">5/6 Problems Accepted</span>
                                         <span class="status-badge status-cyan">Python 3</span>
@@ -1794,13 +2151,13 @@
                                 </div>
                                 <div class="story-thumbs-strip">
                                     <div class="story-thumb-item active" onclick="openEvidenceLightbox('assets/achievements/codevita/private-testcase-accepted.jpg', 'Private Testcase – Accepted Submissions (Problems A, B, C)')" title="Private Testcase – Accepted Submissions">
-                                        <img src="assets/achievements/codevita/private-testcase-accepted.jpg" alt="Private Testcase Accepted Submissions thumbnail" loading="lazy">
+                                        <img src="assets/achievements/codevita/private-testcase-accepted.jpg" alt="Private Testcase Accepted Submissions thumbnail" loading="lazy" decoding="async" width="1024" height="267">
                                     </div>
                                     <div class="story-thumb-item" onclick="openEvidenceLightbox('assets/achievements/codevita/private-testcase-attempts.jpg', 'Private Testcase – Submission Attempts (Problems D, E Accepted & F Attempts)')" title="Private Testcase – Submission Attempts">
-                                        <img src="assets/achievements/codevita/private-testcase-attempts.jpg" alt="Private Testcase Submission Attempts thumbnail" loading="lazy">
+                                        <img src="assets/achievements/codevita/private-testcase-attempts.jpg" alt="Private Testcase Submission Attempts thumbnail" loading="lazy" decoding="async" width="1024" height="405">
                                     </div>
                                     <div class="story-thumb-item" onclick="openEvidenceLightbox('assets/achievements/codevita/public-testcase-evaluation-cf.jpg', 'Public Testcase – Evaluation Results (Problems C–F)')" title="Public Testcase – Evaluation Results">
-                                        <img src="assets/achievements/codevita/public-testcase-evaluation-cf.jpg" alt="Public Testcase Evaluation Results thumbnail" loading="lazy">
+                                        <img src="assets/achievements/codevita/public-testcase-evaluation-cf.jpg" alt="Public Testcase Evaluation Results thumbnail" loading="lazy" decoding="async" width="1024" height="463">
                                     </div>
                                 </div>
                             </div>
@@ -1859,7 +2216,7 @@
                         <div class="story-card-inner">
                             <div class="story-media-column">
                                 <div class="story-media-frame" onclick="openModal('modal-ibm-achievement')">
-                                    <img src="assets/achievements/IBM%20COMMENT.jpeg" alt="IBM SkillsBuild Recognition Comment" loading="lazy">
+                                    <img src="assets/achievements/IBM%20COMMENT.jpeg" alt="IBM SkillsBuild Recognition Comment" loading="lazy" decoding="async" width="562" height="370">
                                     <div class="story-media-badges">
                                         <span class="status-badge status-blue">IBM SkillsBuild</span>
                                         <span class="status-badge status-cyan">LinkedIn Engagement</span>
@@ -1871,13 +2228,13 @@
                                 </div>
                                 <div class="story-thumbs-strip">
                                     <div class="story-thumb-item active" onclick="openModal('modal-ibm-achievement')" title="IBM Comment">
-                                        <img src="assets/achievements/IBM%20COMMENT.jpeg" alt="IBM Comment on LinkedIn">
+                                        <img src="assets/achievements/IBM%20COMMENT.jpeg" alt="IBM Comment on LinkedIn" loading="lazy" decoding="async" width="562" height="370">
                                     </div>
                                     <div class="story-thumb-item" onclick="openModal('modal-ibm-achievement')" title="IBM Reaction">
-                                        <img src="assets/achievements/IBM%20REACTED.jpeg" alt="IBM Reaction on LinkedIn">
+                                        <img src="assets/achievements/IBM%20REACTED.jpeg" alt="IBM Reaction on LinkedIn" loading="lazy" decoding="async" width="565" height="590">
                                     </div>
                                     <div class="story-thumb-item" onclick="openCertModalByIndex(9)" title="Credential Certificate">
-                                        <img src="certification/ibm/craft-precise-prompts-for-ai-models-cert.png" alt="IBM Prompt Engineering Certificate">
+                                        <img src="certification/ibm/craft-precise-prompts-for-ai-models-cert.png" alt="IBM Prompt Engineering Certificate" loading="lazy" decoding="async" width="3300" height="2550">
                                     </div>
                                 </div>
                             </div>
@@ -1941,7 +2298,7 @@
                         <div class="story-card-inner">
                             <div class="story-media-column">
                                 <div class="story-media-frame" onclick="openModal('modal-sih-gallery')">
-                                    <img src="assets/sih-1.jpg" alt="Smart India Hackathon 2026 Internal Presentation" loading="lazy">
+                                    <img src="assets/sih-1.jpg" alt="Smart India Hackathon 2026 Internal Presentation" loading="lazy" decoding="async" width="480" height="481">
                                     <div class="story-media-badges">
                                         <span class="status-badge status-gold">🏆 Nominated</span>
                                         <span class="status-badge status-purple">SIH 2026</span>
@@ -1953,10 +2310,10 @@
                                 </div>
                                 <div class="story-thumbs-strip">
                                     <div class="story-thumb-item active" onclick="openModal('modal-sih-gallery')" title="Event Presentation">
-                                        <img src="assets/sih-1.jpg" alt="SIH Event Presentation">
+                                        <img src="assets/sih-1.jpg" alt="SIH Event Presentation" loading="lazy" decoding="async" width="480" height="481">
                                     </div>
                                     <div class="story-thumb-item" onclick="openModal('modal-satyarang')" title="SATYARANG Architecture">
-                                        <img src="assets/satyarang.png" alt="SATYARANG System Architecture">
+                                        <img src="assets/satyarang.png" alt="SATYARANG System Architecture" loading="lazy" decoding="async" width="561" height="316">
                                     </div>
                                 </div>
                             </div>
@@ -2005,7 +2362,7 @@
                         <div class="story-card-inner">
                             <div class="story-media-column">
                                 <div class="story-media-frame" onclick="openModal('modal-xactitude-gallery')">
-                                    <img src="assets/xactitude-1.jpeg" alt="XACTITUDE 2026 24-Hour Hackathon" loading="lazy">
+                                    <img src="assets/xactitude-1.jpeg" alt="XACTITUDE 2026 24-Hour Hackathon" loading="lazy" decoding="async" width="720" height="1280">
                                     <div class="story-media-badges">
                                         <span class="status-badge status-blue">🥈 2nd Round Selection</span>
                                         <span class="status-badge status-teal">24-Hr Hackathon</span>
@@ -2017,13 +2374,13 @@
                                 </div>
                                 <div class="story-thumbs-strip">
                                     <div class="story-thumb-item active" onclick="openModal('modal-xactitude-gallery')" title="Stage Highlight">
-                                        <img src="assets/xactitude-1.jpeg" alt="XACTITUDE Stage">
+                                        <img src="assets/xactitude-1.jpeg" alt="XACTITUDE Stage" loading="lazy" decoding="async" width="720" height="1280">
                                     </div>
                                     <div class="story-thumb-item" onclick="openModal('modal-xactitude-gallery')" title="Team Working">
-                                        <img src="assets/xactitude-2.jpeg" alt="XACTITUDE Team Working">
+                                        <img src="assets/xactitude-2.jpeg" alt="XACTITUDE Team Working" loading="lazy" decoding="async" width="899" height="1599">
                                     </div>
                                     <div class="story-thumb-item" onclick="openModal('modal-xactitude-gallery')" title="Project Screen">
-                                        <img src="assets/xactitude-3.png" alt="XACTITUDE Screen">
+                                        <img src="assets/xactitude-3.webp" alt="XACTITUDE Screen" loading="lazy" decoding="async" width="1448" height="1086">
                                     </div>
                                 </div>
                             </div>
@@ -2071,7 +2428,7 @@
                         <div class="story-card-inner">
                             <div class="story-media-column">
                                 <div class="story-media-frame" onclick="openModal('modal-odoo-gallery')">
-                                    <img src="assets/odoo-nmit.jpg" alt="Odoo x NMIT Hackathon Team" loading="lazy">
+                                    <img src="assets/odoo-nmit.jpg" alt="Odoo x NMIT Hackathon Team" loading="lazy" decoding="async" width="1280" height="576">
                                     <div class="story-media-badges">
                                         <span class="status-badge status-purple">⚡ 24-Hr Sprint</span>
                                         <span class="status-badge status-amber">Enterprise HRMS</span>
@@ -2083,10 +2440,10 @@
                                 </div>
                                 <div class="story-thumbs-strip">
                                     <div class="story-thumb-item active" onclick="openModal('modal-odoo-gallery')" title="Team at NMIT">
-                                        <img src="assets/odoo-nmit.jpg" alt="Odoo NMIT Team">
+                                        <img src="assets/odoo-nmit.jpg" alt="Odoo NMIT Team" loading="lazy" decoding="async" width="1280" height="576">
                                     </div>
                                     <div class="story-thumb-item" onclick="openModal('modal-dayflow')" title="DayFlow HRMS Platform">
-                                        <img src="assets/dayflow.png" alt="DayFlow HRMS Platform">
+                                        <img src="assets/dayflow.png" alt="DayFlow HRMS Platform" loading="lazy" decoding="async" width="1200" height="675">
                                     </div>
                                 </div>
                             </div>
@@ -2135,7 +2492,7 @@
                         <div class="story-card-inner">
                             <div class="story-media-column">
                                 <div class="story-media-frame" onclick="openExpoLightbox(0)" role="button" tabindex="0" aria-label="Expand GestureDrive X primary exhibition photograph" style="background: #07090f;">
-                                    <img src="assets/expo/gesturedrive-expo-primary.jpg" alt="Sujan presenting GestureDrive X at the College Student Expo with Need for Speed Heat and live webcam tracking" loading="lazy" decoding="async" style="object-fit: contain;">
+                                    <img src="assets/expo/gesturedrive-expo-primary.jpg" alt="Sujan presenting GestureDrive X at the College Student Expo with Need for Speed Heat and live webcam tracking" loading="lazy" decoding="async" style="object-fit: contain;" width="800" height="561">
                                     <div class="story-media-badges">
                                         <span class="status-badge status-cyan">College Student Expo</span>
                                         <span class="status-badge status-blue">GestureDrive X</span>
@@ -2147,13 +2504,13 @@
                                 </div>
                                 <div class="story-thumbs-strip">
                                     <div class="story-thumb-item" onclick="openExpoLightbox(1)" role="button" tabindex="0" title="Hands-On Visitor Interaction" style="background: #07090f;">
-                                        <img src="assets/expo/gesturedrive-expo-visitor-interaction.jpg" alt="Visitors steering Need for Speed Heat via hand gestures" loading="lazy" decoding="async" style="object-fit: contain;">
+                                        <img src="assets/expo/gesturedrive-expo-visitor-interaction.jpg" alt="Visitors steering Need for Speed Heat via hand gestures" loading="lazy" decoding="async" style="object-fit: contain;" width="1024" height="460">
                                     </div>
                                     <div class="story-thumb-item" onclick="openExpoLightbox(2)" role="button" tabindex="0" title="Official Exhibition Technical Poster" style="background: #07090f;">
-                                        <img src="assets/expo/gesturedrive-expo-poster.jpg" alt="GestureDrive Student Expo technical poster" loading="lazy" decoding="async" style="object-fit: contain;">
+                                        <img src="assets/expo/gesturedrive-expo-poster.webp" alt="GestureDrive Student Expo technical poster" loading="lazy" decoding="async" style="object-fit: contain;" width="1024" height="691">
                                     </div>
                                     <div class="story-thumb-item" onclick="openExpoLightbox(3)" role="button" tabindex="0" title="Live Technical Walkthrough" style="background: #07090f;">
-                                        <img src="assets/expo/gesturedrive-expo-live-demo.jpg" alt="Sujan demonstrating GestureDrive X live to expo visitors" loading="lazy" decoding="async" style="object-fit: contain;">
+                                        <img src="assets/expo/gesturedrive-expo-live-demo.jpg" alt="Sujan demonstrating GestureDrive X live to expo visitors" loading="lazy" decoding="async" style="object-fit: contain;" width="1024" height="518">
                                     </div>
                                 </div>
                             </div>
@@ -2209,97 +2566,155 @@
             </div>
         </div>
 
-        <div id="tab-contact" class="tab-content" style="overflow-y: auto; pointer-events: auto; height: 100vh; position: relative;">
+        <!-- Second Marquee Before Contact -->
+        <section id="sig-contact-marquee" class="sig-marquee-section sig-marquee-section--contact" aria-label="Collaboration invitation">
+            <div class="sig-marquee-viewport">
+                <div class="sig-marquee-track">
+                    <div class="sig-marquee-group">
+                        <span class="sig-marquee-item">Internships <span class="sig-marquee-star" aria-hidden="true">*</span></span>
+                        <span class="sig-marquee-item">Collabs <span class="sig-marquee-star" aria-hidden="true">*</span></span>
+                        <span class="sig-marquee-item">Projects <span class="sig-marquee-star" aria-hidden="true">*</span></span>
+                        <span class="sig-marquee-item">Say hi <span class="sig-marquee-star" aria-hidden="true">*</span></span>
+                        <span class="sig-marquee-item">Internships <span class="sig-marquee-star" aria-hidden="true">*</span></span>
+                        <span class="sig-marquee-item">Collabs <span class="sig-marquee-star" aria-hidden="true">*</span></span>
+                        <span class="sig-marquee-item">Projects <span class="sig-marquee-star" aria-hidden="true">*</span></span>
+                        <span class="sig-marquee-item">Say hi <span class="sig-marquee-star" aria-hidden="true">*</span></span>
+                    </div>
+                    <div class="sig-marquee-group" aria-hidden="true">
+                        <span class="sig-marquee-item">Internships <span class="sig-marquee-star">*</span></span>
+                        <span class="sig-marquee-item">Collabs <span class="sig-marquee-star">*</span></span>
+                        <span class="sig-marquee-item">Projects <span class="sig-marquee-star">*</span></span>
+                        <span class="sig-marquee-item">Say hi <span class="sig-marquee-star">*</span></span>
+                        <span class="sig-marquee-item">Internships <span class="sig-marquee-star">*</span></span>
+                        <span class="sig-marquee-item">Collabs <span class="sig-marquee-star">*</span></span>
+                        <span class="sig-marquee-item">Projects <span class="sig-marquee-star">*</span></span>
+                        <span class="sig-marquee-item">Say hi <span class="sig-marquee-star">*</span></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tab-contact" class="tab-content p8-contact-section" aria-labelledby="p8-contact-heading">
             <span id="contact" style="position: absolute; top: 0; left: 0; height: 1px; width: 1px; opacity: 0; pointer-events: none;"></span>
-            <div class="premium-project-layout" style="margin-top: 10vh; max-width: 1200px; margin-left: auto; margin-right: auto; padding-right: 40px; padding-left: 20px; position: relative;">
-                
+            <div class="premium-project-layout p8-contact-layout">
+
                 <div class="ambient-glow glow-blue"></div>
                 <div class="ambient-glow glow-purple" style="top: 20%; right: 10%; bottom: auto; left: auto;"></div>
 
-                <div style="display: flex; gap: 60px; align-items: center; flex-wrap: wrap;">
-                    
-                    <div style="flex: 1.2; min-width: 320px; animation: fadeIn 0.8s ease-in-out;">
-                        <div style="color: #a1c4fd; font-size: 0.95rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 20px;">
-                            <span style="display:inline-block; width: 40px; border-top: 2px solid #a1c4fd; margin-bottom: 5px; margin-right: 15px;"></span>
-                            Get In Touch
+                <div class="p8-contact-grid">
+
+                    <div class="p8-contact-info-col">
+                        <div class="sig-section-label">07 — CONTACT</div>
+                        <div class="p8-contact-eyebrow">
+                            <span class="p8-eyebrow-line" aria-hidden="true"></span>
+                            <span>Get In Touch</span>
                         </div>
-                        <h1 style="font-size: 4.5rem; font-family: 'Inter', sans-serif; font-weight: 900; line-height: 1.1; margin-bottom: 30px; letter-spacing: -1.5px; color: #fff;">
-                            Let's take your <span style="background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;">ideas</span> to the next level together.
-                        </h1>
-                        <p style="font-size: 1.2rem; color: var(--text-muted); line-height: 1.7; max-width: 90%; margin-bottom: 40px; font-weight: 300;">
-                            Hi, I'm Sujan, an AI & Data Science Developer. I bridge the gap between human creativity and artificial intelligence to build the future.
+                        <h2 id="p8-contact-heading" class="p8-contact-heading">
+                            Let's Build Something <span class="p8-contact-heading-accent">Meaningful.</span>
+                        </h2>
+                        <p class="p8-contact-lead">
+                            I'm open to internship opportunities, collaborative projects, and conversations around AI, Data Science, and Full Stack Development.
                         </p>
 
-                        <div style="display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 25px;">
-                            <a href="mailto:sujannotagain@gmail.com" class="btn-primary-about" style="padding: 16px 36px; font-size: 1.1rem; font-weight: 600; border-radius: 12px; color: #fff; background: rgba(99, 102, 241, 0.2); border: 1px solid rgba(99, 102, 241, 0.6); text-decoration: none; display: inline-flex; align-items: center; gap: 12px; transition: all 0.3s ease;">
-                                Contact me
-                                <svg width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2zm13 2.383-4.758 2.855L15 11.114v-5.73zm-.034 6.878L9.271 8.82 8 9.583 6.728 8.82l-5.694 3.44A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.739zM1 11.114l4.758-2.876L1 5.383v5.73z"/></svg>
+                        <dl class="p8-details-grid" aria-label="Contact details and availability">
+                            <div class="p8-detail-item">
+                                <dt class="p8-detail-key">Name &amp; Role</dt>
+                                <dd class="p8-detail-val">Sujan S — AI &amp; Data Science Developer</dd>
+                            </div>
+                            <div class="p8-detail-item">
+                                <dt class="p8-detail-key">Availability</dt>
+                                <dd class="p8-detail-val p8-detail-val--accent">Open to Internships (Remote)</dd>
+                            </div>
+                            <div class="p8-detail-item">
+                                <dt class="p8-detail-key">Location</dt>
+                                <dd class="p8-detail-val">Coimbatore, Tamil Nadu, India</dd>
+                            </div>
+                            <div class="p8-detail-item">
+                                <dt class="p8-detail-key">Direct Email</dt>
+                                <dd class="p8-detail-val" style="user-select: all;">sujannotagain@gmail.com</dd>
+                            </div>
+                        </dl>
+
+                        <div class="p8-contact-actions" role="group" aria-label="Primary contact actions">
+                            <a href="mailto:sujannotagain@gmail.com" class="p8-btn p8-btn--primary" aria-label="Send email to Sujan S">
+                                Send Email
+                                <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2zm13 2.383-4.758 2.855L15 11.114v-5.73zm-.034 6.878L9.271 8.82 8 9.583 6.728 8.82l-5.694 3.44A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.739zM1 11.114l4.758-2.876L1 5.383v5.73z"/></svg>
                             </a>
-                            
-                            <a href="#project" onclick="window.navigateToSection('project'); return false;" style="padding: 16px 36px; font-size: 1.1rem; font-weight: 600; border-radius: 12px; color: #fff; background: transparent; border: 1px solid rgba(255, 255, 255, 0.3); text-decoration: none; display: inline-flex; align-items: center; gap: 12px; transition: all 0.3s ease;" onmouseover="this.style.background='rgba(255,255,255,0.05)'; this.style.borderColor='rgba(255,255,255,0.6)';" onmouseout="this.style.background='transparent'; this.style.borderColor='rgba(255,255,255,0.3)';">
-                                See my work
-                                <svg width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/></svg>
+                            <a href="https://drive.google.com/file/d/1yzV1KXLF7iByRRGxSNZ_l84FEN7-QnHS/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="p8-btn" aria-label="View Sujan S resume PDF on Google Drive">
+                                View Resume ↗
                             </a>
-                        </div>
-                        
-                        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 40px; padding-left: 5px;">
-                            <svg width="20" height="20" fill="#a1c4fd" viewBox="0 0 16 16"><path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414.05 3.555ZM0 4.697v7.104l5.803-3.558L0 4.697ZM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586l-1.239-.757Zm3.436-.586L16 11.801V4.697l-5.803 3.546Z"/></svg>
-                            <span style="font-size: 1.15rem; font-weight: 500; font-family: 'Outfit', sans-serif; color: #e2e8f0; letter-spacing: 0.5px; user-select: all;">sujannotagain@gmail.com</span>
+                            <button type="button" id="p8-copy-email-btn" class="p8-btn" data-copy-email="sujannotagain@gmail.com" aria-label="Copy email address sujannotagain@gmail.com">
+                                Copy Email Address
+                            </button>
+                            <a href="#project" onclick="window.navigateToSection('project'); return false;" class="p8-btn" aria-label="Jump to Projects section">
+                                See Projects →
+                            </a>
                         </div>
 
-                        <div style="display: flex; gap: 40px; align-items: center; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 30px; flex-wrap: wrap;">
+                        <div class="p8-social-row">
                             <div>
-                                <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 8px; text-transform: uppercase; letter-spacing: 1px;">GitHub</div>
-                                <a href="https://github.com/SujanS-B-Tech" target="_blank" style="color: #fff; text-decoration: none; font-size: 1.1rem; font-weight: 500; display:flex; align-items:center; gap:8px;">
-                                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>    
-                                    SujanS-B-Tech
+                                <div class="p8-social-label">LinkedIn</div>
+                                <a href="https://www.linkedin.com/in/sujans-b-tech/" target="_blank" rel="noopener noreferrer" class="p8-social-link" aria-label="Connect with Sujan S on LinkedIn">
+                                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/></svg>
+                                    Connect on LinkedIn
                                 </a>
                             </div>
                             <div>
-                                <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 8px; text-transform: uppercase; letter-spacing: 1px;">LinkedIn</div>
-                                <a href="https://linkedin.com/in/sujans-b-tech" target="_blank" style="color: #fff; text-decoration: none; font-size: 1.1rem; font-weight: 500; display:flex; align-items:center; gap:8px;">
-                                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/></svg>    
-                                    sujans-b-tech
+                                <div class="p8-social-label">GitHub</div>
+                                <a href="https://github.com/SujanS-B-Tech" target="_blank" rel="noopener noreferrer" class="p8-social-link" aria-label="View Sujan S repositories on GitHub">
+                                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+                                    View GitHub
                                 </a>
                             </div>
                             <div>
-                                <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 8px; text-transform: uppercase; letter-spacing: 1px;">LeetCode</div>
-                                <a href="https://leetcode.com/SujanS_B-Tech" target="_blank" style="color: #fff; text-decoration: none; font-size: 1.1rem; font-weight: 500; display:flex; align-items:center; gap:8px;">
-                                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M5.854 4.854a.5.5 0 1 0-.708-.708l-3.5 3.5a.5.5 0 0 0 0 .708l3.5 3.5a.5.5 0 0 0 .708-.708L2.707 8l3.147-3.146zm4.292 0a.5.5 0 0 1 .708-.708l3.5 3.5a.5.5 0 0 1 0 .708l-3.5 3.5a.5.5 0 0 1-.708-.708L13.293 8l-3.147-3.146z"/></svg>    
+                                <div class="p8-social-label">LeetCode</div>
+                                <a href="https://leetcode.com/u/SujanS_B-Tech/" target="_blank" rel="noopener noreferrer" class="p8-social-link" aria-label="View Sujan S coding profile on LeetCode">
+                                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.854 4.854a.5.5 0 1 0-.708-.708l-3.5 3.5a.5.5 0 0 0 0 .708l3.5 3.5a.5.5 0 0 0 .708-.708L2.707 8l3.147-3.146zm4.292 0a.5.5 0 0 1 .708-.708l3.5 3.5a.5.5 0 0 1 0 .708l-3.5 3.5a.5.5 0 0 1-.708-.708L13.293 8l-3.147-3.146z"/></svg>
                                     SujanS_B-Tech
                                 </a>
                             </div>
                         </div>
                     </div>
 
-                    <div style="flex: 1; min-width: 320px; display: flex; justify-content: center; position: relative; animation: fadeIn 1s ease-in-out;">
+                    <div class="p8-contact-card-col">
                         <div style="position: absolute; width: 100%; height: 100%; border-radius: 50%; background: radial-gradient(circle, rgba(99,102,241,0.25) 0%, transparent 65%); z-index: -1;"></div>
-                        
+
                         <div class="glass-card" style="padding: 24px; border-radius: 36px; transform: scale(1); transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275); width: 85%; max-width: 420px; border: 1px solid rgba(255,255,255,0.15);" onmouseover="this.style.transform='scale(1.03)'" onmouseout="this.style.transform='scale(1)'">
-                            <img src="assets/contact.png" alt="Sujan Avatar" loading="lazy" decoding="async" style="width: 100%; height: auto; border-radius: 24px; box-shadow: 0 20px 40px rgba(0,0,0,0.6); object-fit: cover; aspect-ratio: 4/5;">
-                            <div style="margin-top: 25px; text-align: center;">
-                                <h3 style="font-size: 1.8rem; margin-bottom: 5px; font-weight: 800; font-family: 'Outfit', sans-serif;">Sujan</h3>
-                                <p style="color: #a1c4fd; margin: 0; font-size: 1.05rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;">AI Engineer</p>
+                            <img src="assets/contact.webp" alt="Sujan S — AI &amp; Data Science Developer" loading="lazy" decoding="async" style="width: 100%; height: auto; border-radius: 24px; box-shadow: 0 20px 40px rgba(0,0,0,0.6); object-fit: cover; aspect-ratio: 4/5;" width="1141" height="1378">
+                            <div style="margin-top: 22px; text-align: center;">
+                                <h3 style="font-size: 1.75rem; margin-bottom: 5px; font-weight: 800; font-family: 'Outfit', sans-serif;">Sujan S</h3>
+                                <p style="color: #a1c4fd; margin: 0; font-size: 0.98rem; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase;">AI &amp; Data Science Developer</p>
                             </div>
                         </div>
                     </div>
-                    
+
                 </div>
             </div>
-        </div>
-    </div>
+
+            <footer class="p8-site-footer" role="contentinfo">
+                <span>Sujan S &bull; Coimbatore, Tamil Nadu, India &bull; Open to Internships (Remote)</span>
+                <nav class="p8-footer-links" aria-label="Footer quick links">
+                    <a href="https://drive.google.com/file/d/1yzV1KXLF7iByRRGxSNZ_l84FEN7-QnHS/view?usp=sharing" target="_blank" rel="noopener noreferrer">Resume ↗</a>
+                    <a href="https://www.linkedin.com/in/sujans-b-tech/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                    <a href="https://github.com/SujanS-B-Tech" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    <a href="https://leetcode.com/u/SujanS_B-Tech/" target="_blank" rel="noopener noreferrer">LeetCode ↗</a>
+                    <a href="mailto:sujannotagain@gmail.com">sujannotagain@gmail.com</a>
+                </nav>
+            </footer>
+        </section>
+    </main>
     <!-- MODAL OVERLAYS -->
-    <!-- 1. AGRONEON AI -->
+    <!-- 1. AGRINEON AI -->
     <div id="modal-agroneon" class="modal-overlay" onclick="closeModal(event, 'modal-agroneon')">
         <div class="modal-content" onclick="event.stopPropagation()">
             <div class="modal-close" onclick="closeModal(null, 'modal-agroneon')">×</div>
             <div class="modal-header">
                 <span class="status-badge status-gold">SIH 2026 — Nominated</span>
-                <h2 class="modal-title">AGRONEON AI</h2>
+                <h2 class="modal-title">AGRINEON AI</h2>
                 <h3 class="modal-subtitle">Explainable AI for Smart Farming</h3>
             </div>
             <div class="modal-body">
-                <p>AGRONEON AI is a smart agriculture platform focused on making Artificial Intelligence more accessible and useful for farmers. The platform combines agricultural data, AI-driven recommendations, market information, disease diagnostics, farm economics, and conversational assistance into a unified system.</p>
+                <p>AGRINEON AI is a smart agriculture platform focused on making Artificial Intelligence more accessible and useful for farmers. The platform combines agricultural data, AI-driven recommendations, market information, disease diagnostics, farm economics, and conversational assistance into a unified system.</p>
                 <p>Instead of providing recommendations without context, the platform focuses on explainable recommendations that help farmers understand why a particular action or crop decision is suggested. The system includes crop advisory features, agricultural economics calculations, disease diagnosis assistance, market intelligence, and an AI voice/chat assistant.</p>
                 <h4>Key Features</h4>
                 <ul>
@@ -2312,7 +2727,7 @@
                 <h4>Tech Stack</h4>
                 <p><strong>Frontend:</strong> React.js, modern web tech<br><strong>Backend:</strong> Python, FastAPI, SQLAlchemy ORM<br><strong>Database:</strong> PostgreSQL<br><strong>Auth:</strong> JWT</p>
                 <div class="project-actions" style="margin-top:40px;">
-                    <a href="#" class="btn-action btn-primary-action">View Live Demo</a>
+                    <span class="btn-action btn-primary-action" style="display: none;" hidden aria-hidden="true">View Live Demo</span>
                     <a href="https://github.com/SujanS-B-Tech/AGRINEON-AI-SIH-Abstract" target="_blank" class="btn-action">Source Code (GitHub)</a>
                 </div>
             </div>
@@ -2324,8 +2739,8 @@
         <div class="modal-content" onclick="event.stopPropagation()">
             <div class="modal-close" onclick="closeModal(null, 'modal-dayflow')">×</div>
             <div class="modal-header">
-                <span class="status-badge status-gold">Odoo x NMIT Bangalore Hackathon 2026</span>
-                <h2 class="modal-title">DayFlow</h2>
+                <span class="status-badge status-gold">Hackathon Participation — Odoo × NMIT Bangalore 2026</span>
+                <h2 class="modal-title">DayFlow HRMS</h2>
                 <h3 class="modal-subtitle">Human Resource Management System</h3>
             </div>
             <div class="modal-body">
@@ -2341,7 +2756,7 @@
                 <h4>Tech Stack</h4>
                 <p><strong>Frontend:</strong> React.js, Vite, Tailwind CSS, Axios<br><strong>Backend:</strong> Python, FastAPI, JWT<br><strong>Database:</strong> PostgreSQL</p>
                 <div class="project-actions" style="margin-top:40px;">
-                    <a href="#" class="btn-action btn-primary-action">View Live Demo</a>
+                    <span class="btn-action btn-primary-action" style="display: none;" hidden aria-hidden="true">View Live Demo</span>
                     <a href="https://github.com/SujanS-B-Tech/odoo-hackathon-2026-Tech-Neon" target="_blank" class="btn-action">Source Code (GitHub)</a>
                 </div>
             </div>
@@ -2370,7 +2785,7 @@
                 <h4>Tech Stack</h4>
                 <p><strong>Frontend/Backend:</strong> Full-Stack application architecture<br><strong>Core:</strong> Route Evaluation Framework, Custom Algorithms<br><strong>Security:</strong> Secure Authentication & Privacy Models</p>
                 <div class="project-actions" style="margin-top:40px;">
-                    <a href="#" class="btn-action btn-primary-action">View Live Demo</a>
+                    <span class="btn-action btn-primary-action" style="display: none;" hidden aria-hidden="true">View Live Demo</span>
                     <a href="https://github.com/SujanS-B-Tech/saferoute-ai" target="_blank" class="btn-action">Source Code (GitHub)</a>
                 </div>
             </div>
@@ -2399,7 +2814,7 @@
                 <h4>Tech Stack</h4>
                 <p><strong>AI/CV:</strong> TensorFlow.js, MediaPipe, Web Speech API<br><strong>Frontend:</strong> HTML5, CSS3, JavaScript (ES6)<br><strong>Storage:</strong> LocalStorage, SessionStorage</p>
                 <div class="project-actions" style="margin-top:40px;">
-                    <a href="#" class="btn-action btn-primary-action">View Live Demo</a>
+                    <span class="btn-action btn-primary-action" style="display: none;" hidden aria-hidden="true">View Live Demo</span>
                     <a href="https://github.com/SujanS-B-Tech/AI-Telehealth-Platform" target="_blank" class="btn-action">Source Code (GitHub)</a>
                 </div>
             </div>
@@ -2428,7 +2843,7 @@
                 <h4>Tech Stack</h4>
                 <p><strong>Mobile:</strong> Flutter<br><strong>Web:</strong> React.js, Tailwind CSS<br><strong>Backend:</strong> FastAPI, PostgreSQL, PostGIS, Redis<br><strong>AI/ML:</strong> YOLOv8, OpenCV, TensorFlow Lite<br><strong>Security:</strong> AES-256, TLS 1.3, JWT</p>
                 <div class="project-actions" style="margin-top:40px;">
-                    <a href="#" class="btn-action btn-primary-action">View Concept</a>
+                    <button type="button" class="btn-action btn-primary-action" onclick="this.closest('.modal-content').scrollTo({ top: 0, behavior: 'smooth' })">View Concept</button>
                     <a href="https://github.com/SujanS-B-Tech/SMART-INSPECTION-SEVASAKSHI" target="_blank" class="btn-action">Source Code (GitHub)</a>
                 </div>
             </div>
@@ -2457,7 +2872,7 @@
                 <h4>Tech Stack</h4>
                 <p><strong>Frontend:</strong> HTML5, Tailwind CSS, JavaScript (ES6+)<br><strong>Backend:</strong> Node.js, Express.js<br><strong>AI / Security:</strong> HSV Classification, Crypto-JS SHA-256</p>
                 <div class="project-actions" style="margin-top:40px;">
-                    <a href="#" class="btn-action btn-primary-action">View Concept</a>
+                    <button type="button" class="btn-action btn-primary-action" onclick="this.closest('.modal-content').scrollTo({ top: 0, behavior: 'smooth' })">View Concept</button>
                     <a href="https://github.com/SujanS-B-Tech/DRUG-TESTING" target="_blank" class="btn-action">Source Code (GitHub)</a>
                 </div>
             </div>
@@ -2474,10 +2889,10 @@
                 <h3 class="modal-subtitle">Event Photos & Presentation</h3>
             </div>
             <div class="modal-body" style="display: flex; flex-direction: column; gap: 30px; padding-top: 15px;">
-                <img src="assets/xactitude-1.jpeg" loading="lazy" decoding="async" style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                <img src="assets/xactitude-1.jpeg" alt="XACTITUDE 2026 hackathon highlight 1" loading="lazy" decoding="async" style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); height: auto;" width="720" height="1280">
                 <video src="assets/xactitude-video.mp4" preload="none" loop muted playsinline controls style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);"></video>
-                <img src="assets/xactitude-2.jpeg" loading="lazy" decoding="async" style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
-                <img src="assets/xactitude-3.png" loading="lazy" decoding="async" style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                <img src="assets/xactitude-2.jpeg" alt="XACTITUDE 2026 team collaboration highlight" loading="lazy" decoding="async" style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); height: auto;" width="899" height="1599">
+                <img src="assets/xactitude-3.webp" alt="XACTITUDE 2026 presentation screen preview" loading="lazy" decoding="async" style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); height: auto;" width="1448" height="1086">
             </div>
         </div>
     </div>
@@ -2492,7 +2907,7 @@
                 <h3 class="modal-subtitle">Event Photos & Presentation</h3>
             </div>
             <div class="modal-body" style="display: flex; flex-direction: column; gap: 30px; padding-top: 15px;">
-                <img src="assets/odoo-nmit.jpg" loading="lazy" decoding="async" style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                <img src="assets/odoo-nmit.jpg" alt="Team Tech Neon at Odoo x NMIT Bangalore Hackathon 2026" loading="lazy" decoding="async" style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); height: auto;" width="1280" height="576">
                 <video src="assets/odoo-3.mp4" preload="none" loop muted playsinline style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); pointer-events: none;"></video>
                 <video src="assets/odoo-video.mp4" preload="none" loop muted playsinline style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); pointer-events: none;"></video>
             </div>
@@ -2509,7 +2924,7 @@
                 <h3 class="modal-subtitle">Event Photos</h3>
             </div>
             <div class="modal-body" style="display: flex; flex-direction: column; gap: 30px; padding-top: 15px;">
-                <img src="assets/sih-1.jpg" loading="lazy" decoding="async" style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                <img src="assets/sih-1.jpg" alt="Team TECH NEON presenting at SIH Internal Hackathon 2026" loading="lazy" decoding="async" style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); height: auto;" width="480" height="481">
             </div>
         </div>
     </div>
@@ -2606,7 +3021,7 @@
                     <div class="codevita-evidence-grid">
                         <div class="codevita-evidence-card" onclick="openEvidenceLightbox('assets/achievements/codevita/private-testcase-accepted.jpg', 'Private Testcase – Accepted Submissions (Problems A, B, C)')">
                             <div class="codevita-evidence-img-wrap">
-                                <img src="assets/achievements/codevita/private-testcase-accepted.jpg" alt="TCS CodeVita Private Testcase Submissions showing Accepted results for rainydays.py, MemoryManager.py, and FluteMaster.py" loading="lazy">
+                                <img src="assets/achievements/codevita/private-testcase-accepted.jpg" alt="TCS CodeVita Private Testcase Submissions showing Accepted results for rainydays.py, MemoryManager.py, and FluteMaster.py" loading="lazy" decoding="async" width="1024" height="267">
                                 <span class="codevita-evidence-zoom">Click to Enlarge 🔍</span>
                             </div>
                             <div class="codevita-evidence-caption">1. Private Testcase – Accepted Submissions</div>
@@ -2615,7 +3030,7 @@
 
                         <div class="codevita-evidence-card" onclick="openEvidenceLightbox('assets/achievements/codevita/private-testcase-attempts.jpg', 'Private Testcase – Submission Attempts (Problems D, E Accepted & Problem F Attempts)')">
                             <div class="codevita-evidence-img-wrap">
-                                <img src="assets/achievements/codevita/private-testcase-attempts.jpg" alt="TCS CodeVita Private Testcase Submissions showing Accepted results for gridEnclosureSolver.py and Serpennavigator.py, and Time Limit Exceeded / Wrong Answer attempts for AlphabetMatrixRank.py" loading="lazy">
+                                <img src="assets/achievements/codevita/private-testcase-attempts.jpg" alt="TCS CodeVita Private Testcase Submissions showing Accepted results for gridEnclosureSolver.py and Serpennavigator.py, and Time Limit Exceeded / Wrong Answer attempts for AlphabetMatrixRank.py" loading="lazy" decoding="async" width="1024" height="405">
                                 <span class="codevita-evidence-zoom">Click to Enlarge 🔍</span>
                             </div>
                             <div class="codevita-evidence-caption">2. Private Testcase – Submission Attempts</div>
@@ -2624,7 +3039,7 @@
 
                         <div class="codevita-evidence-card" onclick="openEvidenceLightbox('assets/achievements/codevita/public-testcase-evaluation-cf.jpg', 'Public Testcase – Evaluation Results (Problems C–F)')">
                             <div class="codevita-evidence-img-wrap">
-                                <img src="assets/achievements/codevita/public-testcase-evaluation-cf.jpg" alt="TCS CodeVita Public Testcase Submissions Page 5 showing evaluation results for FluteMaster.py, gridEnclosureSolver.py, Serpennavigator.py, and AlphabetMatrixRank.py" loading="lazy">
+                                <img src="assets/achievements/codevita/public-testcase-evaluation-cf.jpg" alt="TCS CodeVita Public Testcase Submissions Page 5 showing evaluation results for FluteMaster.py, gridEnclosureSolver.py, Serpennavigator.py, and AlphabetMatrixRank.py" loading="lazy" decoding="async" width="1024" height="463">
                                 <span class="codevita-evidence-zoom">Click to Enlarge 🔍</span>
                             </div>
                             <div class="codevita-evidence-caption">3. Public Testcase – Evaluation Results</div>
@@ -2633,7 +3048,7 @@
 
                         <div class="codevita-evidence-card" onclick="openEvidenceLightbox('assets/achievements/codevita/public-testcase-evaluation-ab.jpg', 'Public Testcase – Evaluation Results (Problems A & B)')">
                             <div class="codevita-evidence-img-wrap">
-                                <img src="assets/achievements/codevita/public-testcase-evaluation-ab.jpg" alt="TCS CodeVita Public Testcase Submissions Page 6 showing Presentation Error and Accepted statuses for rainydays.py and MemoryManager.py" loading="lazy">
+                                <img src="assets/achievements/codevita/public-testcase-evaluation-ab.jpg" alt="TCS CodeVita Public Testcase Submissions Page 6 showing Presentation Error and Accepted statuses for rainydays.py and MemoryManager.py" loading="lazy" decoding="async" width="1024" height="339">
                                 <span class="codevita-evidence-zoom">Click to Enlarge 🔍</span>
                             </div>
                             <div class="codevita-evidence-caption">4. Public Testcase – Evaluation Results (A &amp; B)</div>
@@ -2662,25 +3077,25 @@
             <div class="modal-body" style="display: flex; flex-direction: column; align-items: center; gap: 16px;">
                 <div class="expo-lightbox-stage">
                     <button type="button" class="expo-lightbox-nav" onclick="navigateExpoLightbox(-1)" aria-label="Previous photo" title="Previous (Left Arrow)">‹</button>
-                    <img id="expo-lightbox-img" src="" alt="GestureDrive X Student Expo photograph" style="max-width: calc(100% - 110px); max-height: 62vh; width: auto; height: auto; object-fit: contain; border-radius: 10px; border: 1px solid rgba(255,255,255,0.15); box-shadow: 0 20px 50px rgba(0,0,0,0.85);">
+                    <img id="expo-lightbox-img" src="" alt="GestureDrive X Student Expo photograph" style="max-width: calc(100% - 110px); max-height: 62vh; width: auto; height: auto; object-fit: contain; border-radius: 10px; border: 1px solid rgba(255,255,255,0.15); box-shadow: 0 20px 50px rgba(0,0,0,0.85);" decoding="async">
                     <button type="button" class="expo-lightbox-nav" onclick="navigateExpoLightbox(1)" aria-label="Next photo" title="Next (Right Arrow)">›</button>
                 </div>
                 <div class="expo-lightbox-thumbs" aria-label="Gallery thumbnails">
                     <div class="expo-lightbox-thumb active" onclick="openExpoLightbox(0)" title="Featured Exhibition Photo">
-                        <img src="assets/expo/gesturedrive-expo-primary.jpg" alt="Thumbnail 1">
+                        <img src="assets/expo/gesturedrive-expo-primary.jpg" alt="Thumbnail 1" loading="lazy" decoding="async" width="800" height="561">
                     </div>
                     <div class="expo-lightbox-thumb" onclick="openExpoLightbox(1)" title="Visitor Interaction">
-                        <img src="assets/expo/gesturedrive-expo-visitor-interaction.jpg" alt="Thumbnail 2">
+                        <img src="assets/expo/gesturedrive-expo-visitor-interaction.jpg" alt="Thumbnail 2" loading="lazy" decoding="async" width="1024" height="460">
                     </div>
                     <div class="expo-lightbox-thumb" onclick="openExpoLightbox(2)" title="Exhibition Poster">
-                        <img src="assets/expo/gesturedrive-expo-poster.jpg" alt="Thumbnail 3">
+                        <img src="assets/expo/gesturedrive-expo-poster.webp" alt="Thumbnail 3" loading="lazy" decoding="async" width="1024" height="691">
                     </div>
                     <div class="expo-lightbox-thumb" onclick="openExpoLightbox(3)" title="Live Technical Walkthrough">
-                        <img src="assets/expo/gesturedrive-expo-live-demo.jpg" alt="Thumbnail 4">
+                        <img src="assets/expo/gesturedrive-expo-live-demo.jpg" alt="Thumbnail 4" loading="lazy" decoding="async" width="1024" height="518">
                     </div>
                 </div>
                 <div class="project-actions" style="width: 100%; max-width: 520px; margin-top: 0;">
-                    <a id="expo-lightbox-raw-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-action">Open Full Image ↗</a>
+                    <a id="expo-lightbox-raw-link" target="_blank" rel="noopener noreferrer" class="btn-action">Open Full Image ↗</a>
                     <button type="button" class="btn-action btn-primary-action" onclick="closeModal(null, 'modal-expo-lightbox')">Close Viewer</button>
                 </div>
             </div>
@@ -2695,9 +3110,9 @@
                 <h3 class="modal-title" id="evidence-lightbox-caption" style="font-size: 1.2rem; margin: 0;">Original Submission Screenshot</h3>
             </div>
             <div class="modal-body" style="display: flex; flex-direction: column; align-items: center; gap: 16px;">
-                <img id="evidence-lightbox-img" src="" alt="Enlarged contest submission screenshot" style="max-width: 100%; max-height: 70vh; width: auto; height: auto; object-fit: contain; border-radius: 10px; border: 1px solid rgba(255,255,255,0.15); box-shadow: 0 20px 50px rgba(0,0,0,0.85);">
+                <img id="evidence-lightbox-img" src="" alt="Enlarged contest submission screenshot" style="max-width: 100%; max-height: 70vh; width: auto; height: auto; object-fit: contain; border-radius: 10px; border: 1px solid rgba(255,255,255,0.15); box-shadow: 0 20px 50px rgba(0,0,0,0.85);" decoding="async">
                 <div class="project-actions" style="width: 100%; max-width: 520px; margin-top: 0;">
-                    <a id="evidence-lightbox-raw-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-action">Open Raw Image ↗</a>
+                    <a id="evidence-lightbox-raw-link" target="_blank" rel="noopener noreferrer" class="btn-action">Open Raw Image ↗</a>
                     <button type="button" class="btn-action btn-primary-action" onclick="closeModal(null, 'modal-evidence-lightbox')">Close Preview</button>
                 </div>
             </div>
@@ -2717,11 +3132,11 @@
                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; width: 100%;">
                     <div style="background: rgba(0,0,0,0.5); padding: 14px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.08); text-align: left;">
                         <div style="font-size: 0.75rem; text-transform: uppercase; color: #38bdf8; font-weight: 700; margin-bottom: 8px;">💬 IBM LinkedIn Comment</div>
-                        <img src="assets/achievements/IBM%20COMMENT.jpeg" alt="IBM Comment on LinkedIn" style="width: 100%; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1);">
+                        <img src="assets/achievements/IBM%20COMMENT.jpeg" alt="IBM Comment on LinkedIn" style="width: 100%; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1); height: auto;" loading="lazy" decoding="async" width="562" height="370">
                     </div>
                     <div style="background: rgba(0,0,0,0.5); padding: 14px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.08); text-align: left;">
                         <div style="font-size: 0.75rem; text-transform: uppercase; color: #38bdf8; font-weight: 700; margin-bottom: 8px;">👍 IBM LinkedIn Reaction</div>
-                        <img src="assets/achievements/IBM%20REACTED.jpeg" alt="IBM Reaction on LinkedIn" style="width: 100%; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1);">
+                        <img src="assets/achievements/IBM%20REACTED.jpeg" alt="IBM Reaction on LinkedIn" style="width: 100%; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1); height: auto;" loading="lazy" decoding="async" width="565" height="590">
                     </div>
                 </div>
                 <div style="width: 100%; text-align: left; background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.06); border-radius: 10px; padding: 18px; box-sizing: border-box;">
@@ -2749,7 +3164,7 @@
                 <p class="modal-subtitle" id="cert-modal-meta" style="font-size: 0.9rem; color: #93c5fd;"></p>
             </div>
             <div class="modal-body" style="display: flex; flex-direction: column; align-items: center; max-height: 75vh; overflow-y: auto; padding: 0 10px 10px 10px;">
-                <img id="cert-modal-img" src="" alt="Certificate Preview" style="max-width: 100%; max-height: 52vh; object-fit: contain; border-radius: 10px; box-shadow: 0 15px 40px rgba(0,0,0,0.8); border: 1px solid rgba(255,255,255,0.15); margin-bottom: 18px;">
+                <img id="cert-modal-img" src="" alt="Certificate Preview" style="max-width: 100%; max-height: 52vh; object-fit: contain; border-radius: 10px; box-shadow: 0 15px 40px rgba(0,0,0,0.8); border: 1px solid rgba(255,255,255,0.15); margin-bottom: 18px;" decoding="async">
                 <div id="cert-modal-details" style="width: 100%; text-align: left; background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.06); border-radius: 10px; padding: 18px; box-sizing: border-box;">
                     <p id="cert-modal-desc" style="font-size: 0.88rem; color: rgba(255,255,255,0.8); line-height: 1.6; margin-bottom: 12px;"></p>
                     <div id="cert-modal-meta-grid" class="cert-modal-meta-grid">
@@ -2775,8 +3190,8 @@
                         <div id="cert-modal-skills" class="badge-container" style="flex-wrap: wrap; margin-bottom: 0;"></div>
                     </div>
                     <div class="project-actions" style="margin-top: 20px;">
-                        <a id="cert-modal-verify-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-action btn-primary-action" style="display: none;">Verify Credential Online ↗</a>
-                        <a id="cert-modal-asset-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-action">Open Original Asset ↗</a>
+                        <a id="cert-modal-verify-link" target="_blank" rel="noopener noreferrer" class="btn-action btn-primary-action" style="display: none;">Verify Credential Online ↗</a>
+                        <a id="cert-modal-asset-link" target="_blank" rel="noopener noreferrer" class="btn-action">Open Original Asset ↗</a>
                         <button type="button" class="btn-action" onclick="closeModal(null, 'modal-cert-viewer')">Close Preview</button>
                     </div>
                 </div>
@@ -2784,7 +3199,46 @@
         </div>
     </div>
     
+    <!-- RECRUITER QUICK VIEW MODAL (Phase 5) -->
+    <div id="modal-recruiter-quick-view" class="modal-overlay" onclick="closeModal(event, 'modal-recruiter-quick-view')" role="dialog" aria-modal="true" aria-labelledby="rqv-modal-title">
+        <div class="modal-content rqv-modal-content" onclick="event.stopPropagation()">
+            <button type="button" class="modal-close" onclick="window.closeRecruiterQuickView(true)" aria-label="Close Recruiter Quick View" title="Close (Esc)">×</button>
+            <div class="modal-header rqv-modal-header">
+                <div>
+                    <div class="rqv-kicker">Recruiter Quick View</div>
+                    <h2 id="rqv-modal-title" class="modal-title">SUJAN S</h2>
+                    <div class="rqv-role-line">AI &amp; DATA SCIENCE DEVELOPER</div>
+                    <p class="rqv-tagline">From ideas to working products — I build, learn, and innovate.</p>
+                </div>
+                <div class="rqv-header-badges">
+                    <span class="rqv-avail-badge"><span class="sig-pulse-dot" aria-hidden="true"></span> Open to Internships</span>
+                    <span class="rqv-remote-badge">Remote Opportunities</span>
+                </div>
+            </div>
+            <div id="rqv-dynamic-body" class="modal-body rqv-body"></div>
+        </div>
+    </div>
+
+    <!-- Sticky Hire Me Button & Accessible Notification Toast -->
+    <button type="button" id="sig-hire-btn" class="sig-hire-btn" aria-label="Hire Me — Open Recruiter Quick View or Contact">
+        <span class="sig-pulse-dot" aria-hidden="true"></span>
+        <span>Hire Me</span>
+    </button>
+
+    <div id="sig-toast" class="sig-toast" role="status" aria-live="polite">
+        <span class="sig-toast-msg"></span>
+        <button type="button" class="sig-toast-action" style="display: none;"></button>
+    </div>
+
+    <div id="ast-root" class="ast-root"></div>
+
     <script src="script.js"></script>
+    <script src="js/signature.js" defer></script>
+    <script src="js/projects.js" defer></script>
+    <script src="js/domains.js" defer></script>
+    <script src="js/recruiter.js" defer></script>
+    <script src="js/assistant.js" defer></script>
+    <script src="js/playground.js" defer></script>
 </body>
 
 </html>

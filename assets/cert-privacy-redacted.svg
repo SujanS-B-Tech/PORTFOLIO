@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Offer letter preview hidden for privacy">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b101b"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#a1c4fd"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect x="24" y="24" width="752" height="452" rx="18" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="2" stroke-dasharray="8 8"/>
+  <rect x="330" y="96" width="140" height="34" rx="17" fill="rgba(245,158,11,0.14)" stroke="rgba(245,158,11,0.45)"/>
+  <text x="400" y="118" text-anchor="middle" fill="#fcd34d" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">PRIVACY PROTECTED</text>
+  <circle cx="400" cy="196" r="42" fill="rgba(161,196,253,0.1)" stroke="url(#accent)" stroke-width="2.5"/>
+  <path d="M385 196v-8a15 15 0 0 1 30 0v8m-22 0h14a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-14a4 4 0 0 1-4-4v-14a4 4 0 0 1 4-4z" fill="none" stroke="#a1c4fd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="280" text-anchor="middle" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="700">CodeAlpha Internship Offer Letter</text>
+  <text x="400" y="316" text-anchor="middle" fill="rgba(255,255,255,0.72)" font-family="Inter, system-ui, sans-serif" font-size="16">Preview hidden publicly to protect private Student ID</text>
+  <rect x="220" y="352" width="360" height="44" rx="10" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="400" y="379" text-anchor="middle" fill="#93c5fd" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600">Artificial Intelligence Intern • Oct 10 – Nov 10, 2026</text>
+</svg>

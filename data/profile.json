@@ -1,0 +1,91 @@
+{
+  "name": "Sujan S",
+  "shortName": "Sujan",
+  "role": "AI & Data Science Developer",
+  "tagline": "From ideas to working products - I build, learn, and innovate.",
+  "valueStatement": "I build practical AI-powered applications and full-stack solutions, turning ideas into working products.",
+  "typingRoles": [
+    "AI Engineer",
+    "Data Science Developer",
+    "Computer Vision Builder",
+    "Hackathon Team Lead"
+  ],
+  "availability": {
+    "status": "Open to Internships",
+    "support": "Available for Remote Opportunities",
+    "active": true
+  },
+  "location": "Coimbatore, Tamil Nadu, India",
+  "fieldNotes": {
+    "base": "Coimbatore, Tamil Nadu, India",
+    "studying": "2nd Year, AI & Data Science Department — VSB College of Engineering and Technical Campus",
+    "team": "TECH NEON",
+    "focus": "AI/ML, Data Science, Full Stack Development",
+    "status": "Open to Internships — Remote",
+    "fuel": "Learning, building practical products, and continuous innovation."
+  },
+  "aboutSummary": "I am an AI & Data Science undergraduate building practical AI-powered applications and full-stack systems. With Team TECH NEON, I have led hackathon builds like DayFlow HRMS, earned an SIH 2026 institutional nomination for AGRINEON AI, and solved 5/6 problems in TCS CodeVita Season 14 (Python 3). I focus on turning real-world ideas into working software through continuous learning and disciplined engineering.",
+  "counters": [
+    {
+      "id": "credentials",
+      "value": 35,
+      "display": "35",
+      "label": "Verified Credentials",
+      "type": "integer"
+    },
+    {
+      "id": "projects",
+      "value": 6,
+      "display": "6",
+      "label": "Projects",
+      "type": "integer"
+    },
+    {
+      "id": "events",
+      "value": 4,
+      "display": "4",
+      "label": "Events",
+      "type": "integer"
+    },
+    {
+      "id": "codevita",
+      "value": 5,
+      "denominator": 6,
+      "display": "5/6",
+      "label": "CodeVita Problems",
+      "type": "fraction"
+    },
+    {
+      "id": "internships",
+      "value": 2,
+      "display": "2",
+      "label": "Completed Internships",
+      "type": "integer"
+    }
+  ],
+  "marquees": {
+    "hero": [
+      "Python",
+      "AI/ML",
+      "Computer Vision",
+      "FastAPI",
+      "React",
+      "PostgreSQL",
+      "Hackathon Builder",
+      "Open to Opportunities"
+    ],
+    "contact": [
+      "Internships",
+      "Collabs",
+      "Projects",
+      "Say hi"
+    ]
+  },
+  "links": {
+    "resume": "https://drive.google.com/file/d/1yzV1KXLF7iByRRGxSNZ_l84FEN7-QnHS/view?usp=sharing",
+    "email": "sujannotagain@gmail.com",
+    "github": "https://github.com/SujanS-B-Tech",
+    "linkedin": "https://www.linkedin.com/in/sujans-b-tech/",
+    "leetcode": "https://leetcode.com/u/SujanS_B-Tech/"
+  }
+}

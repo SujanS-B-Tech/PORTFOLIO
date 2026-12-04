@@ -1,0 +1,371 @@
+{
+  "hub": {
+    "title": "SUJAN S",
+    "subtitle": "AI & DATA SCIENCE"
+  },
+  "domains": [
+    {
+      "id": "ai-ml",
+      "number": "01",
+      "name": "Artificial Intelligence & Machine Learning",
+      "shortName": "AI & ML",
+      "learningStatus": "applied",
+      "learningLabel": "Applied in Projects",
+      "focus": "Building practical intelligent applications using applied machine learning, computer vision pipelines, and AI-assisted workflows.",
+      "experienceContext": "Applied through academic projects, Smart India Hackathon (SIH 2026) prototypes, a 24-hour HealthTech hackathon, and a 14-day AI & ML internship at Triarch Private Limited.",
+      "learningNote": "Continuously exploring practical AI, deep learning, and generative AI workflows backed by verified coursework from Oxford, Google, Microsoft, IBM SkillsBuild, and Infosys.",
+      "projectIds": ["agroneon", "telehealth", "sevasakshi", "satyarang"],
+      "technologies": [
+        {
+          "name": "Python",
+          "category": "Programming Language",
+          "status": "applied",
+          "description": "Primary language for FastAPI AI backends, data processing, computer vision pipelines, and competitive programming (5/6 problems in TCS CodeVita Season 14).",
+          "projectIds": ["agroneon", "dayflow"],
+          "expoProject": true
+        },
+        {
+          "name": "Machine Learning",
+          "category": "AI / ML",
+          "status": "applied",
+          "description": "Applied to explainable crop recommendation logic, disease diagnostic workflows, and evidence-aware route evaluation indicators.",
+          "projectIds": ["agroneon", "saferoute"]
+        },
+        {
+          "name": "Deep Learning",
+          "category": "AI / ML",
+          "status": "learning",
+          "description": "Studied neural network architectures, activation functions, and backpropagation through Infosys Springboard and Microsoft AI & ML coursework.",
+          "projectIds": []
+        },
+        {
+          "name": "TensorFlow",
+          "category": "AI Framework",
+          "status": "applied",
+          "description": "Used in browser-side (TensorFlow.js) facial emotion inference in AI Telehealth and specified for edge mobile verification (TensorFlow Lite) in SEVASAKSHI.",
+          "projectIds": ["telehealth", "sevasakshi"]
+        },
+        {
+          "name": "Scikit-learn",
+          "category": "ML Library",
+          "status": "exploring",
+          "description": "Exploring classical ML modeling and evaluation workflows alongside Python data analysis coursework; no standalone portfolio project linked yet.",
+          "projectIds": []
+        },
+        {
+          "name": "Generative AI",
+          "category": "AI / LLMs",
+          "status": "learning",
+          "description": "Building foundational fluency in LLMs, IBM Granite data workflows, and strategic AI concepts via IBM SkillsBuild, Vanderbilt, Oxford, and Google certifications.",
+          "projectIds": []
+        },
+        {
+          "name": "Prompt Engineering",
+          "category": "AI Workflows",
+          "status": "learning",
+          "description": "Practicing structured, contextual prompt design for accurate LLM classification and summarization (IBM SkillsBuild verified credential).",
+          "projectIds": []
+        }
+      ]
+    },
+    {
+      "id": "data-science",
+      "number": "02",
+      "name": "Data Science & Analytics",
+      "shortName": "Data Science",
+      "learningStatus": "applied",
+      "learningLabel": "Applied in Projects",
+      "focus": "Structuring datasets, evaluating quantitative indicators, and turning raw records into clear analytical outputs.",
+      "experienceContext": "Applied in farm economics and market intelligence modules (AGRINEON AI), route confidence scoring (SafeRoute AI), and relational reporting queries (DayFlow HRMS), alongside Google Data Analysis with Python coursework.",
+      "learningNote": "Strengthening exploratory data analysis, data cleaning, and statistical reasoning with Python libraries and SQL.",
+      "projectIds": ["agroneon", "saferoute"],
+      "technologies": [
+        {
+          "name": "Python",
+          "category": "Data & Scripting",
+          "status": "applied",
+          "description": "Used for backend data workflows, algorithmic problem solving, and foundational data analysis scripting.",
+          "projectIds": ["agroneon", "dayflow"]
+        },
+        {
+          "name": "Pandas",
+          "category": "Data Manipulation",
+          "status": "learning",
+          "description": "Studied dataframe cleaning, transformation, and exploratory analysis through the Google Data Analysis with Python specialization.",
+          "projectIds": []
+        },
+        {
+          "name": "NumPy",
+          "category": "Numerical Computing",
+          "status": "learning",
+          "description": "Studied array operations and numerical data handling in Python via the Google Data Analysis with Python specialization.",
+          "projectIds": []
+        },
+        {
+          "name": "Data Analysis",
+          "category": "Analytics",
+          "status": "applied",
+          "description": "Applied to safety indicator scoring and confidence evaluation in SafeRoute AI, plus farm profit/input cost analysis in AGRINEON AI.",
+          "projectIds": ["saferoute", "agroneon"]
+        },
+        {
+          "name": "SQL",
+          "category": "Database Querying",
+          "status": "applied",
+          "description": "Used for relational queries, transactions, and schema design across PostgreSQL backends and verified via Microsoft SQL Server coursework.",
+          "projectIds": ["dayflow", "agroneon", "sevasakshi"]
+        },
+        {
+          "name": "Data Visualization",
+          "category": "Reporting",
+          "status": "exploring",
+          "description": "Exploring structured analytical dashboards and visual reporting building on administrative and PMU dashboard designs.",
+          "projectIds": []
+        }
+      ]
+    },
+    {
+      "id": "full-stack",
+      "number": "03",
+      "name": "Full-Stack Development",
+      "shortName": "Full-Stack",
+      "learningStatus": "applied",
+      "learningLabel": "Applied in Projects",
+      "focus": "Connecting responsive web interfaces with structured REST APIs, authentication, and relational databases.",
+      "experienceContext": "Built end-to-end web prototypes under 24-hour hackathon deadlines (DayFlow HRMS at Odoo × NMIT) and multi-module SIH platforms (AGRINEON AI).",
+      "learningNote": "Continuously refining clean component architecture, API contracts, and accessible UI engineering.",
+      "projectIds": ["dayflow", "agroneon"],
+      "technologies": [
+        {
+          "name": "HTML5",
+          "category": "Web Markup",
+          "status": "applied",
+          "description": "Semantic structure for browser-based AI interfaces including AI Telehealth, SATYARANG, and this portfolio.",
+          "projectIds": ["telehealth", "satyarang"]
+        },
+        {
+          "name": "CSS3",
+          "category": "Styling & Layout",
+          "status": "applied",
+          "description": "Responsive layouts, Tailwind CSS utility styling, and modern dark UI design across full-stack prototypes.",
+          "projectIds": ["dayflow", "telehealth", "sevasakshi", "satyarang"]
+        },
+        {
+          "name": "JavaScript",
+          "category": "Frontend Language",
+          "status": "applied",
+          "description": "Client-side state, browser AI/speech integration, and interactive web workflows across multiple projects.",
+          "projectIds": ["agroneon", "dayflow", "telehealth", "satyarang"]
+        },
+        {
+          "name": "React.js",
+          "category": "Frontend Library",
+          "status": "applied",
+          "description": "Used for interactive dashboards and client views in AGRINEON AI, DayFlow HRMS (with Vite), and SEVASAKSHI PMU web architecture.",
+          "projectIds": ["agroneon", "dayflow", "sevasakshi"]
+        },
+        {
+          "name": "FastAPI",
+          "category": "Backend Framework",
+          "status": "applied",
+          "description": "Python framework used to build RESTful API endpoints and JWT-authenticated backend services.",
+          "projectIds": ["agroneon", "dayflow", "sevasakshi"]
+        },
+        {
+          "name": "REST APIs",
+          "category": "API Architecture",
+          "status": "applied",
+          "description": "Designed and integrated client-server REST endpoints for attendance, leave workflows, and agricultural advisory.",
+          "projectIds": ["dayflow", "agroneon"]
+        },
+        {
+          "name": "PostgreSQL",
+          "category": "Relational Database",
+          "status": "applied",
+          "description": "Core relational store used for persistent user, attendance, payroll, and farm data models.",
+          "projectIds": ["dayflow", "agroneon", "sevasakshi"]
+        },
+        {
+          "name": "SQLAlchemy",
+          "category": "Python ORM",
+          "status": "applied",
+          "description": "Used in AGRINEON AI's FastAPI backend to map Python models cleanly to PostgreSQL tables.",
+          "projectIds": ["agroneon"]
+        }
+      ]
+    },
+    {
+      "id": "computer-vision",
+      "number": "04",
+      "name": "Computer Vision & Interactive Systems",
+      "shortName": "Computer Vision",
+      "learningStatus": "applied",
+      "learningLabel": "Applied in Projects",
+      "focus": "Real-time webcam tracking, browser facial analysis, object/liveness verification, and color-space image processing.",
+      "experienceContext": "Demonstrated live webcam hand-gesture controls (GestureDrive X) to visitors at the College Student Expo, shipped browser emotion tracking at XACTITUDE 2026, and designed field inspection vision pipelines for SIH.",
+      "learningNote": "Exploring lower-latency on-device inference and reliable lighting normalization for real-world camera inputs.",
+      "projectIds": ["telehealth", "sevasakshi", "satyarang"],
+      "expoFeatured": true,
+      "technologies": [
+        {
+          "name": "OpenCV",
+          "category": "Computer Vision",
+          "status": "applied",
+          "description": "Used for real-time webcam frame capture and preprocessing in GestureDrive X (Student Expo) and specified in SEVASAKSHI's verification layer.",
+          "projectIds": ["sevasakshi"],
+          "expoProject": true
+        },
+        {
+          "name": "MediaPipe",
+          "category": "Hand & Face Tracking",
+          "status": "applied",
+          "description": "Powers real-time hand landmark tracking in GestureDrive X and browser facial tracking alongside TensorFlow.js in AI Telehealth.",
+          "projectIds": ["telehealth"],
+          "expoProject": true
+        },
+        {
+          "name": "TensorFlow.js",
+          "category": "Browser Inference",
+          "status": "applied",
+          "description": "Runs real-time facial emotion recognition directly inside the browser in AI Telehealth without server round-trips.",
+          "projectIds": ["telehealth"]
+        },
+        {
+          "name": "YOLOv8",
+          "category": "Object & Liveness AI",
+          "status": "applied",
+          "description": "Specified in SEVASAKSHI's AI verification pipeline for face liveness, duplicate detection, and inspection anomaly flagging.",
+          "projectIds": ["sevasakshi"]
+        },
+        {
+          "name": "TFLite",
+          "category": "Edge Inference",
+          "status": "applied",
+          "description": "Integrated into SEVASAKSHI's mobile inspection architecture for offline-capable on-device computer vision checks.",
+          "projectIds": ["sevasakshi"]
+        },
+        {
+          "name": "Image Processing",
+          "category": "Vision Pipelines",
+          "status": "applied",
+          "description": "Applied via HSV color-space normalization under variable lighting in SATYARANG and evidence image checks in SEVASAKSHI.",
+          "projectIds": ["satyarang", "sevasakshi"]
+        },
+        {
+          "name": "Hand Gesture Recognition",
+          "category": "Interactive CV",
+          "status": "applied",
+          "description": "Built and demonstrated live in GestureDrive X at the College Student Expo to steer Need for Speed Heat via webcam hand movements.",
+          "projectIds": [],
+          "expoProject": true
+        }
+      ]
+    },
+    {
+      "id": "databases-backend",
+      "number": "05",
+      "name": "Databases & Backend Engineering",
+      "shortName": "Databases & Backend",
+      "learningStatus": "applied",
+      "learningLabel": "Applied in Projects",
+      "focus": "Relational schema integrity, spatial data support, FastAPI service design, and token-based authentication.",
+      "experienceContext": "Served as PostgreSQL Database Developer for Team Tech Neon in DayFlow HRMS (Odoo × NMIT), designed FastAPI/SQLAlchemy/JWT layers in AGRINEON AI, and earned the Microsoft SQL Server Professional Certificate.",
+      "learningNote": "Deepening knowledge of indexing, query optimization, and geospatial database workflows (PostGIS).",
+      "projectIds": ["dayflow", "agroneon", "sevasakshi"],
+      "technologies": [
+        {
+          "name": "PostgreSQL",
+          "category": "Relational & Spatial DB",
+          "status": "applied",
+          "description": "Primary relational database engineered for DayFlow HRMS, AGRINEON AI, and SEVASAKSHI (with PostGIS spatial extensions).",
+          "projectIds": ["dayflow", "agroneon", "sevasakshi"]
+        },
+        {
+          "name": "SQL",
+          "category": "Query Language",
+          "status": "applied",
+          "description": "Applied across relational schemas, indexing, and transactions; backed by Microsoft SQL Server Professional Certificate.",
+          "projectIds": ["dayflow", "agroneon", "sevasakshi"]
+        },
+        {
+          "name": "SQLAlchemy",
+          "category": "ORM",
+          "status": "applied",
+          "description": "Used in AGRINEON AI for structured database modeling and ORM persistence with FastAPI.",
+          "projectIds": ["agroneon"]
+        },
+        {
+          "name": "FastAPI",
+          "category": "Backend Framework",
+          "status": "applied",
+          "description": "High-speed Python backend powering REST endpoints across AGRINEON AI, DayFlow HRMS, and SEVASAKSHI.",
+          "projectIds": ["agroneon", "dayflow", "sevasakshi"]
+        },
+        {
+          "name": "JWT Authentication",
+          "category": "Security & Auth",
+          "status": "applied",
+          "description": "Token-based authentication securing dual-role HRMS workflows, farmer accounts, and GovTech inspection APIs.",
+          "projectIds": ["agroneon", "dayflow", "sevasakshi"]
+        },
+        {
+          "name": "Redis",
+          "category": "Caching / Queue Layer",
+          "status": "applied",
+          "description": "Specified in SEVASAKSHI's backend architecture alongside FastAPI and PostGIS for synchronization and caching.",
+          "projectIds": ["sevasakshi"]
+        }
+      ]
+    },
+    {
+      "id": "cloud-engineering",
+      "number": "06",
+      "name": "Cloud, Tools & Engineering",
+      "shortName": "Cloud & Tools",
+      "learningStatus": "learning",
+      "learningLabel": "Currently Learning",
+      "focus": "Version control, collaborative GitHub workflows, static cloud deployment, REST API integration, and foundational cloud infrastructure.",
+      "experienceContext": "Manage all project repositories on GitHub, deploy this portfolio on Vercel, and completed GUVI/HCL AWS Infrastructure for Beginners coursework.",
+      "learningNote": "Currently expanding cloud infrastructure knowledge (AWS compute/storage primitives) before applying containerization in live deployments.",
+      "projectIds": ["agroneon", "dayflow", "saferoute", "telehealth", "sevasakshi", "satyarang"],
+      "technologies": [
+        {
+          "name": "Git",
+          "category": "Version Control",
+          "status": "applied",
+          "description": "Used across all individual and Team TECH NEON repositories for branching, collaborative sprints, and code history.",
+          "projectIds": ["agroneon", "dayflow", "saferoute", "telehealth", "sevasakshi", "satyarang"]
+        },
+        {
+          "name": "GitHub",
+          "category": "Code Collaboration",
+          "status": "applied",
+          "description": "Hosts source code and documentation for all 6 portfolio projects plus GestureDrive X.",
+          "projectIds": ["agroneon", "dayflow", "saferoute", "telehealth", "sevasakshi", "satyarang"],
+          "expoProject": true
+        },
+        {
+          "name": "REST API Integration",
+          "category": "Systems Integration",
+          "status": "applied",
+          "description": "Integrated Axios/HTTP client-server communication between React frontends and FastAPI backends.",
+          "projectIds": ["dayflow", "agroneon"]
+        },
+        {
+          "name": "Vercel",
+          "category": "Static Deployment",
+          "status": "applied",
+          "description": "Hosts and serves this static portfolio application in production.",
+          "projectIds": []
+        },
+        {
+          "name": "AWS",
+          "category": "Cloud Infrastructure",
+          "status": "learning",
+          "description": "Completed foundational training covering EC2, S3, and cloud infrastructure concepts (GUVI / HCL verified credential); not yet used in a live portfolio project.",
+          "projectIds": []
+        }
+      ]
+    }
+  ]
+}

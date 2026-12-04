@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portfolio-five-chi-sfn6zmbqal.vercel.app/sitemap.xml
